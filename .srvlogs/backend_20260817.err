@@ -1,0 +1,30 @@
+prometheus_client 未安装，监控指标降级为 no-op；请 pip install prometheus_client
+D:\AI\manju_agent\server\main.py:105: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+D:\AI\manju_agent\server\main.py:112: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+2026-08-17 05:17:40 [INFO] backend [REQ] GET /api/v1/health -> 200 req_id=19bfd58e256c4588852eb13ed9d5af81 102.9ms
+2026-08-17 05:18:05 [INFO] backend [REQ] GET /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034 -> 200 req_id=8216b51c64e643c580bd6e11d755dac7 64.4ms
+2026-08-17 05:18:05 [INFO] backend [REQ] POST /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034/anchors -> 200 req_id=1343428d4f564f7da867dd605a412f54 12.2ms
+2026-08-17 05:18:05 [INFO] backend [REQ] GET /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034/anchors -> 200 req_id=13e86d913a2e4d669de5308fcb7fcdb2 5.4ms
+2026-08-17 05:18:05 [INFO] backend [REQ] PATCH /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034/anchors/72d05714-02e3-4a80-813b-dddd9795869b -> 200 req_id=3ddc1356a12947169651e737b763598d 4.6ms
+2026-08-17 05:18:05 [INFO] backend [REQ] DELETE /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034/anchors/72d05714-02e3-4a80-813b-dddd9795869b -> 200 req_id=1a958e7463f54874a5708d45d9a3b733 11.8ms
+2026-08-17 05:18:05 [INFO] backend [REQ] POST /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034/chapters/reorder -> 200 req_id=3610119e364b4721a8c3c51cc3c04ba9 11.6ms
+2026-08-17 05:18:05 [INFO] backend [REQ] POST /api/v1/memoirs/428ff261-c03f-4348-a480-c8dca09fb034/chapters/reorder -> 200 req_id=15052033bb0645adbad5741c6d08c758 10.4ms
+2026-08-17 05:18:05 [INFO] backend [REQ] PATCH /api/v1/projects/461aaaf5-9135-4e0d-be4b-e7512471b863 -> 200 req_id=3ac05e5e801244898a22e93fc6f645f8 10.2ms
+2026-08-17 05:18:05 [ERROR] backend [ERR] ApiError path=/api/v1/projects/461aaaf5-9135-4e0d-be4b-e7512471b863 code=10001 msg=first_frame_mode 必须为 no_output/output（STR-03） req_id=e6c475ea86dd4affa7f1d74eae94f06e
+2026-08-17 05:18:05 [INFO] backend [REQ] PATCH /api/v1/projects/461aaaf5-9135-4e0d-be4b-e7512471b863 -> 400 req_id=e6c475ea86dd4affa7f1d74eae94f06e 14.2ms
+2026-08-17 05:18:05 [INFO] backend [REQ] POST /api/v1/feedback -> 200 req_id=bcb0c9082f974f6992e136e6670dcce2 10.4ms
+2026-08-17 05:18:05 [ERROR] backend [ERR] ApiError path=/api/v1/notifications/non-existent-id code=40404 msg=通知不存在或无权操作 req_id=61c82cd8c40647efbe82b979e7f7ec8e
+2026-08-17 05:18:05 [INFO] backend [REQ] DELETE /api/v1/notifications/non-existent-id -> 404 req_id=61c82cd8c40647efbe82b979e7f7ec8e 13.2ms
+2026-08-17 05:18:05 [INFO] backend [REQ] POST /api/v1/asset-hub/scenes/efb64e29-bd8c-42fb-9331-31463a5c45f2/import -> 200 req_id=6607a9f714bd4571bcd951f44da4ffa0 11.1ms

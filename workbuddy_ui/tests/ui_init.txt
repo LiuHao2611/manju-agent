@@ -1,0 +1,69 @@
+=== /_acp 网络 ===
+3.2s REQ GET 
+3.3s RES GET status=200 ct=text/event-stream; charset=utf-8 body=
+
+=== console ===
+0.9s log: [AccountService] HTTP interceptor registered
+0.9s log: %c🚀 CodeBuddy Agents %c
+%c📅 构建时间: %c%s
+%c📝 提交时间: %c%s
+%c🌿 Git 分支: %c%s
+%c🔖 Git Commit: %c%s color: #6366f1; font-size: 14px; font-weight: bold;  color: #94a3b8; font-weight: bold; color: #22c55e; 2026/10/16 11:39:00 color: #94a3b8; font-weight: bold; color: #22c55e; 2026/10/16 11:32:57 color: #94a3b8; font-weight: bold; color: #f59e0b; release/5.8.2 color: #94a3b8; font-weight: bold; color: #
+1.9s log: [AegisConfig] ✅ 使用用户提供的 mode: main
+2.0s log: [Main] Aegis monitoring initialized
+2.0s log: [Autotracker] uid from sessionStorage(website-userId): e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c
+2.0s log: [Autotracker] initializing AutoTrackBeacon {appkey: 0WEB060WI684WP7E, userId: e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c, fromSource: , href: http://127.0.0.1:8900/conversation/20835792457087965}
+2.1s log: [Autotracker] init done, instance ready
+2.1s log: [Autotracker] reported agents_app_loaded via dtReport
+2.1s log: [Web-SDK] user storage bound to uid: e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c
+2.1s log: [Web-SDK] initialized · direct provide (no bridge) · renderer providers attached
+2.1s log: [Main] setupWebSDK completed, window.wb = {version: 1.0.0, login: , consent: , authorizeBuddyWithConnector: , telemetry: Object}
+2.1s log: [WebAgentProviders] facades mounted: [project, models, wecomDocLogin, wecomLoginAvailability, cloudAssistant, cloudAgent, scheduler, projectChat, personalSkills, skillsMarketplace, plugin, expert, tencentDocs, tencentLexiang, connector, contacts, buddyTask, ima, msgCenter, myFiles, enterprisePolicy, idleCapability, license, artifact, featureFlag, deeplink, genieInspiration, genieProject, spaceNode
+2.1s log: [Main] Rendering AgentWebApp {resolvedBasename: undefined, pathname: /conversation/20835792457087965, href: http://127.0.0.1:8900/conversation/20835792457087965}
+2.1s log: [App] basename fallback to empty, pathname: /conversation/20835792457087965 href: http://127.0.0.1:8900/conversation/20835792457087965
+2.2s log: [startup-perf] Adapter initialization start
+2.2s log: [startup-perf] Adapter mount snapshot {"hasExternalAdapter":false,"backendProviderReadyAtMount":false}
+2.2s log: [Adapter:Perf] Starting createAgentAdapter...
+2.2s log: [Adapter:Perf] Environment type: sse
+2.2s log: [Adapter:Perf] Cloud adapter created in 5ms
+2.2s log: [startup-perf] Account first-frame {"initialized":true,"hasAccount":true,"accountLoading":false}
+2.2s log: [startup-perf] Sidebar gate changed {"ready":true,"accountReady":true,"hasAccount":true,"accountLoading":false,"workbuddyHidden":false,"uid":"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c","elapsedMs":71}
+2.2s log: [startup-perf] Conversation load effect {"hasAdapter":false,"hasAccount":true,"uid":"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c"}
+2.2s log: [expert-adoption-preview] skip mount {"conversationId":"20835792457087965","reason":"inactive-conversation"}
+2.2s log: [Router] RouterProvider init {basename: , routerMode: browser, pathname: /conversation/20835792457087965, href: http://127.0.0.1:8900/conversation/20835792457087965}
+2.2s startGroupCollapsed: [Perf] User Timing (5 measures)
+2.2s log:   app:boot-sync                799ms  (start 1065ms)
+2.2s log:   app:before-react             1024ms  (start 1065ms)
+2.2s log:   app:total-boot               1147ms  (start 1065ms)
+2.2s log:   app:login-wait               9ms  (start 1864ms)
+2.2s log:   app:react-render             123ms  (start 2090ms)
+2.2s endGroup: console.groupEnd
+2.2s log: [startup-perf] Adapter created in 33ms
+2.2s log: [startup-perf] BackendProvider set in 33ms
+2.3s log: [ModuleRegistry] Registered: expert
+2.3s log: [ModuleRegistry] Registered: home
+2.3s log: [ModuleRegistry] Registered: claw
+2.3s log: [ModuleRegistry] Registered: conversation
+2.3s log: [ModuleRegistry] Registered: conversation-list
+2.3s log: [ModuleRegistry] Registered: ardot
+2.3s log: [ModuleRegistry] Registered: skills
+2.3s log: [ModuleRegistry] Registered: skill-recommend
+2.3s log: [ModuleRegistry] Registered: collab
+2.3s log: [ModuleRegistry] Registered: automation
+2.3s log: [ModuleRegistry] Registered: agent-mail
+2.3s log: [ModuleRegistry] Registered: idle-capability
+2.3s log: [ModuleRegistry] Registered: input-intents
+2.3s log: [ModuleRegistry] Registered: slot
+2.3s log: [ModuleRegistry] Registered: industry
+2.3s log: [ModuleRegistry] Registered: ima
+2.3s log: [ModuleRegistry] Registered: tencent-docs
+2.3s log: [ModuleRegistry] Registered: wechat-chat-history
+2.3s log: [ModuleRegistry] Registered: lexiang
+2.3s log: [ModuleRegistry] Registered: mcp-apps
+2.3s log: [ModuleRegistry] Registered: openplatform
+2.3s log: [ModuleRegistry] Registered: deeplink
+2.3s log: [ModuleRegistry] Registered: expert-url-entry
+2.3s log: [ModuleRegistry] Registered: mac-dmg-prompt
+2.3s log: [ModuleRegistry] Registered: default-landing
+2.3s log: [ioa-wecom] [IoaWecomCooperation] use site=renderer.wecom-cooperation enterpriseId=<none> ioaEnterprise=false cooperation=false enabled=false
+2.4s info: [PluginStatusReporter] reported field=focusWindowReportAt account=e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c-personal

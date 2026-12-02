@@ -1,0 +1,128 @@
+﻿<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Updream 画布 - 本地全量复刻版</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body, #root { width: 100%; height: 100%; overflow: hidden; }
+    body {
+      font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #fafafa;
+    }
+    .mock-banner {
+      position: fixed;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 193, 7, 0.15);
+      border: 1px solid rgba(255, 193, 7, 0.3);
+      color: #ffc107;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 12px;
+      z-index: 99998;
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <div class="mock-banner">本地 Mock 模式 · 全量前端复刻 · 无外部 API 请求</div>
+
+  <script>
+    // ========== Mock 数据拦截层 ==========
+    (function() {
+      const MOCK_DELAY = 50;
+
+      const mockUser = {
+        id: 'local-user',
+        name: '本地用户',
+        avatar: '',
+        membership: 'origin',
+        credits: 100,
+        isLogin: true,
+      };
+
+      const mockProject = {
+        id: 'local-project-001',
+        name: '雨夜琴声 - 演示项目',
+        status: 'active',
+      };
+
+      const mockNodes = [
+        { id: 'n1', node_type: 'text', name: '标题', x: 400, y: 100, width: 300, height: 100,
+          text_content: '<h1>雨夜琴声</h1><p>一个关于音乐与相遇的故事</p>', node_config: {} },
+        { id: 'n2', node_type: 'agent_v2', name: '导演智能体', x: 400, y: 280, width: 300, height: 146,
+          prompt: '根据剧本生成分镜', node_config: { status: 'completed', output: '分镜1: 雨夜街道全景...' } },
+        { id: 'n3', node_type: 'image', name: '雨夜街景', x: 100, y: 480, width: 320, height: 180, node_config: {} },
+        { id: 'n4', node_type: 'video', name: '雨中相遇', x: 480, y: 480, width: 320, height: 180, node_config: {} },
+      ];
+
+      function mockResponse(data) {
+        return new Response(JSON.stringify({ code: 0, data: data, message: 'success' }), {
+          status: 200,
+          headers: { 'Content-Type': 'application/json' },
+        });
+      }
+
+      const originalFetch = window.fetch;
+      window.fetch = function(input, options) {
+        const url = typeof input === 'string' ? input : (input.url || '');
+        if (url.includes('.js') || url.includes('.css') || url.includes('.png')) {
+          return originalFetch.call(this, input, options);
+        }
+        return new Promise((resolve) => {
+          setTimeout(() => {
+            let data = {};
+            if (url.includes('/user')) data = mockUser;
+            else if (url.includes('/project')) data = mockProject;
+            else if (url.includes('/node')) data = mockNodes;
+            else data = {};
+            resolve(mockResponse(data));
+          }, MOCK_DELAY);
+        });
+      };
+
+      const originalOpen = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function(method, url, ...args) {
+        this._mockUrl = url;
+        return originalOpen.call(this, method, url, ...args);
+      };
+
+      const originalSend = XMLHttpRequest.prototype.send;
+      XMLHttpRequest.prototype.send = function(body) {
+        const xhr = this;
+        if (xhr._mockUrl && (xhr._mockUrl.includes('.js') || xhr._mockUrl.includes('.css'))) {
+          return originalSend.call(this, body);
+        }
+        setTimeout(() => {
+          let data = {};
+          const url = xhr._mockUrl || '';
+          if (url.includes('/user')) data = mockUser;
+          else if (url.includes('/project')) data = mockProject;
+          else if (url.includes('/node')) data = mockNodes;
+          const resp = JSON.stringify({ code: 0, data: data, message: 'success' });
+          Object.defineProperty(xhr, 'readyState', { value: 4, configurable: true });
+          Object.defineProperty(xhr, 'status', { value: 200, configurable: true });
+          Object.defineProperty(xhr, 'responseText', { value: resp, configurable: true });
+          Object.defineProperty(xhr, 'response', { value: resp, configurable: true });
+          if (xhr.onreadystatechange) xhr.onreadystatechange();
+          if (xhr.onload) xhr.onload();
+        }, MOCK_DELAY);
+      };
+
+      console.log('[Mock] API 拦截层已启动');
+    })();
+  </script>
+
+  <!-- 官方样式 -->
+  <link rel="stylesheet" href="./official-canvas/assets/index-BkYdSifV.css" />
+  <link rel="stylesheet" href="./official-canvas/assets/CanvasPage-Cdat9oTO.css" />
+
+  <!-- 直接加载主包，它会自动渲染应用 -->
+  <script type="module" src="./official-canvas/assets/index-oglmR9lj.js"></script>
+</body>
+</html>

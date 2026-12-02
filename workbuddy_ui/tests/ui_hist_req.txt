@@ -1,0 +1,12 @@
+200 GET http://127.0.0.1:8900/console/enterprises/personal/models
+    {"code": 0, "msg": "OK", "requestId": "9106e436-19f7-488a-b5cf-8e75a29085e7", "data": {"agents": [{"commands": ["init", "compact", "statusline", "insights"], "description": "cli agent", "instructions": "cli-agent-prompt", "models": ["auto", "hy4-preview", "hy3", "step-5-preview", "space-bunny", "deepseek-v4.1-flash", "glm-5.3", "glm-5.3-flash", "glm-5.2", "glm-5.1", "glm-5v-turbo", "kimi-k3-1", "kimi-k2.8-preview", "kimi-k2.7", "kimi-k2.6", "minimax-m3", "deepseek-v4-pro"], "name": "cli", "tags"
+200 GET http://127.0.0.1:8900/console/enterprises/personal/models
+    {"code": 0, "msg": "OK", "requestId": "9106e436-19f7-488a-b5cf-8e75a29085e7", "data": {"agents": [{"commands": ["init", "compact", "statusline", "insights"], "description": "cli agent", "instructions": "cli-agent-prompt", "models": ["auto", "hy4-preview", "hy3", "step-5-preview", "space-bunny", "deepseek-v4.1-flash", "glm-5.3", "glm-5.3-flash", "glm-5.2", "glm-5.1", "glm-5v-turbo", "kimi-k3-1", "kimi-k2.8-preview", "kimi-k2.7", "kimi-k2.6", "minimax-m3", "deepseek-v4-pro"], "name": "cli", "tags"
+200 GET http://127.0.0.1:8900/v3/config
+    
+200 GET http://127.0.0.1:8900/console/enterprises/personal/models
+    {"code": 0, "msg": "OK", "requestId": "9106e436-19f7-488a-b5cf-8e75a29085e7", "data": {"agents": [{"commands": ["init", "compact", "statusline", "insights"], "description": "cli agent", "instructions": "cli-agent-prompt", "models": ["auto", "hy4-preview", "hy3", "step-5-preview", "space-bunny", "deepseek-v4.1-flash", "glm-5.3", "glm-5.3-flash", "glm-5.2", "glm-5.1", "glm-5v-turbo", "kimi-k3-1", "kimi-k2.8-preview", "kimi-k2.7", "kimi-k2.6", "minimax-m3", "deepseek-v4-pro"], "name": "cli", "tags"
+200 GET http://127.0.0.1:8900/console/enterprises/personal/models
+    {"code": 0, "msg": "OK", "requestId": "9106e436-19f7-488a-b5cf-8e75a29085e7", "data": {"agents": [{"commands": ["init", "compact", "statusline", "insights"], "description": "cli agent", "instructions": "cli-agent-prompt", "models": ["auto", "hy4-preview", "hy3", "step-5-preview", "space-bunny", "deepseek-v4.1-flash", "glm-5.3", "glm-5.3-flash", "glm-5.2", "glm-5.1", "glm-5v-turbo", "kimi-k3-1", "kimi-k2.8-preview", "kimi-k2.7", "kimi-k2.6", "minimax-m3", "deepseek-v4-pro"], "name": "cli", "tags"
+200 GET http://127.0.0.1:8900/v3/config
+    

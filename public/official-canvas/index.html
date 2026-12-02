@@ -1,0 +1,174 @@
+﻿<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <title>updream官网-AI视频创作助手</title>
+  <meta name="description" content="updream是哔哩哔哩自研的AI视频创作产品，面向B站UP主，轻量化智能创作体验。" />
+  <meta name="keywords" content="updream,updream官网,AI视频创作,AI视频工具" />
+
+  <script>
+    // ========== 全局 Mock 拦截层（最高优先级，在主 JS 之前） ==========
+    (function() {
+      const MOCK_DELAY = 10;
+
+      // 官方真实 access_token（从 updream.cn 复制）
+      const ACCESS_TOKEN = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMDQ5OTIiLCJyZWdfYXQiOjE3ODU3NjA2OTgsImV4cCI6MTc5MjY3NDg3MiwidHlwZSI6ImFjY2VzcyIsImNsaWVudF90eXBlIjoid2ViIiwianRpIjoiYzk5YmVkZjktMDUzZi00MmNjLWFlNmUtYjIyNjU3NzY3NzAyIn0.9q0DJLMCqJ6csULokhPgZo8AYNVoebgeNssur8AZ-_Y';
+      const REFRESH_TOKEN = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMDQ5OTIiLCJyZWdfYXQiOjE3ODU3NjA2OTgsImV4cCI6MTc5NTI2Njg3MiwidHlwZSI6InJlZnJlc2giLCJjbGllbnRfdHlwZSI6IndlYiIsImp0aSI6ImM5OWJlZGY5LTA1M2YtNDJjYy1hZTZlLWIyMjY1Nzc2NzcwMiJ9.LPWaM903b9ZePq52D5zY3EKSBIIcyrH_DRGE7hHjlbs';
+
+      // 设置 localStorage（模拟官方登录态）
+      localStorage.setItem('access_token', ACCESS_TOKEN);
+      localStorage.setItem('refresh_token', REFRESH_TOKEN);
+      localStorage.setItem('workspace_owner_user_id', '304992');
+      localStorage.setItem('ai-canvas-theme', 'dark');
+      localStorage.setItem('isLogin', 'true');
+
+      // 模拟完整的登录用户数据
+      const mockUserInfo = {
+        code: 0,
+        message: '0',
+        ttl: 1,
+        data: {
+          isLogin: true,
+          mid: 304992,
+          uname: 'usereD0Phibt',
+          face: '',
+          vipStatus: 1,
+          vipType: 2,
+          vipDueDate: 1893456000000,
+          coins: 100,
+        },
+      };
+
+      const mockProjectList = {
+        code: 0,
+        data: {
+          list: [
+            {
+              id: '360818442473320448',
+              name: '雨夜琴声',
+              description: '一部关于救赎与重逢的都市短剧',
+              cover_url: '',
+              status: 'active',
+            },
+          ],
+          total: 1,
+          has_more: false,
+        },
+        message: 'success',
+      };
+
+      function getPath(url) {
+        try { return new URL(url, location.origin).pathname; }
+        catch { return url; }
+      }
+
+      function mockResp(data) {
+        return new Response(JSON.stringify(data), {
+          status: 200,
+          headers: { 'Content-Type': 'application/json' },
+        });
+      }
+
+      // 拦截所有 fetch
+      const origFetch = window.fetch;
+      window.fetch = function(input, opts) {
+        const url = typeof input === 'string' ? input : (input?.url || '');
+        const path = getPath(url);
+
+        // 跳过本地静态资源
+        if (url.includes('.js') || url.includes('.css') || url.includes('.png') || url.includes('.woff') || url.includes('.ico')) {
+          return origFetch.call(this, input, opts);
+        }
+
+        console.log('[Mock] fetch:', path.substring(0, 80));
+
+        return new Promise((res) => setTimeout(() => {
+          let data = mockUserInfo;
+
+          if (path.includes('/user') || path.includes('/info') || path.includes('/nav')) {
+            data = mockUserInfo;
+          } else if (path.includes('/project') && path.includes('list')) {
+            data = mockProjectList;
+          } else if (path.includes('/project') && path.includes('detail')) {
+            data = {
+              code: 0,
+              data: {
+                id: '360818442473320448',
+                name: '雨夜琴声',
+                nodes: [],
+                edges: [],
+              },
+              message: 'success',
+            };
+          } else {
+            data = mockUserInfo;
+          }
+
+          res(mockResp(data));
+        }, MOCK_DELAY));
+      };
+
+      // 拦截所有 XHR
+      const origOpen = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function(method, url, ...args) {
+        this._mockUrl = url;
+        return origOpen.call(this, method, url, ...args);
+      };
+
+      const origSend = XMLHttpRequest.prototype.send;
+      XMLHttpRequest.prototype.send = function(body) {
+        const xhr = this;
+        const url = xhr._mockUrl || '';
+
+        if (url.includes('.js') || url.includes('.css') || url.includes('.png')) {
+          return origSend.call(this, body);
+        }
+
+        setTimeout(() => {
+          let data = mockUserInfo;
+
+          const path = getPath(url);
+          if (path.includes('/user') || path.includes('/info')) {
+            data = mockUserInfo;
+          } else if (path.includes('/project') && path.includes('list')) {
+            data = mockProjectList;
+          } else {
+            data = mockUserInfo;
+          }
+
+          const r = JSON.stringify(data);
+          Object.defineProperty(xhr, 'readyState', { value: 4, configurable: true });
+          Object.defineProperty(xhr, 'status', { value: 200, configurable: true });
+          Object.defineProperty(xhr, 'responseText', { value: r, configurable: true });
+          Object.defineProperty(xhr, 'response', { value: r, configurable: true });
+          if (xhr.onload) xhr.onload();
+        }, MOCK_DELAY);
+      };
+
+      console.log('[Mock] 全局拦截层已启动（真实 token 版）');
+    })();
+  </script>
+
+  <!-- 官方主样式 -->
+  <link rel="stylesheet" crossorigin href="./assets/index-BkYdSifV.css">
+  <link rel="stylesheet" crossorigin href="./assets/CanvasPage-Cdat9oTO.css">
+  <link rel="stylesheet" crossorigin href="./assets/AiChat-DYtHmQuT.css">
+
+  <meta name="build-hash" content="11e48ce3">
+</head>
+<body>
+  <div id="root">
+    <noscript>
+      <h1>updream - AI视频创作助手</h1>
+      <p>哔哩哔哩自研AI视频创作产品，面向B站UP主，轻量化智能创作体验。</p>
+      <p>请启用 JavaScript 以使用完整功能。</p>
+    </noscript>
+  </div>
+
+  <!-- 官方主 JS（React 19 + 完整应用） -->
+  <script type="module" crossorigin src="./assets/index-oglmR9lj.js"></script>
+</body>
+</html>

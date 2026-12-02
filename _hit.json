@@ -1,0 +1,15 @@
+{
+  "lod": "LOD full",
+  "cardCount": 9,
+  "idx": 0,
+  "miniBox": {
+    "x": 556,
+    "y": 721,
+    "w": 13,
+    "h": 13
+  },
+  "hitAtCenter": "BUTTON.mini title=复制节点",
+  "before": 9,
+  "afterMouseClick": 10,
+  "mouseClickWorks": true
+}

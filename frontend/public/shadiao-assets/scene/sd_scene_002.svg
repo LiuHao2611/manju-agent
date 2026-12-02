@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="576" viewBox="0 0 1024 576">
+<defs>
+  <linearGradient id="owall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E8EAF6"/>
+    <stop offset="1" stop-color="#C5CAE9"/>
+  </linearGradient>
+  <linearGradient id="onight" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1A237E"/>
+    <stop offset="1" stop-color="#3F51B5"/>
+  </linearGradient>
+  <linearGradient id="carpet" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#B0BEC5"/>
+    <stop offset="1" stop-color="#90A4AE"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="576" fill="url(#owall)"/>
+<!-- 落地窗夜景 -->
+<rect x="60" y="36" width="420" height="300" rx="8" fill="url(#onight)" stroke="#546E7A" stroke-width="12"/>
+<circle cx="180" cy="110" r="34" fill="#FFF9C4" opacity="0.95"/>
+<circle cx="168" cy="102" r="26" fill="#FFFDE7"/>
+<circle cx="120" cy="200" r="5" fill="#FFF" opacity="0.9"/>
+<circle cx="240" cy="160" r="4" fill="#FFF" opacity="0.8"/>
+<circle cx="340" cy="250" r="6" fill="#FFF" opacity="0.7"/>
+<circle cx="420" cy="120" r="4" fill="#FFF" opacity="0.9"/>
+<g fill="#263238">
+  <rect x="100" y="150" width="60" height="130" rx="3"/>
+  <rect x="176" y="130" width="52" height="150" rx="3"/>
+  <rect x="244" y="180" width="64" height="120" rx="3"/>
+  <rect x="340" y="140" width="56" height="140" rx="3"/>
+</g>
+<g fill="#FFD54F" opacity="0.95">
+  <rect x="110" y="160" width="12" height="16"/>
+  <rect x="134" y="200" width="12" height="16"/>
+  <rect x="110" y="240" width="12" height="16"/>
+  <rect x="186" y="142" width="12" height="16"/>
+  <rect x="186" y="190" width="12" height="16"/>
+  <rect x="254" y="190" width="12" height="16"/>
+  <rect x="254" y="240" width="12" height="16"/>
+  <rect x="350" y="150" width="12" height="16"/>
+  <rect x="350" y="220" width="12" height="16"/>
+</g>
+<rect x="60" y="36" width="420" height="300" rx="8" fill="none" stroke="#546E7A" stroke-width="12"/>
+<path d="M180,36 L180,336 M300,36 L300,336" stroke="#546E7A" stroke-width="8"/>
+<path d="M60,180 L480,180" stroke="#546E7A" stroke-width="8"/>
+<!-- 隔断+工位 -->
+<path d="M560,80 l180,0 l0,430 l-180,0z" fill="#E0E0E0" stroke="#9E9E9E" stroke-width="6"/>
+<path d="M740,80 l180,0 l0,430 l-180,0z" fill="#EEEEEE" stroke="#9E9E9E" stroke-width="6"/>
+<path d="M560,220 l180,0 M560,320 l180,0 M740,220 l180,0 M740,320 l180,0" stroke="#BDBDBD" stroke-width="4"/>
+<!-- 电脑+文件+咖啡 -->
+<g>
+  <rect x="600" y="160" width="80" height="52" rx="6" fill="#37474F" stroke="#263238" stroke-width="4"/>
+  <rect x="606" y="166" width="68" height="40" rx="4" fill="#82B1FF"/>
+  <path d="M620,166 q4,-12 14,-14 q12,4 12,14" fill="#B3E5FC"/>
+  <rect x="616" y="212" width="48" height="6" fill="#546E7A"/>
+  <rect x="782" y="150" width="80" height="52" rx="6" fill="#37474F" stroke="#263236" stroke-width="4"/>
+  <rect x="788" y="156" width="68" height="40" rx="4" fill="#82B1FF"/>
+  <path d="M802,156 q4,-12 14,-14 q12,4 12,14" fill="#B3E5FC"/>
+  <rect x="798" y="202" width="48" height="6" fill="#546E7A"/>
+  <rect x="630" y="300" width="46" height="10" rx="3" fill="#FFF"/>
+  <rect x="634" y="300" width="38" height="8" rx="2" fill="#FFE082"/>
+  <path d="M660,300 q12,6 24,0 q-8,22 -24,22 q-16,0 -24,-22z" fill="#FFF" opacity="0.9"/>
+  <rect x="820" y="296" width="52" height="10" rx="3" fill="#FFF"/>
+  <rect x="824" y="296" width="44" height="8" rx="2" fill="#FFE082"/>
+  <path d="M846,296 q14,8 28,0 q-10,24 -28,24 q-18,0 -28,-24z" fill="#FFF" opacity="0.9"/>
+</g>
+<!-- 吊灯 -->
+<g>
+  <rect x="492" y="36" width="40" height="12" rx="4" fill="#546E7A"/>
+  <path d="M512,48 l0,26" stroke="#78909C" stroke-width="5"/>
+  <path d="M482,74 q30,26 60,0 l-14,18 q-16,14 -32,0z" fill="#FFF9C4" stroke="#C5CAE9" stroke-width="4"/>
+</g>
+<!-- 地毯线 -->
+<rect y="452" width="1024" height="124" fill="url(#carpet)"/>
+<path d="M0,452 L1024,452" stroke="#78909C" stroke-width="6"/>
+<path d="M256,452 L256,576 M512,452 L512,576 M768,452 L768,576" stroke="#AEBFC8" stroke-width="4"/>
+</svg>

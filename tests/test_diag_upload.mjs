@@ -1,0 +1,27 @@
+import { chromium } from 'playwright'
+const BASE = 'http://127.0.0.1:8099'
+const PNG = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='
+let editBuf = null
+const b = await chromium.launch()
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } })
+p.on('request', (r) => { if (r.url().includes('/api/v1/t2i/edit')) editBuf = r.postDataBuffer() })
+p.on('console', (m) => console.log('C', m.type(), m.text().slice(0, 160)))
+await p.goto(BASE + '/img2img', { waitUntil: 'networkidle' })
+await p.waitForSelector('.segment-tabs.gen-method')
+await p.waitForTimeout(900)
+const sel = p.locator('.panel .param-group', { hasText: '工作流模板' }).locator('.el-select')
+await sel.click(); await p.waitForTimeout(400)
+await p.locator('.el-select-dropdown:visible .el-select-dropdown__item', { hasText: 'Zeta模板' }).click()
+await p.waitForTimeout(300)
+const fi = p.locator('.panel .el-upload input[type=file]').first()
+console.log('UPLOAD_COUNT', await p.locator('.panel .el-upload').count())
+await fi.setInputFiles({ name: 'src.png', mimeType: 'image/png', buffer: Buffer.from(PNG, 'base64') }, { force: true })
+await p.waitForTimeout(500)
+console.log('PANEL_IMG', await p.locator('.panel img').count())
+console.log('SRC_INPUT_VAL', await p.locator('.panel .el-upload input[type=file]').first().inputValue().catch(() => 'ERR'))
+await p.locator('.panel button', { hasText: '开始编辑' }).click()
+await p.waitForTimeout(200)
+console.log('BTN_TXT_AFTER', await p.locator('.generate-btn').innerText().catch(() => 'NONE'))
+await p.waitForTimeout(2000)
+console.log('EDITBUF', editBuf ? 'SET' : 'NULL', editBuf ? editBuf.toString('utf8').slice(0, 200) : '')
+await b.close()

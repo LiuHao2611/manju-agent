@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>万能短剧 · 模板功能操作手册（0→1 小白版）</title>
+<style>
+  :root{
+    --bg:#0f1220; --card:#171b2e; --card2:#1e2440; --line:#2a3155;
+    --txt:#e8ecf8; --sub:#9aa4c8; --brand:#6c8cff; --brand2:#9b6cff;
+    --ok:#37d39a; --warn:#ffb454; --err:#ff6b6b; --chip:#262d4d;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;line-height:1.7;}
+  .wrap{max-width:760px;margin:0 auto;padding:18px 16px 60px;}
+  header.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));
+    border-radius:18px;padding:22px 20px;color:#fff;box-shadow:0 10px 30px rgba(108,140,255,.25);}
+  header.hero h1{margin:0 0 6px;font-size:22px;letter-spacing:.5px;}
+  header.hero p{margin:0;opacity:.92;font-size:14px;}
+  .tag{display:inline-block;margin-top:12px;background:rgba(255,255,255,.18);
+    padding:4px 10px;border-radius:999px;font-size:12px;}
+  nav.toc{position:sticky;top:0;z-index:5;background:rgba(15,18,32,.92);
+    backdrop-filter:blur(8px);margin:14px -16px;padding:10px 16px;display:flex;
+    gap:8px;overflow-x:auto;font-size:13px;border-bottom:1px solid var(--line);}
+  nav.toc a{color:var(--sub);text-decoration:none;white-space:nowrap;}
+  nav.toc a:active{color:var(--brand);}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:18px 16px;margin:14px 0;}
+  section h2{margin:0 0 10px;font-size:18px;display:flex;align-items:center;gap:8px;}
+  section h2 .n{background:var(--brand);color:#fff;width:26px;height:26px;border-radius:8px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:0 0 auto;}
+  p,li{color:var(--txt);} .sub{color:var(--sub);font-size:14px;}
+  .card2{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;}
+  .step{display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+  .step .num{flex:0 0 auto;width:30px;height:30px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;}
+  .step .body{flex:1;}
+  .step .body b{color:#fff;}
+  code{background:var(--chip);padding:2px 6px;border-radius:6px;font-size:13px;color:#cdd6ff;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+  .pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;margin:3px 4px 3px 0;}
+  .pill.ok{background:rgba(55,211,154,.15);color:var(--ok);border:1px solid rgba(55,211,154,.35);}
+  .pill.warn{background:rgba(255,180,84,.15);color:var(--warn);border:1px solid rgba(255,180,84,.35);}
+  .pill.t{background:var(--chip);color:#cdd6ff;border:1px solid var(--line);}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0;}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;}
+  th{background:var(--card2);color:#fff;font-weight:600;}
+  .alert{border-radius:12px;padding:14px 16px;margin:12px 0;}
+  .alert.warn{background:rgba(255,180,84,.12);border:1px solid rgba(255,180,84,.4);}
+  .alert.warn b{color:var(--warn);}
+  .alert.info{background:rgba(108,140,255,.12);border:1px solid rgba(108,140,255,.4);}
+  .alert.err{background:rgba(255,107,107,.12);border:1px solid rgba(255,107,107,.4);}
+  .alert.ok{background:rgba(55,211,154,.12);border:1px solid rgba(55,211,154,.4);}
+  .alert.ok b{color:var(--ok);}
+  ul{margin:8px 0;padding-left:20px;} li{margin:5px 0;}
+  .kbd{display:inline-block;background:#0b0e1a;border:1px solid var(--line);border-bottom-width:2px;
+    border-radius:6px;padding:1px 7px;font-size:13px;color:#cdd6ff;}
+  footer{text-align:center;color:var(--sub);font-size:12px;margin-top:24px;}
+  .mc{color:var(--sub);font-size:13px;margin-top:6px;}
+  .big{font-size:15px;}
+  hr{border:none;border-top:1px solid var(--line);margin:14px 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>模板功能 · 操作手册</h1>
+    <p>万能短剧 AI 创作平台 · 设置页「模板」标签页 · 0→1 小白版</p>
+    <span class="tag">面向：第一次用模板功能的新手</span>
+  </header>
+
+  <nav class="toc">
+    <a href="#s1">① 这是什么</a>
+    <a href="#s2">② 模板是啥</a>
+    <a href="#s3">③ 能/不能做</a>
+    <a href="#s4">④ 准备材料</a>
+    <a href="#s5">⑤ 操作步骤</a>
+    <a href="#s6">⑥ 任务类型</a>
+    <a href="#s7">⑦ 字段解释</a>
+    <a href="#s8">⑧ 常见问题</a>
+    <a href="#s9">⑨ 接入状态(已修复)</a>
+    <a href="#s10">⑩ 术语表</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="s1">
+    <h2><span class="n">1</span>这是什么页面？</h2>
+    <p class="big">「模板」是 <b>设置（Settings）</b> 里的一个分页标签，用来让你把自己的 <b>ComfyUI 工作流</b> 导入到平台里登记存档。</p>
+    <div class="card2">
+      <p class="sub" style="margin:0"><b>怎么打开它：</b></p>
+      <p style="margin:6px 0 0">① 进入平台任意页面 → 点左下角/右上角的 <span class="kbd">设置</span> 齿轮图标<br>
+      ② 在弹出的设置面板顶部，找到 <span class="pill t">能力维度</span> <span class="pill t">模型</span> <span class="pill t">模板</span> 等标签<br>
+      ③ 点 <b>「模板」</b> 这个标签，就进入了本手册介绍的页面。</p>
+    </div>
+    <p class="sub">这个页面本身只负责「登记 / 校验 / 查看」你导入的模板，<b>不直接出图</b>。它相当于一个"我的工作流收纳箱"。</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <h2><span class="n">2</span>一个"模板"到底是什么？</h2>
+    <p>简单说，一个模板就是一段 <b>ComfyUI 工作流的 JSON 文件</b>。ComfyUI 是画图的工具，它的每个出图流程都可以"导出"成一个 <code>.json</code> 文件。</p>
+    <p>平台把这种 JSON 当作"模板"，原因是：里面可以用 <code>{{占位符}}</code> 标记出"哪里需要填提示词、哪里填种子、哪里填尺寸"。登记后，平台就能在出图时自动往这些位置塞入参数。</p>
+    <div class="alert info">
+      <b>打个比方：</b>模板就像一张"带空格的填字游戏纸"，占位符 <code>{{positive_prompt}}</code> 就是"在这里写画面描述"的空格。你登记好这张纸，以后平台出图就照着它来填。
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <h2><span class="n">3</span>你能用它做什么 / 当前还不能做什么</h2>
+    <p><span class="pill ok">能</span> 把自己调好的 ComfyUI 工作流导入并登记存档。</p>
+    <p><span class="pill ok">能</span> 一键"验证可用"——平台会检查模板结构是否合法、占位符是否齐全。</p>
+    <p><span class="pill ok">能</span> 在列表里查看每个模板的节点数、占位符清单。</p>
+    <hr>
+    <p><span class="pill ok">已接入</span> 导入后页面会显示 <code>usable_by_director: true</code>（"导演可用"）。<b>现已修复衔接</b>：文生图 / 图生图 / 角色卡 / 视频类的自定义模板，会按类型映射<b>真正接入</b>项目中心 P1–P5 出图链路（详见第 ⑨ 节）。</p>
+    <p class="sub">也就是说：本页"登记功能"好用，且导入的自定义模板对映射后的生产任务类型能实际生效。唯一例外是 <code>scene_genesis</code>（场景首图，暂无对应生产任务类型），它的自定义模板暂不会应用到出图。详见第 ⑨ 节。</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <h2><span class="n">4</span>准备材料</h2>
+    <p>开始前，你需要准备 <b>一份 ComfyUI 工作流 JSON</b>。两种获取方式：</p>
+    <ul>
+      <li><b>方式 A（推荐新手）：</b>在 ComfyUI 网页里做好一个出图流程 → 菜单 <span class="kbd">Workflow</span> → <span class="kbd">Export (API Format)</span> 导出。这种格式是"API 格式"，平台最认。</li>
+      <li><b>方式 B：</b>菜单 <span class="kbd">Export</span>（普通格式）也行，平台也能识别，但优先用 API 格式更稳。</li>
+    </ul>
+    <div class="card2">
+      <p class="sub" style="margin:0"><b>模板里最好包含这些占位符（不强制，但建议）：</b></p>
+      <p style="margin:6px 0 0">
+        <span class="pill t">{{checkpoint}}</span>
+        <span class="pill t">{{positive_prompt}}</span>
+        <span class="pill t">{{negative_prompt}}</span>
+        <span class="pill t">{{seed}}</span>
+        <span class="pill t">{{steps}}</span>
+        <span class="pill t">{{cfg_scale}}</span>
+        <span class="pill t">{{width}}</span>
+        <span class="pill t">{{height}}</span>
+      </p>
+    </div>
+    <p class="sub">如果你没有现成工作流，也可以随便导一个最简单的"底模加载→采样→保存"流程来练手，先把流程跑通。</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <h2><span class="n">5</span>操作步骤（一步一步来）</h2>
+
+    <div class="step"><div class="num">1</div><div class="body">
+      <b>打开模板页</b><br>按第 ① 节进入 设置 → 模板 标签。你会看到一个"导入模板"的输入框区域。
+    </div></div>
+
+    <div class="step"><div class="num">2</div><div class="body">
+      <b>粘贴或上传工作流 JSON</b><br>把第 ④ 节导出的 <code>.json</code> 文件内容整段复制，粘进文本框；或点"上传"选择文件。确保是一整段合法 JSON。
+    </div></div>
+
+    <div class="step"><div class="num">3</div><div class="body">
+      <b>选择"任务类型"</b><br>从下拉框选一个（只能从固定的 6 个里选，见第 ⑥ 节）。<span class="sub">这一步很关键：选错类型，后面验证可能通不过。</span>
+    </div></div>
+
+    <div class="step"><div class="num">4</div><div class="body">
+      <b>点「导入」</b><br>点击导入按钮。如果成功，页面会显示一段结果，包含：
+      <ul>
+        <li><code>template_id</code>：你刚才选的任务类型名</li>
+        <li><code>path</code>：模板被保存到的文件路径（在 <code>templates/user_custom/</code> 下）</li>
+        <li><code>detected_placeholders</code>：平台识别出的占位符清单</li>
+        <li><code>usable_by_director</code>：是否"导演可用"（含义见第 ⑨ 节说明）</li>
+      </ul>
+    </div></div>
+
+    <div class="step"><div class="num">5</div><div class="body">
+      <b>看下方"已登记模板"列表</b><br>导入成功后，列表里会出现你刚登记的模板，显示节点数、占位符数量。
+    </div></div>
+
+    <div class="step"><div class="num">6</div><div class="body">
+      <b>点「验证可用」</b><br>在列表项里点"验证可用"按钮。平台会真实加载这个模板、检查节点与占位符。<br>
+      <span class="pill ok">返回 200 + schema</span> 说明结构合法、可用；<br>
+      <span class="pill warn">报错</span> 说明 JSON 结构有问题（比如缺少节点定义），需要回到 ComfyUI 重新导出。
+    </div></div>
+
+    <div class="alert info">
+      <b>怎么算"成功"？</b> 两步都绿：导入返回 <code>registered:true</code> + 验证可用返回 <code>node_count &gt; 0</code> 且有 <code>schema</code>。这就代表这个模板在"登记/校验"层面完全正常。
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <h2><span class="n">6</span>任务类型怎么选？</h2>
+    <p>下拉框只能从下面 6 个固定值里选（这是平台规定的"合法任务类型"）：</p>
+    <table>
+      <tr><th>任务类型</th><th>字面意思</th><th>小白理解</th></tr>
+      <tr><td><code>character_genesis</code></td><td>角色 genesis</td><td>角色诞生/角色首图</td></tr>
+      <tr><td><code>scene_genesis</code></td><td>场景 genesis</td><td>场景首图</td></tr>
+      <tr><td><code>shot_txt2img</code></td><td>镜头 文生图</td><td>用文字直接出一张图</td></tr>
+      <tr><td><code>shot_img2img</code></td><td>镜头 图生图</td><td>拿一张图改出新图</td></tr>
+      <tr><td><code>shot_video_text2video</code></td><td>镜头 文生视频</td><td>用文字直接出视频</td></tr>
+      <tr><td><code>shot_video_with_anchor</code></td><td>镜头 带锚定视频</td><td>拿首帧图生成视频</td></tr>
+    </table>
+    <p class="sub">选哪个取决于你这份工作流"原本是干什么用的"。比如你导出的流程是"文字→出图"，就选 <code>shot_txt2img</code>。</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <h2><span class="n">7</span>字段解释</h2>
+    <div class="card2">
+      <p style="margin:0"><b>detected_placeholders（识别出的占位符）</b></p>
+      <p class="sub" style="margin:6px 0 0">平台从你的 JSON 里自动找出来的 <code>{{...}}</code> 标记。越多说明这份模板"可参数化"程度越高，出图时越灵活。</p>
+    </div>
+    <div class="card2">
+      <p style="margin:0"><b>node_count（节点数）</b></p>
+      <p class="sub" style="margin:6px 0 0">工作流里有多少个节点。正常至少 3–7 个（底模、采样、保存等）。</p>
+    </div>
+    <div class="card2">
+      <p style="margin:0"><b>schema（结构说明）</b></p>
+      <p class="sub" style="margin:6px 0 0">验证可用后返回的"每个占位符的类型/默认值/来源"。看到它，说明模板结构被平台完整理解。</p>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section id="s8">
+    <h2><span class="n">8</span>常见问题（FAQ）</h2>
+    <ul>
+      <li><b>导入后提示 400 / 422？</b><br>通常是任务类型填了不在 6 个合法值里的词，或 JSON 不是合法格式。检查下拉框选的是不是那 6 个之一，JSON 有没有少括号。</li>
+      <li><b>粘贴 JSON 后点导入没反应？</b><br>确认文本框里是<strong>完整</strong>的一段 JSON（以 <code>{</code> 开头、<code>}</code> 结尾），不要只贴一半。</li>
+      <li><b>验证可用报错 "缺少 semantic_nodes"？</b><br>你导出的可能是纯节点格式但少了平台要求的语义层。回到 ComfyUI 用 <span class="kbd">Export (API Format)</span> 重新导出再试。</li>
+      <li><b>我导入的自定义模板，出图时会生效吗？</b><br><b>会。</b> 文生图 / 图生图 / 角色卡 / 视频类模板在导入并验证后，会在对应阶段出图里被采用（平台按类型映射接入，如选 <code>shot_txt2img</code> 的模板作用于 P3 文生图）。<br><span class="sub">验证方法：导入后到项目中心对应阶段出一张图，看是否沿用了你的工作流底模与参数。仍不生效的两个例外：① 选了 <code>scene_genesis</code>（暂无对应生产任务）；② 模板依赖特殊 IP-Adapter/LoRA 节点硬接线——自定义模板走"模板无关注入"，复杂接线仍以系统内置模板为准。</span></li>
+      <li><b>我想删掉某个已登记模板？</b><br>目前模板页没有提供删除按钮。已登记的自定义模板保存在 <code>server/intent_engine/templates/user_custom/</code> 目录下，需要时可手动删除对应 <code>.json</code> 文件（建议先备份）。</li>
+    </ul>
+  </section>
+
+  <!-- 9 -->
+  <section id="s9">
+    <h2><span class="n">9</span>✅ 模板接入状态（已修复）</h2>
+    <div class="alert ok">
+      <b>核心结论：自定义模板已「登记正常」，且已「接入」项目中心 P1–P5 的实际出图链路（针对映射后的生产任务类型）。</b>
+    </div>
+    <p>此前版本中，设置页导入的自定义模板曾与出图执行器存在"断联"缝隙。该缝隙已在 <b>2026-08-17</b> 修复（改动落在 <code>server/intent_engine/translator.py</code>，增量无侵入）。修复要点：</p>
+    <ul>
+      <li><b>任务类型映射</b>：本页允许的 6 个 ID 与出图执行器内部 ID 已打通——<code>shot_txt2img→shot_image_gen</code>、<code>shot_img2img→shot_image_img2img</code>、<code>character_genesis→character_card_gen</code>、<code>shot_video_text2video→shot_video_gen</code>、<code>shot_video_with_anchor→shot_video_gen</code>；</li>
+      <li><b>覆盖优先级</b>：出图执行器现在会按映射<strong>优先读取</strong> <code>templates/user_custom/</code> 下你导入的自定义模板；没有自定义覆盖时，回落到系统内置模板（旧行为不变）；</li>
+      <li><b>模板无关注入</b>：自定义模板采用通用参数注入（底模 / 正反向提示词 / 种子 / 步数 / CFG / 宽高，图生图另含初始图与重绘幅度），不再依赖硬编码节点手术。</li>
+    </ul>
+    <div class="alert warn">
+      <b>仍保留的诚实边界（设计取舍，非缺陷）：</b>
+      <ul>
+        <li><code>scene_genesis</code>（场景首图）目前<strong>没有对应生产任务类型</strong>，它的自定义模板仍不会应用到出图；</li>
+        <li>自定义模板走"模板无关注入"。若你的工作流依赖<strong>特殊的 IP-Adapter 人脸锁定 / LoRA 节点硬接线</strong>，这类复杂接线仍由系统内置模板负责，自定义模板不会自动复刻。需要强一致性时优先用系统模板。</li>
+      </ul>
+    </div>
+    <div class="alert info">
+      <b>怎么确认你的模板真的生效了？</b><br>
+      导入并"验证可用"通过后，到项目中心对应阶段（文生图→P3、角色卡→P1、视频→P4）出一张图，看是否沿用了你导入的工作流底模与参数。平台已加回归测试 <code>test_template_production_linkage.py</code>（6 项全过），确保映射与覆盖逻辑持续正确。
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section id="s10">
+    <h2><span class="n">10</span>术语表</h2>
+    <table>
+      <tr><th>词</th><th>意思</th></tr>
+      <tr><td>ComfyUI</td><td>一个用"节点连线"方式画图的 AI 工具，工作流可导出成 JSON。</td></tr>
+      <tr><td>工作流 / Workflow</td><td>ComfyUI 里一连串出图步骤的集合，导出即 JSON。</td></tr>
+      <tr><td>占位符</td><td>模板里用 <code>{{...}}</code> 标出的"待填位置"，如提示词、尺寸。</td></tr>
+      <tr><td>任务类型 / task_type</td><td>平台规定的 6 个固定用途标签（见第 ⑥ 节）。</td></tr>
+      <tr><td>导演 Agent</td><td>平台里统筹五个阶段的"总指挥"智能体。</td></tr>
+      <tr><td>P1–P5</td><td>五个创作阶段：P1 资产初始化 / P2 分镜 / P3 分镜编辑出图 / P4 视频 / P5 合成。</td></tr>
+      <tr><td>user_custom 目录</td><td>你通过本页导入的自定义模板的存放位置。</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    万能短剧 AI 创作平台 · 模板功能小白手册 · 更新于 2026-08-17<br>
+    本手册基于实机验证（接口返回 200 / 源码逐行核对 / 回归测试）编写，第 ⑨ 节记录模板接入状态与修复说明。
+  </footer>
+
+</div>
+</body>
+</html>

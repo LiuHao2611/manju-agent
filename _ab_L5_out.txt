@@ -1,0 +1,234 @@
+✓ updream官网-AI视频创作助手
+  https://www.updream.cn/
+
+✓ Done
+
+node.exe : ✗ Unknown action '/' for find. Valid actions: click, fill, check, ho
+ver, text.
+所在位置 行:445 字符: 59
++ ... ing]::UTF8; & "C:\Users\L\.workbuddy\binaries\node\versions\22.22.2-3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (✗ Unknown actio...k, hover, text. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+✓ Done
+
+✓ Screenshot saved to D:AImanju_agent_ab_L5.png
+
+- generic
+  - generic [ref=e1] clickable [onclick]
+    - generic
+      - generic
+        - image "logo"
+        - navigation "全局导航" [ref=e16]
+          - button "首页" [ref=e18]
+            - StaticText "首页"
+          - button "项目" [ref=e19]
+            - StaticText "项目"
+          - button "技能" [ref=e20]
+            - StaticText "技能"
+        - button "注册 / 登录" [ref=e17]
+      - generic
+        - generic
+          - generic
+            - heading "灵感，从这里开始" [level=1, ref=e28]
+              - image "灵感"
+              - StaticText "从这里开始"
+            - link "背景视频信息：updream特约导演，阿妖" [ref=e29]
+              - StaticText "updream特约导演"
+              - StaticText "阿妖"
+          - region "快速创作" [ref=e21]
+            - button "新建画布" [ref=e30]
+              - StaticText "新建画布"
+            - button "3D预演台" [ref=e31]
+              - StaticText "3D预演台"
+            - button "创作剧本" [ref=e32]
+              - StaticText "创作剧本"
+            - button "设计角色" [ref=e33]
+              - StaticText "设计角色"
+            - button "拆分分镜" [ref=e34]
+              - StaticText "拆分分镜"
+          - region "活动推荐" [ref=e22]
+            - button "updream×鸣潮AI创作大赛 瓜分丰厚现金奖励，优质作品可获积分报销" [ref=e39]
+              - strong
+                - StaticText "updream×鸣潮AI创作大赛"
+              - StaticText "瓜分丰厚现金奖励，优质作品可获积分报销"
+            - button "特约导演计划正式上线 提交作品链接，获得积分奖励" [ref=e40]
+              - strong
+                - StaticText "特约导演计划正式上线"
+              - StaticText "提交作品链接，获得积分奖励"
+            - button "updream × HiShorts! AI短片大赛开启 积分大奖曝光加持，提名作品将亮相HiShorts!线下展映" [ref=e41]
+              - strong
+                - StaticText "updream × HiShorts! AI短片大赛开启"
+              - StaticText "积分大奖曝光加持，提名作品将亮相HiShorts!线下展映"
+            - button "updream×DNF创作激励计划 模型素材可下载，AI导师原创skill直接用" [ref=e42]
+              - strong
+                - StaticText "updream×DNF创作激励计划"
+              - StaticText "模型素材可下载，AI导师原创skill直接用"
+            - button "预演台2.0更新 无需会员，一键生成3D场景建模" [ref=e43]
+              - strong
+                - StaticText "预演台2.0更新"
+              - StaticText "无需会员，一键生成3D场景建模"
+            - button "费那奇动画周 × updream AI动画特别展映征集" [ref=e44]
+              - strong
+                - StaticText "费那奇动画周 × updream"
+              - StaticText "AI动画特别展映征集"
+            - button "视频编辑功能，限时五折" [ref=e45]
+              - strong
+                - StaticText "视频编辑功能，限时五折"
+            - button "Seedance 2.0 Fast 限时5折 低至 0.07元/秒" [ref=e46]
+              - strong
+                - StaticText "Seedance 2.0 Fast 限时5折"
+              - StaticText "低至 0.07元/秒"
+            - button "上一个广告" [ref=e35]
+            - button "下一个广告" [ref=e36]
+            - generic "广告轮播位置"
+              - button "切换到第 1 个广告" [ref=e47]
+              - button "切换到第 2 个广告" [ref=e48]
+              - button "切换到第 3 个广告" [ref=e49]
+              - button "切换到第 4 个广告" [ref=e50]
+              - button "切换到第 5 个广告" [ref=e51]
+              - button "切换到第 6 个广告" [ref=e52]
+              - button "切换到第 7 个广告" [ref=e53]
+              - button "切换到第 8 个广告" [ref=e54]
+          - generic
+            - heading "精选技能" [level=2, ref=e37]
+            - button "查看全部" [ref=e38]
+              - StaticText "查看全部"
+              - image
+            - generic
+              - button "updream官方 使用次数 3.1k 图片风格迁移" [ref=e55]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "3.1k"
+                - StaticText "图片风格迁移"
+              - button "updream官方 使用次数 3.3w 剧本策划助手" [ref=e56]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "3.3w"
+                - StaticText "剧本策划助手"
+              - button "updream官方 使用次数 5.9k 剧本直出美术资产" [ref=e57]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "5.9k"
+                - StaticText "剧本直出美术资产"
+              - button "updream官方 使用次数 1.7w 剧本转分镜故事板" [ref=e58]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "1.7w"
+                - StaticText "剧本转分镜故事板"
+              - button "updream官方 使用次数 1.5w 剧本转视频提示词" [ref=e59]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "1.5w"
+                - StaticText "剧本转视频提示词"
+              - button "updream官方 使用次数 1w 人物多视角生成" [ref=e60]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "1w"
+                - StaticText "人物多视角生成"
+              - button "updream官方 使用次数 4.4k 问题视频返修" [ref=e61]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "4.4k"
+                - StaticText "问题视频返修"
+              - button "updream官方 使用次数 1.8k B站视频创作监修" [ref=e62]
+                - generic
+                  - Video
+                  - StaticText "updream官方"
+                  - StaticText "使用次数"
+                  - StaticText " "
+                  - StaticText "1.8k"
+                - StaticText "B站视频创作监修"
+          - button "用户协议" [ref=e23]
+          - StaticText "|"
+          - button "隐私政策" [ref=e24]
+          - StaticText "|"
+          - button "特别鸣谢" [ref=e25]
+          - button "知识产权及用户合规声明" [ref=e26]
+          - link "蜀ICP备2025153849号" [ref=e27]
+  - generic
+    - StaticText "积分详情"
+    - button [ref=e12]
+      - image
+  - StaticText "当前剩余积分"
+  - StaticText "—"
+  - StaticText "="
+  - StaticText "长期积分"
+  - StaticText "—"
+  - StaticText "+"
+  - generic
+    - StaticText "短期积分"
+    - button [ref=e13]
+    - StaticText "—"
+  - button "购买积分" [ref=e2]
+  - generic
+    - StaticText "冻结积分"
+    - StaticText "0"
+  - StaticText "今日消耗"
+  - StaticText "0"
+  - StaticText "本月消耗"
+  - StaticText "0"
+  - button "积分计费表" [ref=e3]
+  - button "免费获取积分" [ref=e4]
+  - button "消耗明细" [ref=e5]
+  - button "发放记录" [ref=e6]
+  - StaticText "时间"
+  - StaticText "模型"
+  - StaticText "任务"
+  - StaticText "消耗积分"
+  - StaticText "暂无消费记录"
+  - generic
+    - StaticText "积分详情"
+    - button [ref=e14]
+      - image
+  - StaticText "当前剩余积分"
+  - StaticText "—"
+  - StaticText "="
+  - StaticText "长期积分"
+  - StaticText "—"
+  - StaticText "+"
+  - generic
+    - StaticText "短期积分"
+    - button [ref=e15]
+    - StaticText "—"
+  - button "购买积分" [ref=e7]
+  - generic
+    - StaticText "冻结积分"
+    - StaticText "0"
+  - StaticText "今日消耗"
+  - StaticText "0"
+  - StaticText "本月消耗"
+  - StaticText "0"
+  - button "积分计费表" [ref=e8]
+  - button "免费获取积分" [ref=e9]
+  - button "消耗明细" [ref=e10]
+  - button "发放记录" [ref=e11]
+  - StaticText "时间"
+  - StaticText "模型"
+  - StaticText "任务"
+  - StaticText "消耗积分"
+  - StaticText "暂无消费记录"

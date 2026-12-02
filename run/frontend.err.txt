@@ -1,0 +1,244 @@
+2026-09-10 23:43:02 [INFO] web_app >> AI 漫剧工坊 v2 已启动: http://localhost:8099 (logs -> d:\AI\logs\web_app.log)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57615)
+Traceback (most recent call last):
+  File "d:\AI\manju_agent\web_app.py", line 473, in _proxy_v1
+    with urllib.request.urlopen(req, timeout=1800) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "d:\AI\manju_agent\web_app.py", line 493, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "d:\AI\manju_agent\web_app.py", line 487, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58462)
+Traceback (most recent call last):
+  File "d:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "d:\AI\manju_agent\web_app.py", line 493, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "d:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.jpg run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.jpg bytes=58213
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc17879863318e4e6d.mp4 run= path=d:\AI\manju_agent\outputs\task_loc17879863318e4e6d.mp4 bytes=8449737
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787986322233349.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986322233349.mp4 bytes=8575606
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178798631810c387.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178798631810c387.mp4 bytes=12205393
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787986310bde79f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986310bde79f.mp4 bytes=9666917
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.jpg run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.jpg bytes=58213
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787947071491fd4.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787947071491fd4.mp4 bytes=11955544
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787946549007f51.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787946549007f51.mp4 bytes=8223515
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178794474357df65.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178794474357df65.mp4 bytes=12361367
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178794409009518f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178794409009518f.mp4 bytes=14962377
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787942077d9b17c.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787942077d9b17c.mp4 bytes=13455639
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787938764a7a952.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787938764a7a952.mp4 bytes=14505838
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_lt_retry_1.mp4 run= path=d:\AI\manju_agent\outputs\task_lt_retry_1.mp4 bytes=2312
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_ec8360fb-4887-4486-9af6-48847f1bb3db.mp4 run= path=d:\AI\manju_agent\outputs\task_ec8360fb-4887-4486-9af6-48847f1bb3db.mp4 bytes=2534
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_2e4a74bd-a41c-4564-9732-17a079c80a49.mp4 run= path=d:\AI\manju_agent\outputs\task_2e4a74bd-a41c-4564-9732-17a079c80a49.mp4 bytes=2937
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_387b6103-3d24-4ccd-8cb2-c754bdf1dd78.mp4 run= path=d:\AI\manju_agent\outputs\task_387b6103-3d24-4ccd-8cb2-c754bdf1dd78.mp4 bytes=4242
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_1a85909f-6d25-43d5-8414-8be0b645b213.mp4 run= path=d:\AI\manju_agent\outputs\synth_1a85909f-6d25-43d5-8414-8be0b645b213.mp4 bytes=2704
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1786096974b11f35.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1786096974b11f35.mp4 bytes=2664
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_0f79762b-8868-4dd8-b970-85627f64129b.mp4 run= path=d:\AI\manju_agent\outputs\synth_0f79762b-8868-4dd8-b970-85627f64129b.mp4 bytes=31693
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc17860918529b8f7f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc17860918529b8f7f.mp4 bytes=31654
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_syn17860910922aef48.mp4 run= path=d:\AI\manju_agent\outputs\task_syn17860910922aef48.mp4 bytes=34510
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1786090819473417.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1786090819473417.mp4 bytes=2695
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787986322233349.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986322233349.mp4 bytes=8575606
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc17879863318e4e6d.mp4 run= path=d:\AI\manju_agent\outputs\task_loc17879863318e4e6d.mp4 bytes=8449737
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178798631810c387.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178798631810c387.mp4 bytes=12205393
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 run= path=d:\AI\manju_agent\outputs\synth_cb862529-24b8-44bb-8930-fe597cc7556e.mp4 bytes=7024174
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787986310bde79f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986310bde79f.mp4 bytes=9666917
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787946549007f51.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787946549007f51.mp4 bytes=8223515
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787947071491fd4.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787947071491fd4.mp4 bytes=11955544
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178794474357df65.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178794474357df65.mp4 bytes=12361367
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787942077d9b17c.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787942077d9b17c.mp4 bytes=13455639
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178794409009518f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178794409009518f.mp4 bytes=14962377
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787938764a7a952.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787938764a7a952.mp4 bytes=14505838
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787986322233349.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986322233349.mp4 bytes=8575606
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787946549007f51.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787946549007f51.mp4 bytes=8223515
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787942077d9b17c.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787942077d9b17c.mp4 bytes=13455639
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178794409009518f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178794409009518f.mp4 bytes=14962377
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787947071491fd4.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787947071491fd4.mp4 bytes=11955544
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178794474357df65.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178794474357df65.mp4 bytes=12361367
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc17879863318e4e6d.mp4 run= path=d:\AI\manju_agent\outputs\task_loc17879863318e4e6d.mp4 bytes=8449737
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc1787986310bde79f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986310bde79f.mp4 bytes=9666917
+2026-09-11 00:04:21 [INFO] web_app [FILE] 200 name=task_loc178798631810c387.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178798631810c387.mp4 bytes=12205393
+2026-09-11 00:04:51 [INFO] web_app [FILE] 200 name=task_loc17879863318e4e6d.mp4 run= path=d:\AI\manju_agent\outputs\task_loc17879863318e4e6d.mp4 bytes=8449737
+2026-09-11 00:04:51 [INFO] web_app [FILE] 200 name=task_loc178798631810c387.mp4 run= path=d:\AI\manju_agent\outputs\task_loc178798631810c387.mp4 bytes=12205393
+2026-09-11 00:04:51 [INFO] web_app [FILE] 200 name=task_loc1787986310bde79f.mp4 run= path=d:\AI\manju_agent\outputs\task_loc1787986310bde79f.mp4 bytes=9666917
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60395)
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\client.py", line 1367, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\client.py", line 1413, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\client.py", line 1032, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socket.py", line 868, in create_connection
+    raise exceptions[0]
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socket.py", line 853, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "d:\AI\manju_agent\web_app.py", line 473, in _proxy_v1
+    with urllib.request.urlopen(req, timeout=1800) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 489, in open
+    response = self._open(req, data)
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\urllib\request.py", line 1322, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "d:\AI\manju_agent\web_app.py", line 493, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "d:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\AI\manju_agent\web_app.py", line 424, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------

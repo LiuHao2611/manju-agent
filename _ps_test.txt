@@ -1,0 +1,36 @@
+﻿hello-test
+C:\Users\L\.workbuddy\binaries\node\versions\22.22.2-3\node.exe
+PATH:
+E:\Program Files\WorkBuddy\resources\app.asar.unpacked\cli\vendor\shim\safe-bin;C:\Users\L\.workbuddy\binaries\node\versions\22.22.2-3;C:\Users\L\.workbuddy\binaries\node\versions\.locks;D:\AI\Python\Scripts\;D:\AI\Python\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\AskLink;C:\Program Files\Docker\Docker\resources\bin;E:\Program Files\QoderCN\bin;E:\Program Files\CodeArts Agent\bin;C:\Users\L\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\L\AppData\Local\Programs\Python\Python313\;C:\Users\L\.pyenv\pyenv-win\bin;C:\Users\L\.pyenv\pyenv-win\shims;C:\Users\L\AppData\Local\Microsoft\WindowsApps;C:\Users\L\AppData\Roaming\npm;C:\Users\L\AppData\Local\Microsoft\WinGet\Packages\aria2.aria2_Microsoft.Winget.Source_8wekyb3d8bbwe\aria2-1.37.0-win-64bit-build1;;D:\AI\tools\ffmpeg\ffmpeg-8.1.2-essentials_build\bin;C:\Users\L\AppData\Local\Programs\Ollama;E:\Program Files (x86)\CodeBuddy CN\bin;E:\Program Files (x86)\Qoder\bin;C:\Users\L\AppData\Local\Programs\Qoder IDE\bin;E:\Program Files (x86)\Comate\bin
+agent-browser.cmd FOUND
+global node_modules agent-browser FOUND
+
+Name              
+----              
+node_modules      
+agent-browser     
+agent-browser.cmd 
+agent-browser.ps1 
+dsh               
+dsh.cmd           
+dsh.ps1           
+playwright        
+playwright-cli    
+playwright-cli.cmd
+playwright-cli.ps1
+playwright.cmd    
+playwright.ps1    
+pn                
+pn.cmd            
+pn.ps1            
+pnpm              
+pnpm.cmd          
+pnpm.ps1          
+pnpx              
+pnpx.cmd          
+pnpx.ps1          
+pnx               
+pnx.cmd           
+pnx.ps1           
+
+

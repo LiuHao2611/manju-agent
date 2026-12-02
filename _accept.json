@@ -1,0 +1,27 @@
+{
+  "demoCount": 9,
+  "demoTitles": [
+    "雨夜·旧教学楼的秘密",
+    "剧本 · 三幕结构",
+    "角色 · 林浩",
+    "场景 · 旧教学楼走廊",
+    "分镜 · 开场 5 镜",
+    "关键帧 · 走廊逆光",
+    "视频 · 开场片段",
+    "配音 · 旁白",
+    "字幕 · 中英双语"
+  ],
+  "lodBeforeHover": "LOD full",
+  "inspEmpty": 0,
+  "inspInputs": 4,
+  "hoverIdx": 0,
+  "actionsOpacity": "1",
+  "afterDuplicate": 9,
+  "inspBefore": 9,
+  "afterInspDuplicate": 10,
+  "afterUndo": 9,
+  "bsub": " 节点式无限画布 · 9 卡片 / 9 连线  · 可执行 9 / 计划 9 ",
+  "lod": "LOD full",
+  "errors": [],
+  "failedRequests": []
+}

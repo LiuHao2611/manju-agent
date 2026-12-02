@@ -1,0 +1,32 @@
+<!-- 生图进度：实时展示当前任务整体进度 / 阶段步骤 / 节点详情（替代原服务状态条） -->
+    <div class="progress gen-progress" v-if="mode === 't2i' && (generating || task?.status === 'failed' || task?.status === 'cancelled')">
+      <div class="lab">
+        <span>{{ progressMsg || statusText }}</span>
+        <span>{{ doneCount }}/{{ totalCount }} 张 · {{ overallPercent }}%</span>
+      </div>
+      <el-progress :percentage="overallPercent"
+        :stroke-width="8" :color="['#8B7ED8', '#5A96E3']"
+        :status="task?.status==='failed' ? 'exception' : (task?.status==='cancelled' ? 'exception' : undefined)" />
+      <!-- 步骤级进度：当前步高亮 + 已完成打勾（附件 §4.2 步骤列表规范） -->
+      <div v-if="stageNow.stage" class="stage-steps">
+        <div v-for="(key, i) in STAGE_ORDER" :key="key" class="stage-step"
+          :class="{ done: i < stageIndex, active: i === stageIndex }">
+          <span class="step-mark">{{ i < stageIndex ? '✓' : (i + 1) }}</span>
+          <span class="step-label">{{ STAGE_LABELS[key] }}</span>
+        </div>
+      </div>
+      <!-- 节点级进度：像地铁/公交线路图，实时区分 已完成/正在执行/未执行 -->
+      <div v-if="wfStops.length" class="wf-line">
+        <div class="wf-line-head">
+          <span class="wf-line-title">工作流节点</span>
+          <span class="wf-count">{{ wfDoneCount }}/{{ wfNodeTotal }}</span>
+        </div>
+        <div class="wf-track">
+          <template v-for="(stop, i) in wfStops" :key="i">
+            <div class="wf-stop" :class="stop.state">
+              <span class="wf-dot">
+                <span v-if="stop.state === 'done'" class="wf-check">✓</span>
+              </span>
+              <span class="wf-name" :title="stop.label">{{ stop.label }}</span>
+            </div>
+            <div v-if="i < wfStops.length - 1" class="wf-rail" :class="{ passed: stop.state === 'done' }"></div>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="576" viewBox="0 0 1024 576">
+<defs>
+  <linearGradient id="csky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0D1B4C"/>
+    <stop offset="0.6" stop-color="#1A2F6B"/>
+    <stop offset="1" stop-color="#2A4180"/>
+  </linearGradient>
+  <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#37474F"/>
+    <stop offset="1" stop-color="#263238"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="576" fill="url(#csky)"/>
+<!-- 月亮星星 -->
+<circle cx="860" cy="96" r="40" fill="#FFF9C4"/>
+<circle cx="848" cy="86" r="32" fill="#FFFDE7"/>
+<circle cx="120" cy="80" r="4" fill="#FFF" opacity="0.9"/>
+<circle cx="240" cy="52" r="3" fill="#FFF" opacity="0.8"/>
+<circle cx="400" cy="110" r="4" fill="#FFF" opacity="0.85"/>
+<circle cx="560" cy="50" r="3" fill="#FFF" opacity="0.7"/>
+<circle cx="700" cy="140" r="4" fill="#FFF" opacity="0.8"/>
+<circle cx="180" cy="160" r="3" fill="#FFF" opacity="0.6"/>
+<!-- 远景建筑（低饱和剪影） -->
+<g fill="#24365E">
+  <rect x="0" y="210" width="120" height="200"/>
+  <rect x="120" y="160" width="100" height="250"/>
+  <rect x="220" y="240" width="130" height="170"/>
+  <rect x="680" y="190" width="110" height="220"/>
+  <rect x="790" y="140" width="140" height="270"/>
+  <rect x="930" y="230" width="94" height="180"/>
+</g>
+<!-- 中景建筑（窗黄光） -->
+<g fill="#16284E">
+  <rect x="330" y="140" width="160" height="280" rx="4"/>
+  <rect x="520" y="180" width="150" height="240" rx="4"/>
+</g>
+<g fill="#FFCA28" opacity="0.95">
+  <rect x="348" y="160" width="14" height="18"/>
+  <rect x="380" y="160" width="14" height="18"/>
+  <rect x="348" y="210" width="14" height="18"/>
+  <rect x="412" y="210" width="14" height="18"/>
+  <rect x="380" y="260" width="14" height="18"/>
+  <rect x="348" y="300" width="14" height="18"/>
+  <rect x="540" y="200" width="14" height="18"/>
+  <rect x="572" y="200" width="14" height="18"/>
+  <rect x="540" y="250" width="14" height="18"/>
+  <rect x="604" y="250" width="14" height="18"/>
+  <rect x="572" y="300" width="14" height="18"/>
+  <rect x="540" y="340" width="14" height="18"/>
+</g>
+<!-- 近景轮廓（暗） -->
+<g fill="#0E1A3A">
+  <rect x="0" y="380" width="260" height="60"/>
+  <rect x="764" y="360" width="260" height="80"/>
+</g>
+<!-- 霓虹招牌光晕 -->
+<g>
+  <rect x="60" y="380" width="150" height="44" rx="8" fill="#FF3D6E" opacity="0.9"/>
+  <rect x="66" y="386" width="138" height="32" rx="5" fill="#FF6B95"/>
+  <rect x="70" y="392" width="128" height="20" rx="4" fill="#FFF" opacity="0.9"/>
+  <rect x="70" y="392" width="70" height="20" rx="4" fill="#FFD54F"/>
+  <rect x="520" y="360" width="130" height="40" rx="8" fill="#4FC3F7" opacity="0.9"/>
+  <rect x="526" y="366" width="118" height="28" rx="5" fill="#B3E5FC"/>
+  <rect x="800" y="360" width="140" height="40" rx="8" fill="#66BB6A" opacity="0.9"/>
+  <rect x="806" y="366" width="128" height="28" rx="5" fill="#A5D6A7"/>
+</g>
+<!-- 路灯 -->
+<g>
+  <rect x="330" y="380" width="10" height="120" fill="#37474F"/>
+  <path d="M316,380 q24,-16 38,0" stroke="#37474F" stroke-width="8" fill="none"/>
+  <ellipse cx="332" cy="378" rx="26" ry="10" fill="#FFE082" opacity="0.35"/>
+  <rect x="680" y="380" width="10" height="120" fill="#37474F"/>
+  <path d="M666,380 q24,-16 38,0" stroke="#37474F" stroke-width="8" fill="none"/>
+  <ellipse cx="682" cy="378" rx="26" ry="10" fill="#FFE082" opacity="0.35"/>
+</g>
+<!-- 街道 -->
+<rect y="480" width="1024" height="96" fill="url(#street)"/>
+<path d="M0,480 L1024,480" stroke="#546E7A" stroke-width="6"/>
+<path d="M120,480 L240,576 M420,480 L300,576 M620,480 L740,576 M900,480 L820,576" stroke="#B0BEC5" stroke-width="6" opacity="0.4"/>
+<!-- 地面反光 -->
+<path d="M300,500 q120,40 240,0" stroke="#FFE082" stroke-width="5" opacity="0.25" fill="none" stroke-linecap="round"/>
+<path d="M560,530 q120,30 220,-6" stroke="#FFE082" stroke-width="5" opacity="0.2" fill="none" stroke-linecap="round"/>
+<!-- 井盖 -->
+<ellipse cx="512" cy="536" rx="34" ry="10" fill="#37474F" stroke="#455A64" stroke-width="4"/>
+</svg>

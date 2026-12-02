@@ -1,0 +1,1699 @@
+2026-09-17 20:16:16 [INFO] web_app >> AI 漫剧工坊 v2 已启动: http://localhost:8099 (logs -> D:\AI\logs\web_app.log)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51422)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 681, in do_POST
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51425)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51426)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51431)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+Exception occurred during processing of request from ('127.0.0.1', 51434)ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+----------------------------------------
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51428)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59489)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 681, in do_POST
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_3ac04d88ee96_0.png run= path=D:\AI\manju_agent\outputs\t2i_3ac04d88ee96_0.png bytes=755684
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_6ea4d1974e13_0.png run= path=D:\AI\manju_agent\outputs\t2i_6ea4d1974e13_0.png bytes=843090
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_a5a335229380_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5a335229380_0.png bytes=813019
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_101367f87e66_0.png run= path=D:\AI\manju_agent\outputs\t2i_101367f87e66_0.png bytes=683307
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_98e95b22accf_0.png run= path=D:\AI\manju_agent\outputs\t2i_98e95b22accf_0.png bytes=799937
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_45f0a49d6127_0.png run= path=D:\AI\manju_agent\outputs\t2i_45f0a49d6127_0.png bytes=773806
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_6d117be7cc43_0.png run= path=D:\AI\manju_agent\outputs\t2i_6d117be7cc43_0.png bytes=480388
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_3999f40f827e_0.png run= path=D:\AI\manju_agent\outputs\t2i_3999f40f827e_0.png bytes=1119529
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_c570473d640a_0.png run= path=D:\AI\manju_agent\outputs\t2i_c570473d640a_0.png bytes=1044737
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_99455abe5fd4_0.png run= path=D:\AI\manju_agent\outputs\t2i_99455abe5fd4_0.png bytes=1182315
+2026-09-17 21:37:26 [INFO] web_app [FILE] 200 name=t2i_3bb05a44e0a7_0.png run= path=D:\AI\manju_agent\outputs\t2i_3bb05a44e0a7_0.png bytes=1018751
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_a5de91845efd_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5de91845efd_0.png bytes=1186743
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_c2f008e5aba2_0.png run= path=D:\AI\manju_agent\outputs\t2i_c2f008e5aba2_0.png bytes=1164459
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_8fb23c226fde_0.png run= path=D:\AI\manju_agent\outputs\t2i_8fb23c226fde_0.png bytes=1095558
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_97b49848c77c_0.png run= path=D:\AI\manju_agent\outputs\t2i_97b49848c77c_0.png bytes=1318213
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_84cec0ca01f7_0.png run= path=D:\AI\manju_agent\outputs\t2i_84cec0ca01f7_0.png bytes=1103009
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_d737ae722fd2_0.png run= path=D:\AI\manju_agent\outputs\t2i_d737ae722fd2_0.png bytes=1054164
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_a711f06baefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_a711f06baefc_0.png bytes=1159998
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_d41113dc72e3_0.png run= path=D:\AI\manju_agent\outputs\t2i_d41113dc72e3_0.png bytes=878804
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_0b305eb4cefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_0b305eb4cefc_0.png bytes=794085
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_7c2972fe07d1_0.png run= path=D:\AI\manju_agent\outputs\t2i_7c2972fe07d1_0.png bytes=758993
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_c1189316e02d_0.png run= path=D:\AI\manju_agent\outputs\t2i_c1189316e02d_0.png bytes=806271
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_02a3168cf734_0.png run= path=D:\AI\manju_agent\outputs\t2i_02a3168cf734_0.png bytes=839974
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_02ddeb48687e_0.png run= path=D:\AI\manju_agent\outputs\t2i_02ddeb48687e_0.png bytes=790139
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_a9e73cc046b7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a9e73cc046b7_0.png bytes=868577
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_e498591ee7cc_0.png run= path=D:\AI\manju_agent\outputs\t2i_e498591ee7cc_0.png bytes=923089
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_d29762c08b60_0.png run= path=D:\AI\manju_agent\outputs\t2i_d29762c08b60_0.png bytes=836182
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_bb1bc86ed528_0.png run= path=D:\AI\manju_agent\outputs\t2i_bb1bc86ed528_0.png bytes=801127
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_4e0ef22d9125_0.png run= path=D:\AI\manju_agent\outputs\t2i_4e0ef22d9125_0.png bytes=913976
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_dfe76c05f71d_0.png run= path=D:\AI\manju_agent\outputs\t2i_dfe76c05f71d_0.png bytes=1039391
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_2149fda228bc_0.png run= path=D:\AI\manju_agent\outputs\t2i_2149fda228bc_0.png bytes=957368
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_9e634d17aeb3_0.png run= path=D:\AI\manju_agent\outputs\t2i_9e634d17aeb3_0.png bytes=604860
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_f02d3533013b_0.png run= path=D:\AI\manju_agent\outputs\t2i_f02d3533013b_0.png bytes=801047
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_2204119e8b5d_0.png run= path=D:\AI\manju_agent\outputs\t2i_2204119e8b5d_0.png bytes=853608
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_2f9171f06bc8_0.png run= path=D:\AI\manju_agent\outputs\t2i_2f9171f06bc8_0.png bytes=883711
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_2e6915adeba6_0.png run= path=D:\AI\manju_agent\outputs\t2i_2e6915adeba6_0.png bytes=695553
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_2175fce21be4_0.png run= path=D:\AI\manju_agent\outputs\t2i_2175fce21be4_0.png bytes=918541
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_188881a06914_0.png run= path=D:\AI\manju_agent\outputs\t2i_188881a06914_0.png bytes=657111
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_d3b883bf82e5_0.png run= path=D:\AI\manju_agent\outputs\t2i_d3b883bf82e5_0.png bytes=991018
+2026-09-17 21:37:27 [INFO] web_app [FILE] 200 name=t2i_b692503f3c08_0.png run= path=D:\AI\manju_agent\outputs\t2i_b692503f3c08_0.png bytes=949404
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56278)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49847)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+------------------------------------------------------------------------------------------------------------------------
+
+
+Exception occurred during processing of request fromException occurred during processing of request fromException occurred during processing of request from   ('127.0.0.1', 57369)('127.0.0.1', 57374)('127.0.0.1', 57376)
+
+
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+----------------------------------------ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+----------------------------------------
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_9cea2e505a08_0.png run= path=D:\AI\manju_agent\outputs\t2i_9cea2e505a08_0.png bytes=807484
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_3ac04d88ee96_0.png run= path=D:\AI\manju_agent\outputs\t2i_3ac04d88ee96_0.png bytes=755684
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_6ea4d1974e13_0.png run= path=D:\AI\manju_agent\outputs\t2i_6ea4d1974e13_0.png bytes=843090
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_45f0a49d6127_0.png run= path=D:\AI\manju_agent\outputs\t2i_45f0a49d6127_0.png bytes=773806
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_98e95b22accf_0.png run= path=D:\AI\manju_agent\outputs\t2i_98e95b22accf_0.png bytes=799937
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_a5a335229380_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5a335229380_0.png bytes=813019
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_6d117be7cc43_0.png run= path=D:\AI\manju_agent\outputs\t2i_6d117be7cc43_0.png bytes=480388
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_101367f87e66_0.png run= path=D:\AI\manju_agent\outputs\t2i_101367f87e66_0.png bytes=683307
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_3999f40f827e_0.png run= path=D:\AI\manju_agent\outputs\t2i_3999f40f827e_0.png bytes=1119529
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_c570473d640a_0.png run= path=D:\AI\manju_agent\outputs\t2i_c570473d640a_0.png bytes=1044737
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_99455abe5fd4_0.png run= path=D:\AI\manju_agent\outputs\t2i_99455abe5fd4_0.png bytes=1182315
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_3bb05a44e0a7_0.png run= path=D:\AI\manju_agent\outputs\t2i_3bb05a44e0a7_0.png bytes=1018751
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_a5de91845efd_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5de91845efd_0.png bytes=1186743
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_c2f008e5aba2_0.png run= path=D:\AI\manju_agent\outputs\t2i_c2f008e5aba2_0.png bytes=1164459
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_8fb23c226fde_0.png run= path=D:\AI\manju_agent\outputs\t2i_8fb23c226fde_0.png bytes=1095558
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_97b49848c77c_0.png run= path=D:\AI\manju_agent\outputs\t2i_97b49848c77c_0.png bytes=1318213
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_84cec0ca01f7_0.png run= path=D:\AI\manju_agent\outputs\t2i_84cec0ca01f7_0.png bytes=1103009
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_d737ae722fd2_0.png run= path=D:\AI\manju_agent\outputs\t2i_d737ae722fd2_0.png bytes=1054164
+2026-09-17 23:00:01 [INFO] web_app [FILE] 200 name=t2i_a711f06baefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_a711f06baefc_0.png bytes=1159998
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_d41113dc72e3_0.png run= path=D:\AI\manju_agent\outputs\t2i_d41113dc72e3_0.png bytes=878804
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_0b305eb4cefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_0b305eb4cefc_0.png bytes=794085
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_c1189316e02d_0.png run= path=D:\AI\manju_agent\outputs\t2i_c1189316e02d_0.png bytes=806271
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_7c2972fe07d1_0.png run= path=D:\AI\manju_agent\outputs\t2i_7c2972fe07d1_0.png bytes=758993
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_02a3168cf734_0.png run= path=D:\AI\manju_agent\outputs\t2i_02a3168cf734_0.png bytes=839974
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_02ddeb48687e_0.png run= path=D:\AI\manju_agent\outputs\t2i_02ddeb48687e_0.png bytes=790139
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_a9e73cc046b7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a9e73cc046b7_0.png bytes=868577
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_e498591ee7cc_0.png run= path=D:\AI\manju_agent\outputs\t2i_e498591ee7cc_0.png bytes=923089
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_d29762c08b60_0.png run= path=D:\AI\manju_agent\outputs\t2i_d29762c08b60_0.png bytes=836182
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_4e0ef22d9125_0.png run= path=D:\AI\manju_agent\outputs\t2i_4e0ef22d9125_0.png bytes=913976
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_bb1bc86ed528_0.png run= path=D:\AI\manju_agent\outputs\t2i_bb1bc86ed528_0.png bytes=801127
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_dfe76c05f71d_0.png run= path=D:\AI\manju_agent\outputs\t2i_dfe76c05f71d_0.png bytes=1039391
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_2149fda228bc_0.png run= path=D:\AI\manju_agent\outputs\t2i_2149fda228bc_0.png bytes=957368
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_9e634d17aeb3_0.png run= path=D:\AI\manju_agent\outputs\t2i_9e634d17aeb3_0.png bytes=604860
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_f02d3533013b_0.png run= path=D:\AI\manju_agent\outputs\t2i_f02d3533013b_0.png bytes=801047
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_2204119e8b5d_0.png run= path=D:\AI\manju_agent\outputs\t2i_2204119e8b5d_0.png bytes=853608
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_2f9171f06bc8_0.png run= path=D:\AI\manju_agent\outputs\t2i_2f9171f06bc8_0.png bytes=883711
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_2e6915adeba6_0.png run= path=D:\AI\manju_agent\outputs\t2i_2e6915adeba6_0.png bytes=695553
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_2175fce21be4_0.png run= path=D:\AI\manju_agent\outputs\t2i_2175fce21be4_0.png bytes=918541
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_d3b883bf82e5_0.png run= path=D:\AI\manju_agent\outputs\t2i_d3b883bf82e5_0.png bytes=991018
+2026-09-17 23:00:02 [INFO] web_app [FILE] 200 name=t2i_188881a06914_0.png run= path=D:\AI\manju_agent\outputs\t2i_188881a06914_0.png bytes=657111
+2026-09-17 23:09:36 [INFO] web_app [FILE] 200 name=t2i_af7ecea2c040_0.png run= path=D:\AI\manju_agent\outputs\t2i_af7ecea2c040_0.png bytes=726577
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64262)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64263)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+----------------------------------------
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+Exception occurred during processing of request from   File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+('127.0.0.1', 64269)
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64274)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+2026-09-17 23:13:15 [INFO] web_app [FILE] 200 name=t2i_3ac04d88ee96_0.png run= path=D:\AI\manju_agent\outputs\t2i_3ac04d88ee96_0.png bytes=755684
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_af7ecea2c040_0.png run= path=D:\AI\manju_agent\outputs\t2i_af7ecea2c040_0.png bytes=726577
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_9cea2e505a08_0.png run= path=D:\AI\manju_agent\outputs\t2i_9cea2e505a08_0.png bytes=807484
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_a5a335229380_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5a335229380_0.png bytes=813019
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_6ea4d1974e13_0.png run= path=D:\AI\manju_agent\outputs\t2i_6ea4d1974e13_0.png bytes=843090
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_45f0a49d6127_0.png run= path=D:\AI\manju_agent\outputs\t2i_45f0a49d6127_0.png bytes=773806
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_c570473d640a_0.png run= path=D:\AI\manju_agent\outputs\t2i_c570473d640a_0.png bytes=1044737
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_101367f87e66_0.png run= path=D:\AI\manju_agent\outputs\t2i_101367f87e66_0.png bytes=683307
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_a9e73cc046b7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a9e73cc046b7_0.png bytes=868577
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_84cec0ca01f7_0.png run= path=D:\AI\manju_agent\outputs\t2i_84cec0ca01f7_0.png bytes=1103009
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_c2f008e5aba2_0.png run= path=D:\AI\manju_agent\outputs\t2i_c2f008e5aba2_0.png bytes=1164459
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_3bb05a44e0a7_0.png run= path=D:\AI\manju_agent\outputs\t2i_3bb05a44e0a7_0.png bytes=1018751
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_dfe76c05f71d_0.png run= path=D:\AI\manju_agent\outputs\t2i_dfe76c05f71d_0.png bytes=1039391
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_7c2972fe07d1_0.png run= path=D:\AI\manju_agent\outputs\t2i_7c2972fe07d1_0.png bytes=758993
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_d29762c08b60_0.png run= path=D:\AI\manju_agent\outputs\t2i_d29762c08b60_0.png bytes=836182
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_4e0ef22d9125_0.png run= path=D:\AI\manju_agent\outputs\t2i_4e0ef22d9125_0.png bytes=913976
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_a711f06baefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_a711f06baefc_0.png bytes=1159998
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_c1189316e02d_0.png run= path=D:\AI\manju_agent\outputs\t2i_c1189316e02d_0.png bytes=806271
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_2149fda228bc_0.png run= path=D:\AI\manju_agent\outputs\t2i_2149fda228bc_0.png bytes=957368
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_98e95b22accf_0.png run= path=D:\AI\manju_agent\outputs\t2i_98e95b22accf_0.png bytes=799937
+2026-09-17 23:13:16 [INFO] web_app [FILE] 200 name=t2i_f02d3533013b_0.png run= path=D:\AI\manju_agent\outputs\t2i_f02d3533013b_0.png bytes=801047
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_0b305eb4cefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_0b305eb4cefc_0.png bytes=794085
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_d41113dc72e3_0.png run= path=D:\AI\manju_agent\outputs\t2i_d41113dc72e3_0.png bytes=878804
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_97b49848c77c_0.png run= path=D:\AI\manju_agent\outputs\t2i_97b49848c77c_0.png bytes=1318213
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_a5de91845efd_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5de91845efd_0.png bytes=1186743
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_6d117be7cc43_0.png run= path=D:\AI\manju_agent\outputs\t2i_6d117be7cc43_0.png bytes=480388
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_02a3168cf734_0.png run= path=D:\AI\manju_agent\outputs\t2i_02a3168cf734_0.png bytes=839974
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_02ddeb48687e_0.png run= path=D:\AI\manju_agent\outputs\t2i_02ddeb48687e_0.png bytes=790139
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_8fb23c226fde_0.png run= path=D:\AI\manju_agent\outputs\t2i_8fb23c226fde_0.png bytes=1095558
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_9e634d17aeb3_0.png run= path=D:\AI\manju_agent\outputs\t2i_9e634d17aeb3_0.png bytes=604860
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_99455abe5fd4_0.png run= path=D:\AI\manju_agent\outputs\t2i_99455abe5fd4_0.png bytes=1182315
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_bb1bc86ed528_0.png run= path=D:\AI\manju_agent\outputs\t2i_bb1bc86ed528_0.png bytes=801127
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_3999f40f827e_0.png run= path=D:\AI\manju_agent\outputs\t2i_3999f40f827e_0.png bytes=1119529
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_e498591ee7cc_0.png run= path=D:\AI\manju_agent\outputs\t2i_e498591ee7cc_0.png bytes=923089
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_d737ae722fd2_0.png run= path=D:\AI\manju_agent\outputs\t2i_d737ae722fd2_0.png bytes=1054164
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_2204119e8b5d_0.png run= path=D:\AI\manju_agent\outputs\t2i_2204119e8b5d_0.png bytes=853608
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_2f9171f06bc8_0.png run= path=D:\AI\manju_agent\outputs\t2i_2f9171f06bc8_0.png bytes=883711
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_2e6915adeba6_0.png run= path=D:\AI\manju_agent\outputs\t2i_2e6915adeba6_0.png bytes=695553
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_2175fce21be4_0.png run= path=D:\AI\manju_agent\outputs\t2i_2175fce21be4_0.png bytes=918541
+2026-09-17 23:13:17 [INFO] web_app [FILE] 200 name=t2i_188881a06914_0.png run= path=D:\AI\manju_agent\outputs\t2i_188881a06914_0.png bytes=657111
+2026-09-17 23:16:23 [INFO] web_app [FILE] 200 name=t2i_a33b76eea8e7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a33b76eea8e7_0.png bytes=756997
+2026-09-17 23:22:36 [INFO] web_app [FILE] 200 name=t2i_a3a8f263a3ec_0.png run= path=D:\AI\manju_agent\outputs\t2i_a3a8f263a3ec_0.png bytes=862854
+2026-09-17 23:22:41 [INFO] web_app [FILE] 200 name=t2i_a33b76eea8e7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a33b76eea8e7_0.png bytes=756997
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_a3a8f263a3ec_0.png run= path=D:\AI\manju_agent\outputs\t2i_a3a8f263a3ec_0.png bytes=862854
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_a33b76eea8e7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a33b76eea8e7_0.png bytes=756997
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_6ea4d1974e13_0.png run= path=D:\AI\manju_agent\outputs\t2i_6ea4d1974e13_0.png bytes=843090
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_3ac04d88ee96_0.png run= path=D:\AI\manju_agent\outputs\t2i_3ac04d88ee96_0.png bytes=755684
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_9cea2e505a08_0.png run= path=D:\AI\manju_agent\outputs\t2i_9cea2e505a08_0.png bytes=807484
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_af7ecea2c040_0.png run= path=D:\AI\manju_agent\outputs\t2i_af7ecea2c040_0.png bytes=726577
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_a5a335229380_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5a335229380_0.png bytes=813019
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_45f0a49d6127_0.png run= path=D:\AI\manju_agent\outputs\t2i_45f0a49d6127_0.png bytes=773806
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_98e95b22accf_0.png run= path=D:\AI\manju_agent\outputs\t2i_98e95b22accf_0.png bytes=799937
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_101367f87e66_0.png run= path=D:\AI\manju_agent\outputs\t2i_101367f87e66_0.png bytes=683307
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_6d117be7cc43_0.png run= path=D:\AI\manju_agent\outputs\t2i_6d117be7cc43_0.png bytes=480388
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_3999f40f827e_0.png run= path=D:\AI\manju_agent\outputs\t2i_3999f40f827e_0.png bytes=1119529
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_c570473d640a_0.png run= path=D:\AI\manju_agent\outputs\t2i_c570473d640a_0.png bytes=1044737
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_99455abe5fd4_0.png run= path=D:\AI\manju_agent\outputs\t2i_99455abe5fd4_0.png bytes=1182315
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_3bb05a44e0a7_0.png run= path=D:\AI\manju_agent\outputs\t2i_3bb05a44e0a7_0.png bytes=1018751
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_a5de91845efd_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5de91845efd_0.png bytes=1186743
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_c2f008e5aba2_0.png run= path=D:\AI\manju_agent\outputs\t2i_c2f008e5aba2_0.png bytes=1164459
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_8fb23c226fde_0.png run= path=D:\AI\manju_agent\outputs\t2i_8fb23c226fde_0.png bytes=1095558
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_97b49848c77c_0.png run= path=D:\AI\manju_agent\outputs\t2i_97b49848c77c_0.png bytes=1318213
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_84cec0ca01f7_0.png run= path=D:\AI\manju_agent\outputs\t2i_84cec0ca01f7_0.png bytes=1103009
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_d737ae722fd2_0.png run= path=D:\AI\manju_agent\outputs\t2i_d737ae722fd2_0.png bytes=1054164
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_a711f06baefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_a711f06baefc_0.png bytes=1159998
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_d41113dc72e3_0.png run= path=D:\AI\manju_agent\outputs\t2i_d41113dc72e3_0.png bytes=878804
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_0b305eb4cefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_0b305eb4cefc_0.png bytes=794085
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_7c2972fe07d1_0.png run= path=D:\AI\manju_agent\outputs\t2i_7c2972fe07d1_0.png bytes=758993
+2026-09-17 23:22:53 [INFO] web_app [FILE] 200 name=t2i_c1189316e02d_0.png run= path=D:\AI\manju_agent\outputs\t2i_c1189316e02d_0.png bytes=806271
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_02ddeb48687e_0.png run= path=D:\AI\manju_agent\outputs\t2i_02ddeb48687e_0.png bytes=790139
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_02a3168cf734_0.png run= path=D:\AI\manju_agent\outputs\t2i_02a3168cf734_0.png bytes=839974
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_a9e73cc046b7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a9e73cc046b7_0.png bytes=868577
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_e498591ee7cc_0.png run= path=D:\AI\manju_agent\outputs\t2i_e498591ee7cc_0.png bytes=923089
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_d29762c08b60_0.png run= path=D:\AI\manju_agent\outputs\t2i_d29762c08b60_0.png bytes=836182
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_bb1bc86ed528_0.png run= path=D:\AI\manju_agent\outputs\t2i_bb1bc86ed528_0.png bytes=801127
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_4e0ef22d9125_0.png run= path=D:\AI\manju_agent\outputs\t2i_4e0ef22d9125_0.png bytes=913976
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_dfe76c05f71d_0.png run= path=D:\AI\manju_agent\outputs\t2i_dfe76c05f71d_0.png bytes=1039391
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_2149fda228bc_0.png run= path=D:\AI\manju_agent\outputs\t2i_2149fda228bc_0.png bytes=957368
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_f02d3533013b_0.png run= path=D:\AI\manju_agent\outputs\t2i_f02d3533013b_0.png bytes=801047
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_2204119e8b5d_0.png run= path=D:\AI\manju_agent\outputs\t2i_2204119e8b5d_0.png bytes=853608
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_2f9171f06bc8_0.png run= path=D:\AI\manju_agent\outputs\t2i_2f9171f06bc8_0.png bytes=883711
+2026-09-17 23:22:54 [INFO] web_app [FILE] 200 name=t2i_2e6915adeba6_0.png run= path=D:\AI\manju_agent\outputs\t2i_2e6915adeba6_0.png bytes=695553
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53694)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 681, in do_POST
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53733)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 681, in do_POST
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_a33b76eea8e7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a33b76eea8e7_0.png bytes=756997
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_af7ecea2c040_0.png run= path=D:\AI\manju_agent\outputs\t2i_af7ecea2c040_0.png bytes=726577
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_a3a8f263a3ec_0.png run= path=D:\AI\manju_agent\outputs\t2i_a3a8f263a3ec_0.png bytes=862854
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_6ea4d1974e13_0.png run= path=D:\AI\manju_agent\outputs\t2i_6ea4d1974e13_0.png bytes=843090
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_3ac04d88ee96_0.png run= path=D:\AI\manju_agent\outputs\t2i_3ac04d88ee96_0.png bytes=755684
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_9cea2e505a08_0.png run= path=D:\AI\manju_agent\outputs\t2i_9cea2e505a08_0.png bytes=807484
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_a5a335229380_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5a335229380_0.png bytes=813019
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_45f0a49d6127_0.png run= path=D:\AI\manju_agent\outputs\t2i_45f0a49d6127_0.png bytes=773806
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_98e95b22accf_0.png run= path=D:\AI\manju_agent\outputs\t2i_98e95b22accf_0.png bytes=799937
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_101367f87e66_0.png run= path=D:\AI\manju_agent\outputs\t2i_101367f87e66_0.png bytes=683307
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_6d117be7cc43_0.png run= path=D:\AI\manju_agent\outputs\t2i_6d117be7cc43_0.png bytes=480388
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_3999f40f827e_0.png run= path=D:\AI\manju_agent\outputs\t2i_3999f40f827e_0.png bytes=1119529
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_c570473d640a_0.png run= path=D:\AI\manju_agent\outputs\t2i_c570473d640a_0.png bytes=1044737
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_99455abe5fd4_0.png run= path=D:\AI\manju_agent\outputs\t2i_99455abe5fd4_0.png bytes=1182315
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_3bb05a44e0a7_0.png run= path=D:\AI\manju_agent\outputs\t2i_3bb05a44e0a7_0.png bytes=1018751
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_a5de91845efd_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5de91845efd_0.png bytes=1186743
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_c2f008e5aba2_0.png run= path=D:\AI\manju_agent\outputs\t2i_c2f008e5aba2_0.png bytes=1164459
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_8fb23c226fde_0.png run= path=D:\AI\manju_agent\outputs\t2i_8fb23c226fde_0.png bytes=1095558
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_97b49848c77c_0.png run= path=D:\AI\manju_agent\outputs\t2i_97b49848c77c_0.png bytes=1318213
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_84cec0ca01f7_0.png run= path=D:\AI\manju_agent\outputs\t2i_84cec0ca01f7_0.png bytes=1103009
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_d737ae722fd2_0.png run= path=D:\AI\manju_agent\outputs\t2i_d737ae722fd2_0.png bytes=1054164
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_a711f06baefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_a711f06baefc_0.png bytes=1159998
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_d41113dc72e3_0.png run= path=D:\AI\manju_agent\outputs\t2i_d41113dc72e3_0.png bytes=878804
+2026-09-17 23:45:36 [INFO] web_app [FILE] 200 name=t2i_0b305eb4cefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_0b305eb4cefc_0.png bytes=794085
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_7c2972fe07d1_0.png run= path=D:\AI\manju_agent\outputs\t2i_7c2972fe07d1_0.png bytes=758993
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_c1189316e02d_0.png run= path=D:\AI\manju_agent\outputs\t2i_c1189316e02d_0.png bytes=806271
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_02a3168cf734_0.png run= path=D:\AI\manju_agent\outputs\t2i_02a3168cf734_0.png bytes=839974
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_02ddeb48687e_0.png run= path=D:\AI\manju_agent\outputs\t2i_02ddeb48687e_0.png bytes=790139
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_a9e73cc046b7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a9e73cc046b7_0.png bytes=868577
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_e498591ee7cc_0.png run= path=D:\AI\manju_agent\outputs\t2i_e498591ee7cc_0.png bytes=923089
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_d29762c08b60_0.png run= path=D:\AI\manju_agent\outputs\t2i_d29762c08b60_0.png bytes=836182
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_bb1bc86ed528_0.png run= path=D:\AI\manju_agent\outputs\t2i_bb1bc86ed528_0.png bytes=801127
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_4e0ef22d9125_0.png run= path=D:\AI\manju_agent\outputs\t2i_4e0ef22d9125_0.png bytes=913976
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_dfe76c05f71d_0.png run= path=D:\AI\manju_agent\outputs\t2i_dfe76c05f71d_0.png bytes=1039391
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_2149fda228bc_0.png run= path=D:\AI\manju_agent\outputs\t2i_2149fda228bc_0.png bytes=957368
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_9e634d17aeb3_0.png run= path=D:\AI\manju_agent\outputs\t2i_9e634d17aeb3_0.png bytes=604860
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_2204119e8b5d_0.png run= path=D:\AI\manju_agent\outputs\t2i_2204119e8b5d_0.png bytes=853608
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_f02d3533013b_0.png run= path=D:\AI\manju_agent\outputs\t2i_f02d3533013b_0.png bytes=801047
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_2f9171f06bc8_0.png run= path=D:\AI\manju_agent\outputs\t2i_2f9171f06bc8_0.png bytes=883711
+2026-09-17 23:45:37 [INFO] web_app [FILE] 200 name=t2i_2e6915adeba6_0.png run= path=D:\AI\manju_agent\outputs\t2i_2e6915adeba6_0.png bytes=695553
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_a3a8f263a3ec_0.png run= path=D:\AI\manju_agent\outputs\t2i_a3a8f263a3ec_0.png bytes=862854
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_a33b76eea8e7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a33b76eea8e7_0.png bytes=756997
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_af7ecea2c040_0.png run= path=D:\AI\manju_agent\outputs\t2i_af7ecea2c040_0.png bytes=726577
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_9cea2e505a08_0.png run= path=D:\AI\manju_agent\outputs\t2i_9cea2e505a08_0.png bytes=807484
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_3ac04d88ee96_0.png run= path=D:\AI\manju_agent\outputs\t2i_3ac04d88ee96_0.png bytes=755684
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_6ea4d1974e13_0.png run= path=D:\AI\manju_agent\outputs\t2i_6ea4d1974e13_0.png bytes=843090
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_45f0a49d6127_0.png run= path=D:\AI\manju_agent\outputs\t2i_45f0a49d6127_0.png bytes=773806
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_a5a335229380_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5a335229380_0.png bytes=813019
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_98e95b22accf_0.png run= path=D:\AI\manju_agent\outputs\t2i_98e95b22accf_0.png bytes=799937
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_101367f87e66_0.png run= path=D:\AI\manju_agent\outputs\t2i_101367f87e66_0.png bytes=683307
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_6d117be7cc43_0.png run= path=D:\AI\manju_agent\outputs\t2i_6d117be7cc43_0.png bytes=480388
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_3999f40f827e_0.png run= path=D:\AI\manju_agent\outputs\t2i_3999f40f827e_0.png bytes=1119529
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_c570473d640a_0.png run= path=D:\AI\manju_agent\outputs\t2i_c570473d640a_0.png bytes=1044737
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_99455abe5fd4_0.png run= path=D:\AI\manju_agent\outputs\t2i_99455abe5fd4_0.png bytes=1182315
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_3bb05a44e0a7_0.png run= path=D:\AI\manju_agent\outputs\t2i_3bb05a44e0a7_0.png bytes=1018751
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_a5de91845efd_0.png run= path=D:\AI\manju_agent\outputs\t2i_a5de91845efd_0.png bytes=1186743
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_8fb23c226fde_0.png run= path=D:\AI\manju_agent\outputs\t2i_8fb23c226fde_0.png bytes=1095558
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_c2f008e5aba2_0.png run= path=D:\AI\manju_agent\outputs\t2i_c2f008e5aba2_0.png bytes=1164459
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_97b49848c77c_0.png run= path=D:\AI\manju_agent\outputs\t2i_97b49848c77c_0.png bytes=1318213
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_84cec0ca01f7_0.png run= path=D:\AI\manju_agent\outputs\t2i_84cec0ca01f7_0.png bytes=1103009
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_d737ae722fd2_0.png run= path=D:\AI\manju_agent\outputs\t2i_d737ae722fd2_0.png bytes=1054164
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_a711f06baefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_a711f06baefc_0.png bytes=1159998
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_d41113dc72e3_0.png run= path=D:\AI\manju_agent\outputs\t2i_d41113dc72e3_0.png bytes=878804
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_0b305eb4cefc_0.png run= path=D:\AI\manju_agent\outputs\t2i_0b305eb4cefc_0.png bytes=794085
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_7c2972fe07d1_0.png run= path=D:\AI\manju_agent\outputs\t2i_7c2972fe07d1_0.png bytes=758993
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_c1189316e02d_0.png run= path=D:\AI\manju_agent\outputs\t2i_c1189316e02d_0.png bytes=806271
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_02a3168cf734_0.png run= path=D:\AI\manju_agent\outputs\t2i_02a3168cf734_0.png bytes=839974
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_02ddeb48687e_0.png run= path=D:\AI\manju_agent\outputs\t2i_02ddeb48687e_0.png bytes=790139
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_a9e73cc046b7_0.png run= path=D:\AI\manju_agent\outputs\t2i_a9e73cc046b7_0.png bytes=868577
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_e498591ee7cc_0.png run= path=D:\AI\manju_agent\outputs\t2i_e498591ee7cc_0.png bytes=923089
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_d29762c08b60_0.png run= path=D:\AI\manju_agent\outputs\t2i_d29762c08b60_0.png bytes=836182
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_bb1bc86ed528_0.png run= path=D:\AI\manju_agent\outputs\t2i_bb1bc86ed528_0.png bytes=801127
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_4e0ef22d9125_0.png run= path=D:\AI\manju_agent\outputs\t2i_4e0ef22d9125_0.png bytes=913976
+2026-09-18 00:03:10 [INFO] web_app [FILE] 200 name=t2i_dfe76c05f71d_0.png run= path=D:\AI\manju_agent\outputs\t2i_dfe76c05f71d_0.png bytes=1039391
+2026-09-18 00:03:11 [INFO] web_app [FILE] 200 name=t2i_2149fda228bc_0.png run= path=D:\AI\manju_agent\outputs\t2i_2149fda228bc_0.png bytes=957368
+2026-09-18 00:03:11 [INFO] web_app [FILE] 200 name=t2i_9e634d17aeb3_0.png run= path=D:\AI\manju_agent\outputs\t2i_9e634d17aeb3_0.png bytes=604860
+2026-09-18 00:03:11 [INFO] web_app [FILE] 200 name=t2i_f02d3533013b_0.png run= path=D:\AI\manju_agent\outputs\t2i_f02d3533013b_0.png bytes=801047
+2026-09-18 00:03:11 [INFO] web_app [FILE] 200 name=t2i_2204119e8b5d_0.png run= path=D:\AI\manju_agent\outputs\t2i_2204119e8b5d_0.png bytes=853608
+2026-09-18 00:03:11 [INFO] web_app [FILE] 200 name=t2i_2f9171f06bc8_0.png run= path=D:\AI\manju_agent\outputs\t2i_2f9171f06bc8_0.png bytes=883711
+2026-09-18 00:03:11 [INFO] web_app [FILE] 200 name=t2i_2e6915adeba6_0.png run= path=D:\AI\manju_agent\outputs\t2i_2e6915adeba6_0.png bytes=695553
+2026-09-18 00:14:12 [INFO] web_app [FILE] 200 name=t2i_debc9af6d914_0.png run= path=D:\AI\manju_agent\outputs\t2i_debc9af6d914_0.png bytes=678342
+2026-09-18 07:42:38 [INFO] web_app [FILE] 200 name=t2i_debc9af6d914_0.png run= path=D:\AI\manju_agent\outputs\t2i_debc9af6d914_0.png bytes=678342
+2026-09-18 07:42:38 [INFO] web_app [FILE] 200 name=t2i_cc8c18a9e88d_0.png run= path=D:\AI\manju_agent\outputs\t2i_cc8c18a9e88d_0.png bytes=684490
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50901)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50902)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50904)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50903)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50905)
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+
+During handling of the above exception, another exception occurred:
+
+
+During handling of the above exception, another exception occurred:
+
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+----------------------------------------
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+2026-09-18 07:52:28 [INFO] web_app [FILE] 200 name=t2i_964aa0746e7a_0.png run= path=D:\AI\manju_agent\outputs\t2i_964aa0746e7a_0.png bytes=690640
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50913)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51268)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51972)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 480, in _proxy_v1
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51974)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 480, in _proxy_v1
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51981)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 480, in _proxy_v1
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 52867)
+Traceback (most recent call last):
+  File "D:\AI\manju_agent\web_app.py", line 481, in _proxy_v1
+    self.wfile.write(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 599, in do_GET
+    if self._proxy_v1(): return
+       ~~~~~~~~~~~~~~^^
+  File "D:\AI\manju_agent\web_app.py", line 489, in _proxy_v1
+    self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI\manju_agent\web_app.py", line 423, in _send
+    self.end_headers()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 549, in end_headers
+    self.flush_headers()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 553, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\L\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+2026-09-18 08:23:32 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-standard_portrait.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-standard_portrait.png bytes=388281
+2026-09-18 08:23:32 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-styling.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-styling.png bytes=378151
+2026-09-18 08:23:32 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-side_full.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-side_full.png bytes=199318
+2026-09-18 08:23:32 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-back_full.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-back_full.png bytes=252712
+2026-09-18 08:23:32 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_half.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_half.png bytes=398100
+2026-09-18 08:23:32 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_full.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_full.png bytes=265893
+2026-09-18 08:26:50 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-standard_portrait.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-standard_portrait.png bytes=388281
+2026-09-18 08:26:54 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-styling.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-styling.png bytes=378151
+2026-09-18 08:26:54 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_half.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_half.png bytes=398100
+2026-09-18 08:26:54 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-side_full.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-side_full.png bytes=199318
+2026-09-18 08:26:54 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_full.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-front_full.png bytes=265893
+2026-09-18 08:26:54 [INFO] web_app [FILE] 200 name=ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-back_full.png run= path=D:\AI\manju_agent\server\outputs\references\ref-4e5fcc48-77d0-48d0-b45c-5c621584a4b6-back_full.png bytes=252712

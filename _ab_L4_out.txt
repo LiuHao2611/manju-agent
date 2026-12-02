@@ -1,0 +1,9 @@
+node.exe : ✗ Invalid JSON input: expected value at line 1 column 1. Expected an
+ array of string arrays.
+所在位置 行:445 字符: 173
++ ... ding UTF8 | & "C:\Users\L\.workbuddy\binaries\node\versions\22.22.2-3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (✗ Invalid JSON ... string arrays. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

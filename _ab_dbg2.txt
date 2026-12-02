@@ -1,0 +1,2 @@
+﻿LOG EXISTS size=D:\AI\manju_agent\_ab_snap2.log.Length
+log exists True

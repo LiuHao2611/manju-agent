@@ -1,0 +1,1 @@
+const u=[{value:"midjourneyv7",label:"悠船 V7",version:"v7"},{value:"midjourneyv8-1",label:"悠船 V8.1",version:"v8.1"},{value:"midjourneyv8-2",label:"悠船 V8.2",version:"v8.2"}];function i(e,n){return e?n?.[e]??!0:!0}function o(e,n){const r=i(e,n);return r===!0||r==="test"}function t(e){return u.find(n=>n.version===e)?.value??u[0].value}export{u as M,t as g,o as i};

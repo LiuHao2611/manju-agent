@@ -1,0 +1,32 @@
+{
+ "url": "http://127.0.0.1:8900/conversation/20835792583519269",
+ "titleLeft": "",
+ "headerText": "已完成 1s",
+ "after": {
+  "url": "/conversation/20835792583519269",
+  "statusLine": "已完成 37s",
+  "flowLen": 127,
+  "hasUserMsg": true,
+  "emptyState": false,
+  "cards": 0,
+  "titles": [
+   "已完成 37s"
+  ],
+  "head": "用大约200字解释为什么天空是蓝色，并提到瑞利散射。验收mvi1xyen | 19:52 | WorkBuddy | 已完成 37s | 在线模型调用失败：<urlopen error [Errno 11001] getaddrinfo failed> | 19:52",
+  "topTitle": ""
+ },
+ "keyLogs": [
+  "log: [Main] Aegis monitoring initialized",
+  "log: [Web-SDK] initialized · direct provide (no bridge) · renderer providers attached",
+  "log: [startup-perf] Account first-frame {\"initialized\":true,\"hasAccount\":true,\"accountLoading\":false}",
+  "log: [ModuleRegistry] Registered: wechat-chat-history",
+  "info: [ConversationStarter] start intent blocked reason=history-not-ready run=1 conversationId=20835792583519269 sessionConversationId=20835792583519269 isHydrating=true historyReadyForSend=false freshLocalStartReady=false has",
+  "info: [conversation-hydrate] empty-history hold begin conversationId=20835792583519269 state=idle requestCount=0",
+  "error: [CloudAgentAdapter] listDirectory failed: Error: [CloudAgentAdapter] Session config not found for: 20835792583519269\n    at Sk.loadSessionInternal (http://127.0.0.1:8900/assets/main-BydZbC0-.js:1771:217327)\n    at Sk.lis",
+  "error: [useFileTreeLoader] Failed to initialize file tree: Error: [CloudAgentAdapter] Session config not found for: 20835792583519269\n    at Sk.loadSessionInternal (http://127.0.0.1:8900/assets/main-BydZbC0-.js:1771:217327)\n   ",
+  "log: [Main] Aegis monitoring initialized",
+  "log: [Web-SDK] initialized · direct provide (no bridge) · renderer providers attached",
+  "log: [startup-perf] Account first-frame {\"initialized\":true,\"hasAccount\":true,\"accountLoading\":false}",
+  "log: [ModuleRegistry] Registered: wechat-chat-history"
+ ]
+}

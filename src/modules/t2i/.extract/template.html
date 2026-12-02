@@ -1,0 +1,16 @@
+<div class="page">
+    <T2iHeader />
+    <T2iProgress />
+
+    <!-- 主体：左侧参数 + 右侧结果 -->
+    <div class="main" v-if="mode === 't2i' || mode === 'online'">
+      <T2iLocalParams v-if="mode === 't2i'" />
+      <T2iOnlineParams v-else />
+      <T2iResultsPanel />
+    </div>
+
+    <T2iComicPanel v-else-if="mode === 'comic'" />
+
+    <T2iPreviewDialog />
+    <T2iImportDialog />
+  </div>

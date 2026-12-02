@@ -1,0 +1,12 @@
+{
+  "event": "extract_roles_identity",
+  "trace_id": "0d35cca6",
+  "ts": 1789701071,
+  "prompt": "# 角色\n你是专业短剧角色视觉设定师，擅长把文字角色转化为可稳定复现的视觉身份卡\n\n# 任务\n下面是剧本原文，以及上一步已确认的角色清单。\n请为清单中的【每一个角色】补全视觉身份资料，严格只输出一个 JSON 对象。\n\n字段格式：\n  {\"roles\": [{\n     name(与清单完全一致，不得改名/新增/遗漏),\n     identity_card_draft({outfit, hairstyle, body_type, age, gender, face} 六字段),\n     prompt(生图提示词，80-150字),\n     consistency_sentence(一致性锚点，20-60字)\n  }]}\n\nidentity_card_draft 六字段：\n  outfit(服装/衣着，含配色) / hairstyle(发型，含发色与长度) / body_type(体型) /\n  age(年龄，如 '17岁') / gender(性别：男/女) /\n  face(面部特征：脸型/肤色/眉眼/唇形/标志性表情)\n  一律从剧本原文外貌描写提取；原文确无描写的字段填空字符串，禁止编造。\n\nprompt 必须依次包含：主体年龄段与外貌、发型、服装配色、体型、表情神态、景别、\n光线基调、画质风格（如 写实电影质感/8k）。\nprompt 只描述静态视觉画面，禁止剧情动作、情绪变化、对白、时间循环等抽象叙事。\n\n输出示例：\n{\"roles\": [{\"name\": \"周岩\", \"identity_card_draft\": {\"outfit\": \"蓝白运动校服\", \"hairstyle\": \"黑色短发微乱\", \"body_type\": \"偏瘦高个\", \"age\": \"17岁\", \"gender\": \"男\", \"face\": \"眉眼清秀、眼下有淡青色黑眼圈、薄唇、面部线条偏瘦削\"}, \"prompt\": \"17岁东亚男生，黑色短发微乱，额角发际处有一道浅疤，身穿蓝白运动校服，偏瘦高个体型，表情疲惫而执着，半身正面肖像，清晨柔和侧光，写实电影质感，浅景深，8k高清\", \"consistency_sentence\": \"蓝白校服、黑色短发、额角浅疤、偏瘦高个——这四项在所有镜头中恒定不变\"}]}\n\n角色清单：\n[{\"name\": \"赵六\", \"role_type\": \"supporting\", \"description\": \"\", \"stage_hint\": \"\"}]\n\n剧本原文：\n赵六说：走。\n\n# 约束\n- 严格只输出 JSON，不要 Markdown 代码块、不要解释\n- roles 必须与输入清单【严格一一对应】：不得改名、新增、遗漏或调整顺序\n- 每个角色的 identity_card_draft 六字段必须齐全（原文确无描写才填空字符串）\n- 角色年龄必须从身份/学段推断：中学生/高中生按 15-18 岁，禁止描述为中年/老年\n- identity_card_draft 的六字段必须与 prompt 中的描述严格一致，不得互相矛盾\n- prompt 不得少于 60 字，必须是可直接喂给文生图模型的完整画面描述\n- consistency_sentence 只锁定恒久不变的外观要素，禁止写入随剧情变化的状态（如 受伤/流血/表情变化）\n\n# 不可变（硬性，必须严格遵守）\n- 输出角色数量与输入清单完全一致\n- 每个角色 name 与输入清单完全一致",
+  "raw": "{\"roles\": [{\"name\": \"\\u8d75\\u516d\"}], \"scenes\": [], \"props\": []}",
+  "extra": {
+    "model": "x",
+    "provider": "local",
+    "duration_ms": 0
+  }
+}

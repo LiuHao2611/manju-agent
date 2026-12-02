@@ -1,0 +1,42 @@
+✓ updream官网-AI视频创作助手
+  https://www.updream.cn/
+
+✓ Done
+
+✓ Done
+
+✓ Done
+
+✓ Screenshot saved to D:/AI/manju_agent/_ab_L6.png
+
+- generic [ref=e1] clickable [onclick]
+  - generic
+    - generic
+      - Video
+    - generic
+      - generic
+      - generic
+        - image "logo"
+        - StaticText "欢迎登录"
+        - StaticText "继续你的创作之旅"
+        - button "手机登录" [ref=e2]
+        - button "密码登录" [ref=e3]
+        - generic
+          - button "+86" [ref=e11]
+            - image
+            - StaticText "+86"
+            - image
+          - StaticText "|"
+          - textbox "手机号" [ref=e7]
+        - generic
+          - image
+          - textbox "验证码" [ref=e8]
+        - button "获取验证码" [disabled, ref=e4]
+        - button "登录/注册" [ref=e5]
+        - paragraph
+          - StaticText "登录即表示同意"
+          - button "《updream平台用户协议》" [ref=e9]
+          - StaticText "与"
+          - button "《updream平台隐私政策》" [ref=e10]
+          - StaticText "，未注册手机号将自动注册"
+        - link "蜀ICP备2025153849号" [ref=e6]

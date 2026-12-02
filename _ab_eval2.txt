@@ -1,0 +1,14 @@
+agent-browser.cmd : 鉁?Evaluation error: SyntaxError: Unexpected end of input
+所在位置 行:445 字符: 41
++ ... eval2.log"; & "C:\Users\L\AppData\Roaming\npm\agent-browser.cmd" eval ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (鉁?Evaluation er...ed end of input 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+'e.placeholder' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+'e.getAttribute' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+''')).slice' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。

@@ -1,0 +1,8 @@
+node.exe : 鉁?Evaluation error: SyntaxError: Unexpected token ':'
+所在位置 行:445 字符: 292
++ ... e(0,40)})'; & "C:\Users\L\.workbuddy\binaries\node\versions\22.22.2-3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (鉁?Evaluation er...ected token ':' 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<rect width="512" height="512" fill="#1a1a2e"/>
+<path d="M150 60 Q300 60 420 190 Q440 230 400 240 Q340 220 260 190 Q180 170 120 220 Q90 240 100 190 Q90 130 150 60 Z" fill="#ffd94a" opacity="0.85"/>
+<path d="M120 400 Q180 280 330 200" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M300 180 L336 150 M352 168 L380 140" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+<circle cx="420" cy="120" r="40" fill="#ffd94a"/><path d="M420 70 L426 100 L456 106 L426 112 L420 142 L414 112 L384 106 L414 100 Z" fill="#ffd94a"/>
+<rect x="60" y="430" width="392" height="10" rx="5" fill="#ffd94a" opacity="0.6"/>
+<text x="256" y="492" font-size="26" fill="#fff" text-anchor="middle" font-family="sans-serif">上勾拳 FX·套件</text></svg>

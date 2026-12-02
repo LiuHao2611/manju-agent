@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<g id="cloud">
+<ellipse cx="240" cy="150" rx="150" ry="46" fill="#FFFFFF" opacity="0.85"/>
+<ellipse cx="320" cy="122" rx="90" ry="42" fill="#FFFFFF" opacity="0.85"/>
+<ellipse cx="150" cy="120" rx="70" ry="34" fill="#FFFFFF" opacity="0.8"/>
+</g>
+</svg>

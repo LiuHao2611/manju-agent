@@ -1,0 +1,273 @@
+{
+  "version": "2026-09-29-v1",
+  "scenes": {
+    "scene_indoor_class": {
+      "base": "shadiao-assets/scene/scene_indoor_class.svg",
+      "layers": [
+        {
+          "key": "curtain",
+          "name": "窗帘摆动",
+          "file": "layer_curtain.svg",
+          "anchor": {
+            "x": 260,
+            "y": 40
+          },
+          "anim": "swing",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "rotation",
+              "value": 0
+            },
+            {
+              "t": 0.5,
+              "prop": "rotation",
+              "value": 12
+            },
+            {
+              "t": 1.0,
+              "prop": "rotation",
+              "value": -12
+            },
+            {
+              "t": 1.5,
+              "prop": "rotation",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "key": "cloud",
+          "name": "窗外云飘",
+          "file": "layer_cloud.svg",
+          "anchor": {
+            "x": 240,
+            "y": 150
+          },
+          "anim": "drift",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "dx",
+              "value": 0
+            },
+            {
+              "t": 1.6,
+              "prop": "dx",
+              "value": 90
+            },
+            {
+              "t": 3.2,
+              "prop": "dx",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "key": "dust",
+          "name": "粉笔尘漂浮",
+          "file": "layer_dust.svg",
+          "anchor": {
+            "x": 600,
+            "y": 360
+          },
+          "anim": "float",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "dy",
+              "value": 0
+            },
+            {
+              "t": 1.0,
+              "prop": "dy",
+              "value": -24
+            },
+            {
+              "t": 2.0,
+              "prop": "dy",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    "scene_city_night": {
+      "base": "shadiao-assets/scene/scene_city_night.svg",
+      "layers": [
+        {
+          "key": "ncloud",
+          "name": "夜云漂移",
+          "file": "layer_ncloud.svg",
+          "anchor": {
+            "x": 1300,
+            "y": 160
+          },
+          "anim": "drift",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "dx",
+              "value": 0
+            },
+            {
+              "t": 1.6,
+              "prop": "dx",
+              "value": -80
+            },
+            {
+              "t": 3.2,
+              "prop": "dx",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "key": "neon",
+          "name": "霓虹闪烁",
+          "file": "layer_neon.svg",
+          "anchor": {
+            "x": 1450,
+            "y": 560
+          },
+          "anim": "blink",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "opacity",
+              "value": 0.15
+            },
+            {
+              "t": 0.35,
+              "prop": "opacity",
+              "value": 1
+            },
+            {
+              "t": 0.7,
+              "prop": "opacity",
+              "value": 0.15
+            }
+          ]
+        },
+        {
+          "key": "star",
+          "name": "星光闪烁",
+          "file": "layer_star.svg",
+          "anchor": {
+            "x": 980,
+            "y": 150
+          },
+          "anim": "blink",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "opacity",
+              "value": 0.3
+            },
+            {
+              "t": 0.5,
+              "prop": "opacity",
+              "value": 1
+            },
+            {
+              "t": 1.0,
+              "prop": "opacity",
+              "value": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    "scene_ruin_city": {
+      "base": "shadiao-assets/scene/scene_ruin_city.svg",
+      "layers": [
+        {
+          "key": "ash",
+          "name": "灰烬漂浮",
+          "file": "layer_ash.svg",
+          "anchor": {
+            "x": 960,
+            "y": 420
+          },
+          "anim": "float",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "dy",
+              "value": 0
+            },
+            {
+              "t": 1.2,
+              "prop": "dy",
+              "value": -30
+            },
+            {
+              "t": 2.4,
+              "prop": "dy",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "key": "flag",
+          "name": "残旗摆动",
+          "file": "layer_flag.svg",
+          "anchor": {
+            "x": 300,
+            "y": 180
+          },
+          "anim": "swing",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "rotation",
+              "value": 0
+            },
+            {
+              "t": 0.6,
+              "prop": "rotation",
+              "value": 18
+            },
+            {
+              "t": 1.2,
+              "prop": "rotation",
+              "value": -8
+            },
+            {
+              "t": 1.8,
+              "prop": "rotation",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "key": "fire",
+          "name": "火光闪烁",
+          "file": "layer_fire.svg",
+          "anchor": {
+            "x": 1180,
+            "y": 880
+          },
+          "anim": "blink",
+          "keyframes": [
+            {
+              "t": 0,
+              "prop": "opacity",
+              "value": 0.2
+            },
+            {
+              "t": 0.3,
+              "prop": "opacity",
+              "value": 1
+            },
+            {
+              "t": 0.6,
+              "prop": "opacity",
+              "value": 0.2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

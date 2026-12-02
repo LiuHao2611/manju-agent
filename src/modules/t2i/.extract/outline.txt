@@ -1,0 +1,485 @@
+1: <div class="page">
+2:   <div class="page-head">
+3:     <div class="ph-left">
+4:       <div class="segment-tabs" role="tablist">
+26:         </div>
+30:       </div>
+31:     <div class="premium-badge">
+34:       </div>
+35:     </div>
+38:   <div class="progress gen-progress" v-if="mode === 't2i' && (generating || task?.status === 'failed' || task?.status === 
+39:     <div class="lab">
+42:       </div>
+43:     <el-progress :percentage="overallPercent"
+47:     <div v-if="stageNow.stage" class="stage-steps">
+48:       <div v-for="(key, i) in STAGE_ORDER" :key="key" class="stage-step"
+52:         </div>
+53:       </div>
+55:     <div v-if="wfStops.length" class="wf-line">
+56:       <div class="wf-line-head">
+59:         </div>
+60:       <div class="wf-track">
+61:         <template v-for="(stop, i) in wfStops" :key="i">
+62:         <div class="wf-stop" :class="stop.state">
+67:           </div>
+68:         <div v-if="i < wfStops.length - 1" class="wf-rail" :class="{ passed: stop.state === 'done' }"></div>
+69:           </template>
+70:           </div>
+71:         </div>
+73:       <div v-if="stageNow.stage" class="stage-panel">
+74:         <div class="stage-head">
+79:           </div>
+80:         <div class="stage-grid">
+81:           <div v-if="stageNode" class="stage-cell"><span class="k">当前节点</span><span class="v">{{ stageNode }}</span></div>
+82:             <div v-if="stageModelText" class="stage-cell"><span class="k">模型</span><span class="v">{{ stageModelText }}</span></div>
+83:               <div v-if="stageImageIndex" class="stage-cell"><span class="k">图像</span><span class="v">{{ stageImageIndex }}</span></di
+84:                 <div v-if="stageVramText" class="stage-cell"><span class="k">显存</span><span class="v">{{ stageVramText }}</span></div>
+85:                   <div v-if="stageNow.stage === 'resource' && stageNow.message" class="stage-cell stage-full"><span class="k">资源独占</span><
+86:                     <div v-if="stageNow.stage === 'prompt'" class="stage-cell stage-full"><span class="k">提示词</span><span class="v">{{ stage
+87:                       <div v-if="stageNow.stage === 'generating' && stageNow.sampler" class="stage-cell"><span class="k">采样器</span><span class
+88:                         </div>
+89:                       </div>
+90:                     </div>
+92:                   <div class="ws-grid" v-if="mode === 't2i' || mode === 'online'">
+94:                     <div class="panel" v-if="mode === 't2i'">
+95:                       <div class="param-group">
+96:                         <div class="g-title">提示词</div>
+97:                           <el-input v-model="state.prompt" type="textarea" :rows="3"
+99:                           <div class="g-title" style="margin-top:12px">反向提示词</div>
+100:                             <el-input v-model="state.negative" type="textarea" :rows="2"
+102:                             </div>
+104:                           <div class="param-group">
+105:                             <div class="g-title collapsible" @click="toggleGroup('model')">
+107:                               </div>
+108:                             <div v-show="!collapsible.model" class="group-body">
+109:                               <div class="param-row" style="align-items:flex-start">
+111:                                 <div style="width:240px">
+112:                                   <el-select v-model="state.templateId" filterable placeholder="选择文生图模板" style="width:100%" @change="onTemplateChange">
+113:                                   <el-option-group v-for="grp in templateGroupsWithRecent" :key="grp.label" :label="grp.label">
+114:                                   <el-option v-for="t in grp.items" :key="t.id" :label="t.name + (t.mode === 'custom' ? '（自定义）' : '')" :value="t.id" />
+117:                                   <div style="margin-top:8px; display:flex; gap:10px">
+122:                                     </div>
+126:                                   </div>
+127:                                 </div>
+128:                               <div class="param-row">
+131:                                 <el-tooltip v-if="isCustomWf && !customWfUsesSize" placement="top" effect="dark" content="该自定义工作流不含 {{width}}/{{height}}
+135:                                 <el-select v-model="state.resolution" style="width:240px">
+136:                                 <el-option v-for="r in resolutions" :key="r" :label="r + '（长边）'" :value="r" />
+138:                                 </div>
+139:                               <div class="param-row">
+142:                                 <el-tooltip v-if="isCustomWf && !customWfUsesSize" placement="top" effect="dark" content="该自定义工作流不含尺寸占位符，此处比例不会注入">
+146:                                 <el-select v-model="state.ratio" style="width:240px">
+147:                                 <el-option v-for="r in ratios" :key="r" :label="r" :value="r" />
+149:                                 </div>
+150:                               <div class="param-row">
+153:                                 <el-tooltip placement="top" effect="dark" content="仅在开启「智能润色/词典润色」时参与翻译；关闭润色则原提示词直出，风格不生效">
+157:                                 <el-select v-model="state.style" style="width:240px">
+158:                                 <el-option v-for="s in styles" :key="s" :label="s" :value="s" />
+160:                                 </div>
+161:                               <div class="param-row" style="align-items:flex-start">
+164:                                 <el-tooltip v-if="isCustomWf && !customWfUsesSteps" placement="top" effect="dark" content="该自定义工作流未使用 {{steps}} 占位符，步数由模
+168:                                 <div style="width:240px"><el-slider v-model="state.steps" :min="1" :max="50" show-input /></div>
+169:                                   </div>
+170:                                 <div class="param-row" style="align-items:flex-start">
+172:                                   <div style="width:240px"><el-slider v-model="state.count" :min="1" :max="9" show-input /></div>
+173:                                     </div>
+174:                                   <div class="param-row">
+177:                                     <el-tooltip v-if="isCustomWf && !customWfUsesSeed" placement="top" effect="dark" content="该自定义工作流未使用 {{seed}} 占位符，种子由模板内
+181:                                     <el-input-number v-model="state.seed" :min="-1" :max="999999999" style="width:240px" />
+182:                                     </div>
+183:                                   </div>
+184:                                 </div>
+186:                               <div class="param-group">
+187:                                 <div class="g-title collapsible" @click="toggleGroup('orchestrate')">
+189:                                   </div>
+190:                                 <div v-show="!collapsible.orchestrate" class="group-body">
+191:                                   <div class="param-row">
+194:                                     <el-tooltip placement="top" effect="dark" content="使用 Ollama/Dify 将中文提示词翻译为 SD 英文提示词，提升出图质量">
+198:                                     <el-switch v-model="state.enhance" :disabled="state.orchestrator === 'dify'" />
+200:                                     </div>
+201:                                   <div class="param-row">
+204:                                     <el-tooltip placement="top" effect="dark" content="AI 翻译不可用时回退内置词典；「智能润色」与「词典润色」同时关闭时，原提示词直出生图模型">
+208:                                     <el-switch v-model="state.polish" />
+210:                                     </div>
+211:                                   <div class="param-row">
+214:                                     <el-tooltip placement="top" effect="dark" content="仅在开启润色时生效；Dify=编排大脑，Ollama=本地大模型润色，无=使用原文提示词">
+218:                                     <el-select v-model="state.orchestrator" style="width:240px">
+219:                                     <el-option v-for="o in orchestrators" :key="o.id" :label="o.label" :value="o.id" />
+221:                                     </div>
+222:                                   <div v-if="state.orchestrator === 'dify' && !difyReady" class="hint warn">
+223:                                     <template v-if="!services.dify?.reachable">
+225:                                     </template>
+226:                                     <template v-else-if="!services.dify?.configured">
+228:                                     </template>
+229:                                     <template v-else-if="!services.dify?.key_valid">
+231:                                     </template>
+232:                                     <template v-else>
+234:                                     </template>
+235:                                     </div>
+236:                                   <div v-if="state.orchestrator === 'ollama' && !ollamaReady" class="hint warn">
+237:                                     <template v-if="services.ollama?.reachable">
+239:                                     </template>
+240:                                     <template v-else>
+242:                                     </template>
+243:                                     </div>
+244:                                   <div class="adv-toggle" @click="showDify = !showDify">
+246:                                     </div>
+247:                                   <div v-if="showDify" class="adv-box">
+248:                                     <div class="param-row">
+250:                                       <el-input v-model="difyForm.dify_base_url" style="width:240px" placeholder="http://127.0.0.1" />
+251:                                       </div>
+252:                                     <div class="param-row">
+254:                                       <el-input v-model="difyForm.dify_api_key" style="width:240px" placeholder="app-xxxx" show-password />
+255:                                       </div>
+256:                                     <div class="param-row">
+258:                                       <el-input v-model="difyForm.dify_app_id" style="width:240px" placeholder="可选" />
+259:                                       </div>
+261:                                     </div>
+262:                                   </div>
+263:                                 </div>
+265:                               <div class="generate-actions">
+278:                                 </div>
+279:                               </div>
+282:                             <div class="panel" v-if="mode === 'online'">
+283:                               <div class="param-group">
+284:                                 <div class="g-title">平台</div>
+285:                                   <el-select v-model="onlineState.provider" style="width:100%" @change="onlineState.model = ''">
+286:                                   <el-option v-for="p in onlineProviders" :key="p.key" :label="p.name" :value="p.key" />
+289:                                   </div>
+291:                                 <div class="param-group">
+292:                                   <div class="g-title">模型名</div>
+293:                                     <div style="display:flex;gap:8px;align-items:center">
+294:                                       <el-select v-model="onlineState.model" style="flex:1" placeholder="选择模型" filterable :loading="onlineModelsLoading">
+295:                                       <el-option-group v-if="onlineModelGroups.recent.length" label="最近使用">
+296:                                       <el-option v-for="m in onlineModelGroups.recent" :key="'r-'+m" :label="m" :value="m" />
+298:                                       <el-option-group label="全部模型">
+299:                                       <el-option v-for="m in onlineModelGroups.rest" :key="m" :label="m" :value="m" />
+302:                                       <el-button size="small" text :loading="onlineModelsLoading" @click="loadOnlineModels(true)">刷新</el-button>
+303:                                       </div>
+305:                                     </div>
+307:                                   <div class="param-group">
+308:                                     <div class="g-title">提示词</div>
+309:                                       <el-input v-model="onlineState.prompt" type="textarea" :rows="3" placeholder="描述你想要的画面（支持中文）" />
+310:                                       <div class="g-title" style="margin-top:10px">反向提示词</div>
+311:                                         <el-input v-model="onlineState.negative" type="textarea" :rows="2" placeholder="不希望出现的内容（可选）" />
+312:                                         </div>
+314:                                       <div class="param-group">
+315:                                         <div class="g-title collapsible" @click="toggleOnlineOpts = !toggleOnlineOpts">
+317:                                           </div>
+318:                                         <div v-show="!toggleOnlineOpts" class="group-body">
+319:                                           <div v-if="onlineState.provider !== 'volcano'" class="param-row">
+321:                                             <div style="display:flex;gap:6px;flex-wrap:wrap">
+325:                                               </div>
+326:                                             </div>
+327:                                           <div class="param-row">
+329:                                             <template v-if="onlineState.provider === 'volcano'">
+330:                                             <div style="display:flex;gap:6px;flex-wrap:wrap">
+334:                                               </div>
+336:                                             </template>
+337:                                             <template v-else>
+338:                                             <el-select v-model="onlineState.width" style="width:220px" @change="applyOnlineSize">
+339:                                             <el-option v-for="s in onlineSizes" :key="s.label" :label="`${s.label} (${s.w}×${s.h})`" :value="s.w" />
+342:                                             <el-input-number v-model="onlineState.height" :min="64" :max="4096" style="width:110px" />
+343:                                             </template>
+344:                                             </div>
+345:                                           <div class="param-row" v-if="mode === 'online'">
+347:                                             <el-switch v-model="onlineState.watermark" />
+349:                                             </div>
+350:                                           <div class="param-row">
+352:                                             <el-input-number v-model="onlineState.count" :min="1" :max="4" style="width:220px" />
+353:                                             </div>
+354:                                           <div class="param-row">
+356:                                             <el-input-number v-model="onlineState.seed" :min="-1" :max="999999999" style="width:220px" />
+358:                                             </div>
+359:                                           </div>
+360:                                         </div>
+362:                                       <div class="generate-actions">
+370:                                         </div>
+371:                                       </div>
+374:                                     <div class="panel">
+375:                                       <div class="res-tabs">
+383:                                         </div>
+386:                                       <div v-if="historyTab === 'current'">
+387:                                         <div class="g-title" style="margin-bottom:4px">
+389:                                           </div>
+390:                                         <div v-if="mode === 'online' && onlineElapsed && !onlineGenerating" class="hint info">
+392:                                           </div>
+393:                                         <div v-if="generating || onlineGenerating" class="empty">
+395:                                           </div>
+396:                                         <div v-else-if="!currentResults.length" class="empty">
+398:                                           </div>
+399:                                         <div v-else class="asset-grid">
+400:                                           <div class="asset-card" v-for="(item, i) in currentResults" :key="i" @click="openPreview(item, 0, currentPreviewMeta)">
+401:                                             <div class="ph">
+403:                                               <div class="ph-acts" @click.stop>
+406:                                                 </div>
+407:                                               </div>
+408:                                             <div class="info">
+409:                                               <div class="name">图 {{ i + 1 }}</div>
+410:                                                 <div class="type">seed {{ item.seed }} · {{ item.width }}×{{ item.height }}</div>
+411:                                                   </div>
+412:                                                 </div>
+413:                                               </div>
+414:                                             <div v-if="mode !== 'online' && task?.result?.orchestrator_used === 'dict_fallback'" class="dict-fallback-warn">
+417:                                               </div>
+418:                                             <div v-if="mode !== 'online' && task?.result?.prompt_used" class="prompt-used">
+419:                                               <div class="g-title">实际使用的提示词（{{ task.result.orchestrator_used || '原文' }}）</div>
+421:                                                 </div>
+422:                                               </div>
+425:                                             <div v-else-if="historyTab === 'history'">
+426:                                               <div class="hist-toolbar">
+428:                                                 <div class="hist-acts">
+430:                                                   <template v-else>
+436:                                                   </template>
+437:                                                   </div>
+438:                                                 </div>
+439:                                               <div v-if="loadingHistory" class="empty">加载历史中…</div>
+440:                                                 <div v-else-if="!histories.length" class="empty">
+442:                                                   </div>
+443:                                                 <div v-else class="asset-grid">
+444:                                                   <div class="asset-card" :class="{ selected: selectedIds.includes(h.task_id), selecting: batchMode }" v-for="(h, i) in hi
+445:                                                     <div class="ph" @click="onHistoryCardClick(h)">
+447:                                                       <div v-if="h.images.length > 1" class="img-count">{{ h.images.length }} 张</div>
+448:                                                         <div class="gen-badge">{{ itemPlatform(h) }}{{ itemModel(h) ? ' · ' + itemModel(h) : '' }}</div>
+449:                                                           </div>
+450:                                                         <div v-if="batchMode" class="card-check" @click.stop="toggleSelect(h.task_id)">
+452:                                                           </div>
+453:                                                         <div class="info">
+454:                                                           <div class="name" :title="h.prompt">{{ h.prompt.slice(0, 14) }}{{ h.prompt.length > 14 ? '…' : '' }}</div>
+455:                                                             <div class="type">{{ (h.images || []).length }} 张 · {{ h.status }}</div>
+456:                                                               </div>
+457:                                                             <div class="card-acts" v-if="!batchMode">
+461:                                                               </div>
+462:                                                             </div>
+463:                                                           </div>
+465:                                                         <div v-if="historyTotal > historyPageSize" class="pager">
+469:                                                           </div>
+470:                                                         </div>
+473:                                                       <div v-else-if="historyTab === 'trash'">
+474:                                                         <div class="hist-toolbar">
+476:                                                           </div>
+477:                                                         <div v-if="loadingHistory" class="empty">加载中…</div>
+478:                                                           <div v-else-if="!trashItems.length" class="empty">回收站为空。</div>
+479:                                                             <div v-else class="asset-grid">
+480:                                                               <div class="asset-card" v-for="(h, i) in trashItems" :key="h.task_id">
+481:                                                                 <div class="ph" @click="openPreview(h.images, 0, h)">
+483:                                                                   <div v-if="h.images.length > 1" class="img-count">{{ h.images.length }} 张</div>
+484:                                                                     <div class="gen-badge">{{ itemPlatform(h) }}{{ itemModel(h) ? ' · ' + itemModel(h) : '' }}</div>
+485:                                                                       </div>
+486:                                                                     <div class="info">
+487:                                                                       <div class="name" :title="h.prompt">{{ h.prompt.slice(0, 14) }}{{ h.prompt.length > 14 ? '…' : '' }}</div>
+488:                                                                         <div class="type">{{ (h.images || []).length }} 张 · {{ h.status }}</div>
+489:                                                                           </div>
+490:                                                                         <div class="card-acts">
+493:                                                                           </div>
+494:                                                                         </div>
+495:                                                                       </div>
+496:                                                                     <div v-if="trashTotal > historyPageSize" class="pager">
+500:                                                                       </div>
+501:                                                                     </div>
+502:                                                                   </div>
+503:                                                                 </div>
+506:                                                               <div v-if="mode === 'comic'" class="comic-wrap">
+507:                                                                 <div class="comic-head">
+508:                                                                   <div class="comic-head-text">
+511:                                                                     </div>
+512:                                                                   <div class="premium-badge">
+515:                                                                     </div>
+516:                                                                   </div>
+518:                                                                 <div class="comic-grid">
+520:                                                                   <div class="panel comic-params">
+521:                                                                     <div class="param-group">
+522:                                                                       <div class="g-title">故事 / 剧情</div>
+523:                                                                         <el-input v-model="comic.story" type="textarea" :rows="6"
+525:                                                                         </div>
+526:                                                                       <div class="param-group">
+527:                                                                         <div class="g-title">漫画设置</div>
+528:                                                                           <div class="param-row"><span class="lab">风格</span>
+529:                                                                             <el-select v-model="comic.style" style="width:240px">
+530:                                                                             <el-option v-for="s in comicStyles" :key="s" :label="s" :value="s" />
+532:                                                                             </div>
+533:                                                                           <div class="param-row"><span class="lab">格数</span>
+534:                                                                             <el-select v-model="comic.panels" style="width:240px">
+535:                                                                             <el-option :value="4" label="4 格（推荐）" />
+536:                                                                             <el-option :value="6" label="6 格" />
+537:                                                                             <el-option :value="3" label="3 格" />
+538:                                                                             <el-option :value="8" label="8 格" />
+540:                                                                             </div>
+541:                                                                           <div class="param-row"><span class="lab">分辨率</span>
+542:                                                                             <el-select v-model="comic.resolution" style="width:240px">
+543:                                                                             <el-option v-for="r in resolutions" :key="r" :label="r + '（长边）'" :value="r" />
+545:                                                                             </div>
+546:                                                                           <div class="param-row"><span class="lab">比例</span>
+547:                                                                             <el-select v-model="comic.ratio" style="width:240px">
+548:                                                                             <el-option v-for="r in ratios" :key="r" :label="r" :value="r" />
+550:                                                                             </div>
+551:                                                                           <div class="param-row" style="align-items:flex-start"><span class="lab" style="margin-top:6px">采样步数</span>
+552:                                                                             <div style="width:240px"><el-slider v-model="comic.steps" :min="1" :max="50" show-input /></div>
+553:                                                                               </div>
+554:                                                                             </div>
+555:                                                                           <div class="param-group">
+556:                                                                             <div class="g-title">角色一致性参考图（可选）</div>
+558:                                                                               <div class="comic-refs">
+559:                                                                                 <div class="ref-thumb" v-for="(r, i) in comic.charRefs" :key="i">
+561:                                                                                   </div>
+566:                                                                                 </div>
+567:                                                                               </div>
+568:                                                                             <div class="generate-actions">
+577:                                                                               </div>
+578:                                                                             <div class="progress" v-if="comicGenerating || comicNote">
+579:                                                                               <div class="lab">
+582:                                                                                 </div>
+583:                                                                               <el-progress :percentage="comicProgress.total ? Math.round(comicProgress.done / comicProgress.total * 100) : 0"
+585:                                                                               </div>
+586:                                                                             </div>
+589:                                                                           <div class="panel comic-result">
+590:                                                                             <div v-if="comicStyleRef" class="comic-style-ref">
+593:                                                                               </div>
+595:                                                                             <div class="res-tabs">
+600:                                                                               </div>
+603:                                                                             <div v-if="comicHistoryTab === 'current'">
+604:                                                                               <div class="g-title" style="margin-bottom:4px">
+606:                                                                                 </div>
+607:                                                                               <div v-if="!comicResults.length && !comicGenerating" class="empty">
+609:                                                                                 </div>
+610:                                                                               <div class="comic-panels" :class="'cols-' + comic.panels">
+611:                                                                                 <div class="comic-cell" v-for="(img, i) in comicResults" :key="i" @click="openPreview(comicResults, i, { params: comicMe
+612:                                                                                   <div class="ph">
+614:                                                                                     <div class="ph-acts" @click.stop>
+617:                                                                                       </div>
+618:                                                                                     </div>
+619:                                                                                   <div class="cap">{{ (comicPanels[i] && comicPanels[i].caption) || ('第 ' + (i + 1) + ' 格') }}</div>
+620:                                                                                     </div>
+621:                                                                                   </div>
+622:                                                                                 </div>
+625:                                                                               <div v-else>
+626:                                                                                 <div class="g-title" style="margin-bottom:4px">
+628:                                                                                   </div>
+629:                                                                                 <div v-if="loadingComicHistory" class="empty">加载历史中…</div>
+630:                                                                                   <div v-else-if="!comicHistories.length" class="empty">暂无历史漫画记录</div>
+631:                                                                                     <div v-else class="asset-grid">
+632:                                                                                       <div class="asset-card" v-for="(h, i) in comicHistories" :key="h.task_id || i" @click="useComicHistory(h)">
+633:                                                                                         <div class="ph">
+635:                                                                                           <div class="img-count" v-if="h.result && h.result.images && h.result.images.length">{{ h.result.images.length }} 格</div>
+636:                                                                                             <div class="ph-acts" @click.stop>
+638:                                                                                               </div>
+639:                                                                                             </div>
+640:                                                                                           <div class="info">
+641:                                                                                             <div class="name" :title="h.prompt">{{ (h.prompt || '漫画').slice(0, 14) }}{{ (h.prompt || '').length > 14 ? '…' : '' }}</
+642:                                                                                               <div class="type">{{ ((h.result && h.result.images) || []).length }} 格 · {{ h.status }}</div>
+643:                                                                                                 </div>
+644:                                                                                               </div>
+645:                                                                                             </div>
+646:                                                                                           <div v-if="comicHistTotal > comicHistSize" class="hist-pagination">
+647:                                                                                             <el-pagination
+654:                                                                                             </div>
+655:                                                                                           </div>
+656:                                                                                         </div>
+657:                                                                                       </div>
+658:                                                                                     </div>
+660:                                                                                   <el-dialog v-model="previewVisible" title="预览" width="64%" align-center append-to-body class="preview-dialog" @opened="(
+661:                                                                                   <div class="preview-wrap">
+663:                                                                                     <div v-if="previewItem" class="big-ph">
+665:                                                                                       </div>
+667:                                                                                     </div>
+668:                                                                                   <div class="preview-meta">
+671:                                                                                     </div>
+673:                                                                                   <div class="preview-gen-info">
+674:                                                                                     <div class="info-section" v-if="previewPanel && previewPanel.caption">
+675:                                                                                       <div class="info-title">画面说明</div>
+676:                                                                                         <div class="info-body">{{ previewPanel.caption }}</div>
+677:                                                                                           </div>
+678:                                                                                         <div class="info-section" v-if="previewPanel && (previewPanel.characters || previewPanel.action || previewPanel.scene)">
+679:                                                                                           <div class="info-title">分镜要素</div>
+680:                                                                                             <div class="preview-tags">
+681:                                                                                               <el-tag v-if="previewPanel.characters" size="small" type="info">角色：{{ previewPanel.characters }}</el-tag>
+682:                                                                                               <el-tag v-if="previewPanel.action" size="small" type="info">动作：{{ previewPanel.action }}</el-tag>
+683:                                                                                               <el-tag v-if="previewPanel.scene" size="small" type="info">场景：{{ previewPanel.scene }}</el-tag>
+684:                                                                                               </div>
+685:                                                                                             </div>
+686:                                                                                           <div class="info-section" v-if="previewPanel && previewPanel.prompt">
+687:                                                                                             <div class="info-title">原始画面描述</div>
+688:                                                                                               <div class="info-body pre">{{ previewPanel.prompt }}</div>
+689:                                                                                                 </div>
+690:                                                                                               <div class="info-section" v-if="mode === 'comic' && (previewPanel?.final_prompt || previewItem?.final_prompt)">
+691:                                                                                                 <div class="info-title">实际生成提示词（SD 英文）</div>
+692:                                                                                                   <div class="info-body pre">{{ previewPanel?.final_prompt || previewItem?.final_prompt }}</div>
+693:                                                                                                     </div>
+694:                                                                                                   <div class="info-section" v-if="mode === 't2i' && previewGenInfo.prompt_used">
+695:                                                                                                     <div class="info-title">实际生成提示词（SD 英文）</div>
+696:                                                                                                       <div class="info-body pre">{{ previewGenInfo.prompt_used }}</div>
+697:                                                                                                         </div>
+698:                                                                                                       <div class="info-section" v-if="previewPlatform || previewModelName">
+699:                                                                                                         <div class="info-title">生成来源</div>
+700:                                                                                                           <div class="preview-tags">
+701:                                                                                                             <el-tag v-if="previewPlatform" size="small" type="warning">{{ previewPlatform }}</el-tag>
+702:                                                                                                             <el-tag v-if="previewModelName" size="small" type="info">{{ previewModelName }}</el-tag>
+703:                                                                                                             </div>
+704:                                                                                                           </div>
+705:                                                                                                         <div class="info-section" v-if="previewFullPrompt">
+706:                                                                                                           <div class="info-title" style="display:flex;align-items:center;justify-content:space-between">
+708:                                                                                                             <el-button size="small" text type="primary" @click="copyPrompt(previewFullPrompt)">复制</el-button>
+709:                                                                                                             </div>
+710:                                                                                                           <div class="info-body pre">{{ previewFullPrompt }}</div>
+711:                                                                                                             </div>
+712:                                                                                                           <div class="info-section" v-if="previewNegative">
+713:                                                                                                             <div class="info-title">负面提示词</div>
+714:                                                                                                               <div class="info-body pre">{{ previewNegative }}</div>
+715:                                                                                                                 </div>
+716:                                                                                                               <div class="info-section" v-if="previewGenInfo.params && Object.keys(previewGenInfo.params).length">
+717:                                                                                                                 <div class="info-title">生成参数</div>
+718:                                                                                                                   <div class="param-grid">
+719:                                                                                                                     <div class="param-cell"><span class="param-key">模型</span><span class="param-val">{{ previewGenInfo.params.model || previ
+720:                                                                                                                       <div class="param-cell"><span class="param-key">尺寸</span><span class="param-val">{{ previewGenInfo.params.width && previ
+721:                                                                                                                         <div class="param-cell"><span class="param-key">步数</span><span class="param-val">{{ previewGenInfo.params.steps ?? previ
+722:                                                                                                                           <div class="param-cell"><span class="param-key">CFG</span><span class="param-val">{{ previewGenInfo.params.cfg ?? previe
+723:                                                                                                                             <div class="param-cell"><span class="param-key">采样器</span><span class="param-val">{{ previewGenInfo.params.sampler || pr
+724:                                                                                                                               <div class="param-cell"><span class="param-key">种子</span><span class="param-val">{{ previewItem?.seed ?? previewGenInfo.
+725:                                                                                                                                 <div class="param-cell" v-if="previewGenInfo.params.style !== undefined"><span class="param-key">风格</span><span class="p
+726:                                                                                                                                   <div class="param-cell" v-if="previewGenInfo.params.orchestrator !== undefined"><span class="param-key">润色</span><span c
+727:                                                                                                                                     <div class="param-cell"><span class="param-key">耗时</span><span class="param-val">{{ formatMs(previewGenInfo.result?.elap
+728:                                                                                                                                       </div>
+729:                                                                                                                                     </div>
+730:                                                                                                                                   </div>
+731:                                                                                                                                 <div v-if="previewImages.length > 1" class="preview-thumbs">
+735:                                                                                                                                   </div>
+739:                                                                                                                                 <el-dialog v-model="importVisible" title="导入自定义文生图模板" width="60%" align-center append-to-body destroy-on-close>
+740:                                                                                                                                 <el-alert type="info" :closable="false" style="margin-bottom:12px"
+742:                                                                                                                                 <div class="param-group">
+743:                                                                                                                                   <div class="param-row"><span class="lab">名称</span><el-input v-model="importForm.name" placeholder="如：我的动漫模型" style="widt
+744:                                                                                                                                     <div class="param-row"><span class="lab">分类</span><el-input v-model="importForm.category" placeholder="如：动漫" style="widt
+745:                                                                                                                                       <div class="param-row" style="align-items:flex-start">
+747:                                                                                                                                         <div class="wf-col">
+748:                                                                                                                                           <div class="wf-dropzone" :class="{ 'dragover': wfDragOver, 'filled': importForm.workflowText }"
+753:                                                                                                                                             <template v-if="!importForm.workflowText">
+754:                                                                                                                                             <div class="dz-ico">⬆</div>
+755:                                                                                                                                               <div class="dz-title">拖入 ComfyUI 工作流 JSON 文件</div>
+756:                                                                                                                                                 <div class="dz-sub">或</div>
+759:                                                                                                                                                   </template>
+760:                                                                                                                                                   <template v-else>
+761:                                                                                                                                                   <div class="dz-file">
+764:                                                                                                                                                     </div>
+765:                                                                                                                                                   <div class="dz-sub">已载入工作流，也可在下方编辑</div>
+766:                                                                                                                                                     </template>
+767:                                                                                                                                                     </div>
+768:                                                                                                                                                   <el-input v-model="importForm.workflowText" type="textarea" :rows="8" class="wf-editor"
+770:                                                                                                                                                   </div>
+771:                                                                                                                                                 </div>
+772:                                                                                                                                               <div class="param-row"><span class="lab">宽</span><el-input-number v-model="importForm.width" :min="64" :max="2048" :step
+774:                                                                                                                                                 <div class="param-row"><span class="lab">步数</span><el-input-number v-model="importForm.steps" :min="1" :max="80" style="
+776:                                                                                                                                                   <div class="param-row"><span class="lab">采样器</span>
+777:                                                                                                                                                     <el-select v-model="importForm.sampler" style="width:200px">
+778:                                                                                                                                                     <el-option v-for="s in ['euler','dpmpp_2m','dpmpp_sde','dpmpp_2m_sde','ddim','uni_pc','heun','lcm']" :key="s" :label="s"
+781:                                                                                                                                                     <el-select v-model="importForm.scheduler" style="width:160px">
+782:                                                                                                                                                     <el-option v-for="s in ['normal','karras','exponential','simple','beta','ddim_uniform']" :key="s" :label="s" :value="s" 
+784:                                                                                                                                                     </div>
+785:                                                                                                                                                   <div class="param-row"><span class="lab">去噪</span><el-input-number v-model="importForm.denoise" :min="0" :max="1" :step=
+786:                                                                                                                                                     <div class="param-row"><span class="lab">底模</span><el-input v-model="importForm.checkpoint" placeholder="留空=用设置中的默认底模" s
+787:                                                                                                                                                       <div class="param-row" style="align-items:flex-start"><span class="lab">否定词</span>
+788:                                                                                                                                                         <el-input v-model="importForm.negative" type="textarea" :rows="2" style="width:520px" placeholder="不希望出现的内容" /></div>
+789:                                                                                                                                                         <div class="param-row" style="align-items:flex-start"><span class="lab">风格后缀</span>
+790:                                                                                                                                                           <el-input v-model="importForm.style_suffix" type="textarea" :rows="2" style="width:520px" placeholder="追加到正提示词的画风词，如：ani
+791:                                                                                                                                                           </div>
+792:                                                                                                                                                         <template #footer>
+797:                                                                                                                                                         </template>
+799:                                                                                                                                                         </div>

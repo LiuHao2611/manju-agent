@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>能力维度 · 小白操作手册</title>
+<style>
+  :root{
+    --bg:#0f1117; --card:#1a1d27; --card2:#222634; --line:#2c3142;
+    --txt:#e8ebf2; --sub:#9aa3b8; --ok:#36d399; --bad:#f87272; --warn:#fbbd23;
+    --brand:#7c6af0; --brand2:#4f8bf7;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  body{margin:0; background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.7; font-size:15px;}
+  .wrap{max-width:720px; margin:0 auto; padding:16px 16px 60px;}
+  header{background:linear-gradient(135deg,var(--brand),var(--brand2));
+    border-radius:18px; padding:22px 18px; margin-bottom:18px; color:#fff;}
+  header h1{margin:0 0 6px; font-size:22px;}
+  header p{margin:0; opacity:.92; font-size:13px;}
+  .tag{display:inline-block; background:rgba(255,255,255,.18); border-radius:20px;
+    padding:3px 10px; font-size:12px; margin-top:10px;}
+  section{background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:16px 16px 14px; margin-bottom:14px;}
+  h2{font-size:17px; margin:0 0 10px; display:flex; align-items:center; gap:8px;}
+  h2 .num{background:var(--brand); color:#fff; width:24px; height:24px; border-radius:8px;
+    display:inline-flex; align-items:center; justify-content:center; font-size:13px; flex:0 0 auto;}
+  h3{font-size:14px; margin:14px 0 6px; color:#cdd4e6;}
+  p{margin:6px 0; color:#d6dbe8;}
+  .sub{color:var(--sub); font-size:13px;}
+  .tip{background:var(--card2); border-left:3px solid var(--brand); border-radius:8px;
+    padding:10px 12px; margin:10px 0; font-size:13px; color:#cfd6e8;}
+  .warn{border-left-color:var(--warn);}
+  .danger{border-left-color:var(--bad);}
+  .ok{border-left-color:var(--ok);}
+  ul{margin:8px 0; padding-left:20px;}
+  li{margin:5px 0;}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:10px 0;}
+  .panel{background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:12px;}
+  .panel .t{font-size:13px; color:var(--sub); margin-bottom:6px;}
+  .badge{display:inline-block; border-radius:8px; padding:2px 9px; font-size:12px; font-weight:600;}
+  .b-ok{background:rgba(54,211,153,.16); color:var(--ok);}
+  .b-bad{background:rgba(248,114,114,.16); color:var(--bad);}
+  .b-warn{background:rgba(251,189,35,.16); color:var(--warn);}
+  .b-neutral{background:rgba(154,163,184,.16); color:var(--sub);}
+  .step{display:flex; gap:10px; margin:10px 0; align-items:flex-start;}
+  .step .n{flex:0 0 auto; width:26px; height:26px; border-radius:50%; background:var(--brand);
+    color:#fff; display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700;}
+  .step .c{flex:1;}
+  .dim{background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:11px 12px; margin:8px 0;}
+  .dim .name{font-weight:700; font-size:14px;}
+  .dim .desc{font-size:13px; color:var(--sub); margin-top:2px;}
+  .stage{display:flex; gap:10px; align-items:flex-start; margin:9px 0;}
+  .stage .k{flex:0 0 auto; background:var(--brand2); color:#fff; border-radius:8px;
+    padding:2px 8px; font-size:12px; font-weight:700; min-width:42px; text-align:center;}
+  .stage .v{flex:1; font-size:13px;}
+  code{background:#0b0d13; border:1px solid var(--line); border-radius:6px; padding:1px 6px;
+    font-size:12.5px; color:#a9c7ff; word-break:break-all;}
+  .foot{text-align:center; color:var(--sub); font-size:12px; margin-top:20px;}
+  .pill{display:inline-block; background:var(--card2); border:1px solid var(--line);
+    border-radius:20px; padding:3px 10px; font-size:12px; margin:3px 4px 0 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>能力维度 · 小白操作手册</h1>
+  <p>从 0 到 1 看懂「设置 → 能力维度」这一页在干什么、怎么看、出问题怎么办</p>
+  <span class="tag">适用：万能短剧 AI 创作平台 · 本地版</span>
+</header>
+
+<!-- 1 -->
+<section>
+  <h2><span class="num">1</span>能力维度到底是个啥？</h2>
+  <p>一句话：<b>它告诉你这台电脑「能干什么、不能干什么」</b>，并且告诉系统「用哪个模型去干」。</p>
+  <p class="sub">平台把"生成视频/图片"拆成了 6 种基本能力，每种能力可以由不同的模型来实现（模型只是能力的"替身"，可以换）。这一页就是把这 6 种能力和你电脑上实际装好的模型、权重，摊开给你看。</p>
+  <div class="tip ok">
+    <b>为什么要看它？</b> 它不是装饰品。你在项目里点"生成图片/视频"时，后台就是按这里显示的"能力"和"模型"去干活的。看这一页 = 提前知道生成会不会失败、失败了原因是什么。
+  </div>
+</section>
+
+<!-- 2 -->
+<section>
+  <h2><span class="num">2</span>在哪里打开它</h2>
+  <div class="step"><div class="n">1</div><div class="c">打开平台网页（默认地址 <code>http://127.0.0.1:8099</code>）。</div></div>
+  <div class="step"><div class="n">2</div><div class="c">在左侧或顶部导航找到 <b>「设置」</b>，点进去。</div></div>
+  <div class="step"><div class="n">3</div><div class="c">在设置页的标签栏里选 <b>「能力维度」</b>（标签页，和"通用""模型"等并列）。</div></div>
+  <div class="step"><div class="n">4</div><div class="c">页面会自动加载。看到 4 个区块就说明前后台接通了（见下图）。</div></div>
+  <div class="tip">页面加载时如果某一块在转圈，是在向后台要数据，稍等几秒即可。如果一直空白，看第 6 节"排错"。</div>
+</section>
+
+<!-- 3 -->
+<section>
+  <h2><span class="num">3</span>四个区块分别看什么</h2>
+
+  <h3>① 设备算力面板（你电脑的硬件底子）</h3>
+  <div class="grid">
+    <div class="panel"><div class="t">显卡名称</div><div id="gpu">如 NVIDIA GTX 1660 Ti</div></div>
+    <div class="panel"><div class="t">显存大小</div><div id="vram">如 6.0 GB（6144 MB）</div></div>
+    <div class="panel"><div class="t">图像生成</div><span class="badge b-ok" id="img">✓ 可用</span></div>
+    <div class="panel"><div class="t">视频生成</div><span class="badge b-bad" id="vid">✕ 不可用</span></div>
+  </div>
+  <p class="sub">下方还有两行说明：<b>视频生成不可用的原因</b> 和 <b>给你的建议</b>。这两条是平台"诚实告诉你"的话，不是报错，要认真读。</p>
+
+  <h3>② 权重就绪度（出好图必需的 4 个"零件"）</h3>
+  <p class="sub">角色一致性（锁脸）靠 4 个权重文件支撑，缺一个就会降级。这里逐个亮灯：</p>
+  <ul>
+    <li><span class="pill">IP-Adapter 权重</span> 角色脸部锁定</li>
+    <li><span class="pill">CLIP Vision 权重</span> 理解参考图</li>
+    <li><span class="pill">ControlNet 权重</span> 姿势/构图控制</li>
+    <li><span class="pill">InsightFace</span> 人脸引擎</li>
+  </ul>
+  <p>每个显示 <span class="badge b-ok">就绪</span> 或 <span class="badge b-bad">缺失</span>。缺失的会附带"它应该在哪个目录、叫什么文件名"，照着放就行。</p>
+
+  <h3>③ 能力维度清单（系统的 6 种基本能力）</h3>
+  <p class="sub">这 6 项是平台"已经实现"的能力，固定不变。它决定你能玩出哪些效果：</p>
+  <div class="dim"><div class="name">语义理解 semantic</div><div class="desc">读懂剧本/台词，把文字变成画面提示词，并做资产匹配。</div></div>
+  <div class="dim"><div class="name">时序/运动 temporal</div><div class="desc">让视频里的动作连贯、不抽搐（运动模块）。</div></div>
+  <div class="dim"><div class="name">角色一致性 consistency</div><div class="desc">同一个角色在不同镜头里长得一样（锁脸核心）。</div></div>
+  <div class="dim"><div class="name">音画同步 audio_sync</div><div class="desc">把声音和画面对齐（最终合成用）。</div></div>
+  <div class="dim"><div class="name">镜头语言 camera</div><div class="desc">近景/远景/运镜等镜头类型。</div></div>
+  <div class="dim"><div class="name">首尾帧锚定 frame_anchor</div><div class="desc">控制视频第一帧和最后一帧，避免乱跳。</div></div>
+
+  <h3>④ 资源清单（你电脑上实际装好的模型/节点）</h3>
+  <p class="sub">这里列出真实检测到的：模型/视频底模、IP-Adapter、ControlNet、LoRA。每一项都会"声明"自己实现了哪些能力维度 + 首尾帧分级。空着说明 ComfyUI 没连上（看第 6 节）。</p>
+</section>
+
+<!-- 4 -->
+<section>
+  <h2><span class="num">4</span>颜色/状态一眼懂</h2>
+  <ul>
+    <li><span class="badge b-ok">可用 / 就绪</span> 绿色 = 正常，可以放心用。</li>
+    <li><span class="badge b-bad">不可用 / 缺失</span> 红色 = 当前这台电脑干不了，或文件没装。</li>
+    <li><span class="badge b-warn">注意</span> 黄色 = 能用但有风险/受限（如显存临界）。</li>
+    <li><span class="badge b-neutral">声明</span> 灰色 = 系统"说支持"但本地没检测到文件（离线也能看到，不算坏）。</li>
+  </ul>
+  <div class="tip warn"><b>重要认知：</b> 视频生成显示红色"不可用"在 6GB 显卡上是<b>正常且诚实</b>的——显存不够跑视频模型。这不是 bug，平台是在帮你省掉"等 30 分钟然后崩溃"的坑。</div>
+</section>
+
+<!-- 5 -->
+<section>
+  <h2><span class="num">5</span>它和"五个阶段"啥关系</h2>
+  <p class="sub">平台把做一部短剧分成 5 步（P1→P5）。这一页显示的"能力/模型/权重"，每一步都在被真实使用，不是孤立展示：</p>
+  <div class="stage"><div class="k">P1</div><div class="v"><b>资产初始化</b>：生成角色定妆照时，按"能力维度"挑选合适的底模+LoRA，并做四杠杆锁脸计划（就来自②权重就绪度）。</div></div>
+  <div class="stage"><div class="k">P2</div><div class="v"><b>故事拆分</b>：用"语义理解"能力把剧本和已有资产做智能匹配。</div></div>
+  <div class="stage"><div class="k">P3</div><div class="v"><b>分镜编辑</b>：出图用能力选底模+IP-Adapter 锁脸；想生视频前会先读"视频闸门"（①的判定），不可行就弹窗提醒你。</div></div>
+  <div class="stage"><div class="k">P4</div><div class="v"><b>视频生成</b>：靠"首尾帧锚定/时序/音画同步"三种能力真正搭建视频工作流；同时受①的视频闸门保护。</div></div>
+  <div class="stage"><div class="k">P5</div><div class="v"><b>最终合成</b>：用"音画同步"把画面和声音合成成片。</div></div>
+  <div class="tip ok">所以：这一页 = 五阶段的"能力体检表"。它正常，五阶段才正常；它报缺失，对应阶段就会降级或诚实报错。</div>
+</section>
+
+<!-- 6 -->
+<section>
+  <h2><span class="num">6</span>常见问题 / 排错（小白版）</h2>
+
+  <h3>Q1：视频生成显示✕不可用，急！</h3>
+  <p>先看下面那行"原因"。如果是"显存低于 8GB"——这是你显卡太小（如 1660Ti 6GB），<b>正常</b>。两个办法：①换 ≥8GB 显存的显卡；②老老实实只做图像生成（SD1.5 在 6GB 上完全没问题）。平台不让你硬跑，是怕你白等半小时还崩。</p>
+
+  <h3>Q2：权重就绪度里 ControlNet 显示"缺失"</h3>
+  <p>意思是 ComfyUI 的 <code>models/controlnet</code> 目录里没有对应权重文件。影响：角色锁脸的部分控制会降级，但<b>图像生成仍可用</b>（靠 IP-Adapter + InsightFace 兜底）。想修：去把 ControlNet 权重（<code>*.safetensors/*.bin</code>）放进 ComfyUI 的 <code>models/controlnet</code> 目录，然后回这页刷新。</p>
+
+  <h3>Q3：资源清单一片空白，但 6 个能力维度还在</h3>
+  <p>说明 ComfyUI 当前没连上（页面顶部"在线"会是 false）。这是<b>离线状态</b>：系统仍把 6 种能力"声明"给你看，但具体模型检测不到。办法：①确认 ComfyUI（默认 8188 端口）已启动；②回到这页刷新。ComfyUI 连上后，模型和权重就会补齐。</p>
+
+  <h3>Q4：设备探测失败 / CUDA 不可用</h3>
+  <p>显卡驱动或 CUDA 没装好。此时图像、视频都会显示不可用。先装好显卡驱动 + CUDA 运行库，重启服务再看。</p>
+
+  <h3>Q5：页面一直转圈或空白</h3>
+  <p>①确认后端服务在跑（看系统托盘/任务管理器有没有 python 进程，或访问 <code>http://127.0.0.1:7788/api/v1/health</code> 应返回 active）；②确认前端网页能打开；③按"设置→能力维度"重新点一次。</p>
+
+  <div class="tip danger"><b>红线提醒：</b> 这一页显示"缺失/不可用"时，<b>不要强行去生成</b>。平台要么前置拦你（视频闸门弹窗），要么诚实降级（锁脸失效）。强行绕过只会得到坏图或白等。</div>
+</section>
+
+<!-- 7 -->
+<section>
+  <h2><span class="num">7</span>小白一次操作清单</h2>
+  <div class="step"><div class="n">1</div><div class="c">进 <b>设置 → 能力维度</b>。</div></div>
+  <div class="step"><div class="n">2</div><div class="c">看 <b>①设备面板</b>：图像✓、视频✕（6GB 卡正常），读下面的"原因+建议"。</div></div>
+  <div class="step"><div class="n">3</div><div class="c">看 <b>②权重就绪度</b>：有几个"缺失"？照提示把权重放进 ComfyUI 对应目录。</div></div>
+  <div class="step"><div class="n">4</div><div class="c">看 <b>④资源清单</b>：若空白，确认 ComfyUI 已启动后刷新。</div></div>
+  <div class="step"><div class="n">5</div><div class="c">一切就绪后，去 P1–P5 正常创作；点"生视频"前若弹窗说不可行，别硬点。</div></div>
+  <div class="tip ok">记住一句话：<b>能力维度这页是"体检表"，不是装饰</b>。它绿，你创作就顺；它红，先按提示补齐再干活。</div>
+</section>
+
+<div class="foot">本手册基于平台「能力维度」功能实测编写 · 本地版 · 2026-08-17</div>
+
+</div>
+</body>
+</html>

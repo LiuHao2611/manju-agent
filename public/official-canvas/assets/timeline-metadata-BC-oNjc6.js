@@ -1,0 +1,1 @@
+const o="storyboard-init:";function n(t){return t?.startsWith(o)??!1}function i(t){const r=typeof t=="string"?Number.parseFloat(t):t;if(!(typeof r!="number"||!Number.isFinite(r)||r<=0))return r>1e3?r/1e3:r}export{n as i,i as n};

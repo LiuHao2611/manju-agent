@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 18 18" to="360 18 18" dur="6s" repeatCount="indefinite"/>
+    <path d="M23.07 28.88 A12 12 0 0 1 7.12 12.93" fill="none" stroke="#8190F8" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M12.93 7.12 A12 12 0 0 1 28.88 23.07" fill="none" stroke="#8190F8" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="18" cy="18" r="2.6" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

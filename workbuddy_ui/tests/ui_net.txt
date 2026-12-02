@@ -1,0 +1,1717 @@
+[
+ {
+  "t": "0.0s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/conversation/20835792454192821",
+  "s": ""
+ },
+ {
+  "t": "0.0s",
+  "kind": "RES",
+  "m": "",
+  "u": "/conversation/20835792454192821",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "1.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/accounts",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0WEB060WI684WP7E",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0WEB060WI684WP7E",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0AND05HGM55JG3O5",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0AND05HGM55JG3O5",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/accounts",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/accounts",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"1c62b2f2-9039-477e-8f26-ab136749fc93\", \"data\": {\"accounts\": [{\"uid\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"nickname\": \"AAA建材批发-王\", \"uin\": \"330109631231\", \"type\": \"personal\", \"lastLogin\": true, \"isCr"
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0WEB060WI684WP7E",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/accounts",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/console/as/users/private-configs/query",
+  "s": ""
+ },
+ {
+  "t": "1.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/accounts",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"1c62b2f2-9039-477e-8f26-ab136749fc93\", \"data\": {\"accounts\": [{\"uid\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"nickname\": \"AAA建材批发-王\", \"uin\": \"330109631231\", \"type\": \"personal\", \"lastLogin\": true, \"isCr"
+ },
+ {
+  "t": "1.9s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/api/v2/open-platform/featured",
+  "s": ""
+ },
+ {
+  "t": "1.9s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/portal/operation-platform/market/expert-categories",
+  "s": ""
+ },
+ {
+  "t": "1.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "1.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/users/private-configs/query",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"local\", \"data\": {\"items\": [{\"namespace\": \"keyboard-shortcuts\", \"key\": \"overrides\", \"found\": true, \"value\": \"{\\\"version\\\": 1, \\\"overrides\\\": {}}\"}]}}"
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/report",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/report",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/report",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/contacts/api/oneid/utoken",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/portal/operation-platform/market/expert/list",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/contacts/api/oneid/utoken",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/feature-flag/api/feature-flags/check?ename=inspiration_community",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/projects?page=1&size=50",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=100&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=1&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/report",
+  "s": ""
+ },
+ {
+  "t": "2.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/portal/msg-center/message/summary",
+  "s": ""
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/accounts",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"1c62b2f2-9039-477e-8f26-ab136749fc93\", \"data\": {\"accounts\": [{\"uid\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"nickname\": \"AAA建材批发-王\", \"uin\": \"330109631231\", \"type\": \"personal\", \"lastLogin\": true, \"isCr"
+ },
+ {
+  "t": "2.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/portal/operation-platform/market/expert/list",
+  "s": ""
+ },
+ {
+  "t": "2.3s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/conversations/20835792454192821",
+  "s": ""
+ },
+ {
+  "t": "2.3s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/accounts",
+  "s": ""
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0WEB060WI684WP7E",
+  "s": 200,
+  "body": "{\"result\": 200, \"srcGatewayIp\": \"113.132.222.29\", \"serverTime\": \"1792455841596\", \"msg\": \"success\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0AND05HGM55JG3O5",
+  "s": 200,
+  "body": "{\"result\": 200, \"srcGatewayIp\": \"113.132.222.29\", \"serverTime\": \"1792455841597\", \"msg\": \"success\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0WEB060WI684WP7E",
+  "s": 200,
+  "body": "{\"result\": 200, \"srcGatewayIp\": \"113.132.222.29\", \"serverTime\": \"1792455841606\", \"msg\": \"success\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"ok\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0AND05HGM55JG3O5",
+  "s": 200,
+  "body": "{\"result\": 200, \"srcGatewayIp\": \"113.132.222.29\", \"serverTime\": \"1792455841606\", \"msg\": \"success\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0WEB060WI684WP7E",
+  "s": 200,
+  "body": "{\"result\": 200, \"srcGatewayIp\": \"113.132.222.29\", \"serverTime\": \"1792455841606\", \"msg\": \"success\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/api/v2/open-platform/featured",
+  "s": 200,
+  "body": "{\"code\": 0, \"data\": {\"scenes\": [{\"id\": \"back-to-school\", \"name_zh\": \"开学季\", \"name_en\": \"Back to School\", \"image\": \"/scene-images/scene-back-to-school.png\", \"dark_image\": \"/scene-images/scene-back-to-school-dark.png\", \"header_image\": \"/scene-"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/portal/operation-platform/market/expert-categories",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"256d2b45-bd7d-43f5-956a-3ea6c4972b36\", \"data\": {\"items\": [{\"id\": \"13-TencentZone\", \"name_zh\": \"腾讯专家\", \"name_en\": \"Tencent Zone\", \"sort_order\": 1, \"item_count\": 90, \"entity_type\": \"expert\", \"config_scop"
+ },
+ {
+  "t": "2.3s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://www.workbuddy.cn/space/federation/v1",
+  "s": ""
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig",
+  "s": 200,
+  "body": "{\"ret\":1,\"msg\":\"Can't get appkey config, appkey:0WEB060WI684WP7E\",\"beaconConfig\":\"\"}"
+ },
+ {
+  "t": "2.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig",
+  "s": 200,
+  "body": "{\"ret\":1,\"msg\":\"Can't get appkey config, appkey:0AND05HGM55JG3O5\",\"beaconConfig\":\"\"}"
+ },
+ {
+  "t": "2.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "2.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/report",
+  "s": 204,
+  "body": ""
+ },
+ {
+  "t": "2.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/report",
+  "s": 204,
+  "body": ""
+ },
+ {
+  "t": "2.5s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://ping.cloud.tencent.com/trafficCollect.php?expKey=browse&expValue=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&uin=&ul=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&referer=&fromSource=qcloud.directEnter.127.0.0.1&visitId=df652da233b21805c9a2b43f7f43b52d&landingpage=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&language=&lastLoginType=&_ga=&pageTitle=WorkBuddy&from=&from_column=&type=OfficialNetworkTraffic&t=1792455844736",
+  "s": ""
+ },
+ {
+  "t": "2.5s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://cloud.tencent.com/cookie-guard?_t=1792455844737",
+  "s": ""
+ },
+ {
+  "t": "2.6s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "2.6s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "2.6s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://www.workbuddy.cn/space/federation/v1",
+  "s": 200,
+  "body": "{ \"schemaVersion\": 1, \"releaseId\": \"e7fafd8eaa71ac3f\", \"generatedAt\": \"2026-10-16T16:47:08.030Z\", \"remote\": { \"name\": \"library\", \"type\": \"module\", \"exposedModule\": \"./Main\", \"entry\": \"https://static.workbuddy.cn/web/"
+ },
+ {
+  "t": "2.6s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/report",
+  "s": 204,
+  "body": ""
+ },
+ {
+  "t": "2.6s",
+  "kind": "RES",
+  "m": "",
+  "u": "/contacts/api/oneid/utoken",
+  "s": 400,
+  "body": "{\"code\": 18200, \"msg\": \"cannot determine oneid account_id, pass it in body: oneid: account_id required\", \"requestId\": \"local\"}"
+ },
+ {
+  "t": "2.6s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/user/cloudagent/entitlement",
+  "s": ""
+ },
+ {
+  "t": "2.6s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/portal/msg-center/message/pending-displays/refresh",
+  "s": ""
+ },
+ {
+  "t": "2.6s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "2.6s",
+  "kind": "RES",
+  "m": "",
+  "u": "/portal/operation-platform/market/expert/list",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"data\": {\"total_count\": 18433, \"experts\": [{\"agent_name\": \"geo-edu-expert\", \"categories\": [\"06-ContentCreative\"], \"categories_detail\": [{\"id\": \"06-ContentCreative\", \"name_en\": \"Content Creative\", \"name_zh\": \"内容创作\"}]"
+ },
+ {
+  "t": "2.6s",
+  "kind": "RES",
+  "m": "",
+  "u": "/contacts/api/oneid/utoken",
+  "s": 400,
+  "body": "{\"code\": 18200, \"msg\": \"cannot determine oneid account_id, pass it in body: oneid: account_id required\", \"requestId\": \"local\"}"
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://ping.cloud.tencent.com/trafficCollect.php?expKey=browse&expValue=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&uin=&ul=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&referer=&fromSource=qcloud.directEnter.127.0.0.1&visitId=df652da233b21805c9a2b43f7f43b52d&landingpage=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&language=&lastLoginType=&_ga=&pageTitle=WorkBuddy&from=&from_column=&type=OfficialNetworkTraffic&t=1792455844736",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/feature-flag/api/feature-flags/check?ename=inspiration_community",
+  "s": 200,
+  "body": "{\"code\": 0, \"data\": {\"hit\": false}}"
+ },
+ {
+  "t": "2.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/projects?page=1&size=50",
+  "s": ""
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/projects?page=1&size=50",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"df694c56-6642-4867-8c9f-0187d3ee5335\", \"data\": {\"items\": [{\"projectId\": \"p_bdfb91d000d3445a8b936cedb7146c79\", \"name\": \"comfyui工作流\", \"instructions\": \"角色\\n你是一个 ComfyUI 本地部署与工作流专家助手，服务于用户从环境部署、模型准备、工作流搭建到"
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/report",
+  "s": 204,
+  "body": ""
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "/portal/msg-center/message/summary",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"local\", \"data\": {\"total\": 1, \"server_time\": 1792067600000, \"poll_interval\": 30, \"pending_popup\": 0, \"unicast_total\": 0, \"broadcast_total\": 1, \"identity\": {\"uid\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\","
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "/portal/operation-platform/market/expert/list",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"data\": {\"total_count\": 16580, \"experts\": [{\"agent_name\": \"geo-edu-expert\", \"categories\": [\"06-ContentCreative\"], \"categories_detail\": [{\"id\": \"06-ContentCreative\", \"name_en\": \"Content Creative\", \"name_zh\": \"内容创作\"}]"
+ },
+ {
+  "t": "2.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/conversations/20835792454192821",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"local\", \"data\": {\"id\": \"20835792454192821\", \"userId\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"name\": \"用一句话说明什么是流式输出。179245…\", \"status\": \"completed\", \"sources\": null, \"visibility\": \"PRIVATE\", \"extraInf"
+ },
+ {
+  "t": "2.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/conversations/20835792454192821/session",
+  "s": ""
+ },
+ {
+  "t": "2.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "2.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/accounts",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"1c62b2f2-9039-477e-8f26-ab136749fc93\", \"data\": {\"accounts\": [{\"uid\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"nickname\": \"AAA建材批发-王\", \"uin\": \"330109631231\", \"type\": \"personal\", \"lastLogin\": true, \"isCr"
+ },
+ {
+  "t": "2.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "2.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/user/cloudagent/entitlement",
+  "s": 403,
+  "body": "{\"error\": \"access_denied\", \"error_description\": \"not_authorized\"}"
+ },
+ {
+  "t": "2.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/portal/msg-center/message/pending-displays/refresh",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"local\", \"data\": {\"list\": [], \"total\": 0, \"page\": 1, \"page_size\": 20}}"
+ },
+ {
+  "t": "2.8s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/projects?page=1&size=50",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"df694c56-6642-4867-8c9f-0187d3ee5335\", \"data\": {\"items\": [{\"projectId\": \"p_bdfb91d000d3445a8b936cedb7146c79\", \"name\": \"comfyui工作流\", \"instructions\": \"角色\\n你是一个 ComfyUI 本地部署与工作流专家助手，服务于用户从环境部署、模型准备、工作流搭建到"
+ },
+ {
+  "t": "2.9s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/_acp/20835792454192821",
+  "s": ""
+ },
+ {
+  "t": "2.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/conversations/20835792454192821/session",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"local\", \"data\": {\"id\": \"20835792454192821\", \"sessionId\": \"20835792454192821\", \"sessionStatus\": \"ACTIVE\", \"sandboxId\": \"20835792454192821\", \"e2bEndpoint\": \"http://127.0.0.1:8900/v2/agentos/links/runtime"
+ },
+ {
+  "t": "3.0s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=100&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"5b390d8d-71e4-46e9-aa3c-d923b13468eb\", \"data\": {\"conversations\": [{\"id\": \"20835799900000001\", \"userId\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"name\": \"请详细写一篇关于“春天”的散文，至少包含…\", \"status\": \"completed\", \""
+ },
+ {
+  "t": "3.0s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=1&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"5b390d8d-71e4-46e9-aa3c-d923b13468eb\", \"data\": {\"conversations\": [{\"id\": \"20835799900000001\", \"userId\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"name\": \"请详细写一篇关于“春天”的散文，至少包含…\", \"status\": \"completed\", \""
+ },
+ {
+  "t": "3.1s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=100&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": ""
+ },
+ {
+  "t": "3.1s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=1&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": ""
+ },
+ {
+  "t": "3.4s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "3.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=1&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"5b390d8d-71e4-46e9-aa3c-d923b13468eb\", \"data\": {\"conversations\": [{\"id\": \"20835799900000001\", \"userId\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"name\": \"请详细写一篇关于“春天”的散文，至少包含…\", \"status\": \"completed\", \""
+ },
+ {
+  "t": "3.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/conversations/?type=cloud&page=1&size=100&conversationOrigin=agents%2Cworkbuddy-mp%2Cworkbuddy-app%2Copenapi%2Cworkbuddy-deploy&sort=%7B%22orderBy%22%3A%22updatedAt%22%2C%22order%22%3A%22desc%22%7D",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"5b390d8d-71e4-46e9-aa3c-d923b13468eb\", \"data\": {\"conversations\": [{\"id\": \"20835799900000001\", \"userId\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"name\": \"请详细写一篇关于“春天”的散文，至少包含…\", \"status\": \"completed\", \""
+ },
+ {
+  "t": "3.5s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0AND05HGM55JG3O5",
+  "s": ""
+ },
+ {
+  "t": "3.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/activity/ambassador/status",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v2/as/support/scenes?locale=zh-cn",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/activity/growth/buddy/info",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/connector/registry2c/list?scope=all",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v2/user-asset/skill/get-list?page_no=1&page_size=100",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/portal/operation-platform/market/expert-categories",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/connector/user/",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/accounts",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.7s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "3.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/as/support/scenes?locale=zh-CN",
+  "s": ""
+ },
+ {
+  "t": "3.9s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/billing/meter/checkin-status",
+  "s": ""
+ },
+ {
+  "t": "3.9s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/activity/ambassador/status",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"55570d71-7555-4dc3-8155-ee3b04d85cb1\", \"data\": {\"isAmbassador\": false}}"
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/as/support/scenes?locale=zh-cn",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"16676c0b-cde6-4bb4-8f85-0b44e4804552\", \"data\": {\"scenes\": [{\"id\": 0, \"name\": \"幻灯片\", \"mode\": \"working\", \"isTop\": false, \"plugins\": [{\"id\": 0, \"name\": \"ppt-implement\", \"marketplaceName\": \"cb_teams_market"
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/activity/growth/buddy/info",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"f018e567-aa35-4620-97b1-74c6f71ddaee\", \"data\": {\"buddy\": null, \"poll_interval_seconds\": 300}}"
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/connector/registry2c/list?scope=all",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"d616c14f-cdeb-45d4-b29e-f9beaa41593d\", \"data\": {\"list\": [{\"id\": 68464, \"name\": \"zhaopin-qiye-connector\", \"scope\": \"official\", \"owner_id\": \"\", \"auth_type\": \"mcp_oauth\", \"status\": \"active\", \"version\": 2,"
+ },
+ {
+  "t": "3.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/portal/operation-platform/market/expert-categories",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"256d2b45-bd7d-43f5-956a-3ea6c4972b36\", \"data\": {\"items\": [{\"id\": \"13-TencentZone\", \"name_zh\": \"腾讯专家\", \"name_en\": \"Tencent Zone\", \"sort_order\": 1, \"item_count\": 90, \"entity_type\": \"expert\", \"config_scop"
+ },
+ {
+  "t": "4.0s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/console/as/users/private-configs",
+  "s": ""
+ },
+ {
+  "t": "4.0s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/connector/user/",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"f8c4c4c8-493d-465c-ba81-6fd560d43d0c\", \"data\": {\"connectors\": []}}"
+ },
+ {
+  "t": "4.0s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/user-asset/skill/get-list?page_no=1&page_size=100",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"ok\", \"requestId\": \"local\", \"data\": {\"total\": 1, \"page_no\": 1, \"page_size\": 50, \"items\": [{\"asset_id\": \"custom-1792388747591\", \"skill_id\": \"custom-1792388747591\", \"name\": \"custom-1792388747591\", \"display_name_zh\": \"zimage"
+ },
+ {
+  "t": "4.1s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=0AND05HGM55JG3O5",
+  "s": 200,
+  "body": "{\"result\": 200, \"srcGatewayIp\": \"113.132.222.29\", \"serverTime\": \"1792455843190\", \"msg\": \"success\"}"
+ },
+ {
+  "t": "4.1s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "4.1s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/support/scenes?locale=zh-CN",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"16676c0b-cde6-4bb4-8f85-0b44e4804552\", \"data\": {\"scenes\": [{\"id\": 0, \"name\": \"幻灯片\", \"mode\": \"working\", \"isTop\": false, \"plugins\": [{\"id\": 0, \"name\": \"ppt-implement\", \"marketplaceName\": \"cb_teams_market"
+ },
+ {
+  "t": "4.1s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/accounts",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"1c62b2f2-9039-477e-8f26-ab136749fc93\", \"data\": {\"accounts\": [{\"uid\": \"e4a4f66c-f0ff-47b9-9c3c-9b3b294ec51c\", \"nickname\": \"AAA建材批发-王\", \"uin\": \"330109631231\", \"type\": \"personal\", \"lastLogin\": true, \"isCr"
+ },
+ {
+  "t": "4.1s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v2/user-asset/skill/get-list?page_no=1&page_size=100",
+  "s": ""
+ },
+ {
+  "t": "4.1s",
+  "kind": "RES",
+  "m": "",
+  "u": "/billing/meter/checkin-status",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"53dc0f85-8002-407d-8f4a-1b276de5bf81\", \"data\": {\"active\": false, \"today_checked_in\": false, \"streak_days\": 0, \"daily_credit\": 0, \"today_credit\": 0, \"is_streak_day\": false, \"next_streak_day\": 0, \"streak"
+ },
+ {
+  "t": "4.1s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://www.googletagmanager.com/gtag/destination?id=AW-940175154&cx=c&gtm=4e6ag1",
+  "s": ""
+ },
+ {
+  "t": "4.1s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&ae=g&auid=1629943419.1792455846&dt=WorkBuddy&en=page_view&dl=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&scrsrc=www.googletagmanager.com&rnd=1697915463.1792455846&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6ag1v77048748za200zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~118897920~118897930~120385422~120469145~120469153~121246026~121246034&tft=1792455846341&tfd=4108&fmt=8",
+  "s": ""
+ },
+ {
+  "t": "4.1s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://ad.doubleclick.net/ccm/s/collect?auid=1629943419.1792455846&gtm=45He6ag1v77048748za200zd77048748xeaxf1&fmt=8",
+  "s": ""
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/logs",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/v1/traces",
+  "s": 200,
+  "body": "{}"
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "4.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/as/users/private-configs",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"local\", \"data\": {\"items\": []}}"
+ },
+ {
+  "t": "4.3s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "4.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/user-asset/skill/get-list?page_no=1&page_size=100",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"ok\", \"requestId\": \"local\", \"data\": {\"total\": 1, \"page_no\": 1, \"page_size\": 50, \"items\": [{\"asset_id\": \"custom-1792388747591\", \"skill_id\": \"custom-1792388747591\", \"name\": \"custom-1792388747591\", \"display_name_zh\": \"zimage"
+ },
+ {
+  "t": "4.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://www.googletagmanager.com/gtag/destination?id=AW-940175154&cx=c&gtm=4e6ag1",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "4.4s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "4.5s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/940175154/?random=1792455846672&cv=11&fst=1792455846672&bg=ffffff&guid=ON&async=1&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&u_w=1400&u_h=900&url=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&rcb=3&frm=0&tiba=WorkBuddy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1629943419.1792455846&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=4",
+  "s": ""
+ },
+ {
+  "t": "4.5s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://www.google.com/rmkt/collect/940175154/?random=1792455846672&cv=11&fst=1792455846672&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&u_w=1400&u_h=900&url=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&rcb=3&frm=0&tiba=WorkBuddy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1629943419.1792455846&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&_tu=CA&ept=68&gcp=5",
+  "s": ""
+ },
+ {
+  "t": "4.5s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&ae=g&auid=1629943419.1792455846&dt=WorkBuddy&tid=AW-940175154&dl=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&scrsrc=www.googletagmanager.com&rnd=1697915463.1792455846&navt=n&npa=0&_tu=CA&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&tft=1792455846691&tfd=4458&tids=AW-940175154&fmt=8",
+  "s": ""
+ },
+ {
+  "t": "4.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "4.5s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "5.1s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "5.1s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/940175154/?random=1792455846672&cv=11&fst=1792455846672&bg=ffffff&guid=ON&async=1&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&u_w=1400&u_h=900&url=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&rcb=3&frm=0&tiba=WorkBuddy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1629943419.1792455846&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=4",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "5.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "5.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "5.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "5.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "5.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://ad.doubleclick.net/ccm/s/collect?auid=1629943419.1792455846&gtm=45He6ag1v77048748za200zd77048748xeaxf1&fmt=8",
+  "s": 204,
+  "body": ""
+ },
+ {
+  "t": "5.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "5.9s",
+  "kind": "RES",
+  "m": "",
+  "u": "/_acp/20835792454192821",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "6.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://galileotelemetry.tencent.com/aegiscontrol/whitelist?uid=anonymous&topic=SDK-f3bc9c2f440fe39f29d1",
+  "s": ""
+ },
+ {
+  "t": "6.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "6.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "6.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/aegiscontrol/whitelist?uid=anonymous&topic=SDK-f3bc9c2f440fe39f29d1",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"success\",\"is_in_white_list\":0,\"sample_map\":{\"api\":100,\"asset_speed\":100,\"page_performance\":100,\"pv\":100,\"custom\":100,\"session\":100,\"error\":100,\"bridge_speed\":100,\"load_package_speed\":100,\"websocket\":100,\"replay\":100,\"proces"
+ },
+ {
+  "t": "7.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "7.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "7.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "7.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "7.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "7.2s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "7.5s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "7.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "8.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "8.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "9.2s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "9.3s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/console/enterprises/personal/models",
+  "s": ""
+ },
+ {
+  "t": "9.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "9.3s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "/v3/config",
+  "s": ""
+ },
+ {
+  "t": "9.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/console/enterprises/personal/models",
+  "s": 200,
+  "body": "{\"code\": 0, \"msg\": \"OK\", \"requestId\": \"9106e436-19f7-488a-b5cf-8e75a29085e7\", \"data\": {\"agents\": [{\"commands\": [\"init\", \"compact\", \"statusline\", \"insights\"], \"description\": \"cli agent\", \"instructions\": \"cli-agent-prompt\", \"models\": [\"auto\","
+ },
+ {
+  "t": "9.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v3/config",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "9.7s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://cloud.tencent.com/cookie-guard?_t=1792455844737",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "9.8s",
+  "kind": "REQ",
+  "m": "GET",
+  "u": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/940175154/?random=1792455851977&cv=11&fst=1792455851977&bg=ffffff&guid=ON&async=1&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&u_w=1400&u_h=900&url=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&rcb=3&frm=0&tiba=WorkBuddy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1629943419.1792455846&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=4",
+  "s": ""
+ },
+ {
+  "t": "9.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://www.google.com/rmkt/collect/940175154/?random=1792455851977&cv=11&fst=1792455851977&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&u_w=1400&u_h=900&url=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&rcb=3&frm=0&tiba=WorkBuddy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1629943419.1792455846&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&_tu=CA&ept=68&gcp=5",
+  "s": ""
+ },
+ {
+  "t": "9.8s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&ae=g&auid=1629943419.1792455846&dt=WorkBuddy&tid=AW-940175154&dl=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&scrsrc=www.googletagmanager.com&rnd=1697915463.1792455846&navt=n&npa=0&_tu=CA&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&tft=1792455851982&tfd=9749&tids=AW-940175154&fmt=8",
+  "s": ""
+ },
+ {
+  "t": "10.0s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/940175154/?random=1792455851977&cv=11&fst=1792455851977&bg=ffffff&guid=ON&async=1&gtm=45be6ag1z877048748za20gzb77048748zd77048748xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385423~120469145~120469153~121246026~121246034&u_w=1400&u_h=900&url=http%3A%2F%2F127.0.0.1%3A8900%2Fconversation%2F20835792454192821&rcb=3&frm=0&tiba=WorkBuddy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1629943419.1792455846&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=4",
+  "s": 200,
+  "body": ""
+ },
+ {
+  "t": "10.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "10.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "12.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "12.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "12.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "12.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"ok\"}"
+ },
+ {
+  "t": "13.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "13.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"ok\"}"
+ },
+ {
+  "t": "14.2s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "14.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "15.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "15.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"ok\"}"
+ },
+ {
+  "t": "16.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "16.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "17.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "17.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"ok\"}"
+ },
+ {
+  "t": "18.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": ""
+ },
+ {
+  "t": "18.3s",
+  "kind": "RES",
+  "m": "",
+  "u": "/v2/agentos/links/runtimes/20835792454192821/filesystem.Filesystem/ListDir",
+  "s": 200,
+  "body": "{\"entries\": []}"
+ },
+ {
+  "t": "19.3s",
+  "kind": "REQ",
+  "m": "POST",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": ""
+ },
+ {
+  "t": "19.4s",
+  "kind": "RES",
+  "m": "",
+  "u": "https://galileotelemetry.tencent.com/collect",
+  "s": 200,
+  "body": "{\"code\":0,\"msg\":\"ok\"}"
+ }
+]

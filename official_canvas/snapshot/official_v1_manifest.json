@@ -1,0 +1,223 @@
+{
+ "baseline": "official_v1",
+ "fetch_time": "2026-09-23 16:51:40",
+ "source": "127.0.0.1:8099/__demo__/bili/bfs/static/jinkela/ai-tool/ + bfs/seed/jinkela/（官方画布前端当前版本）",
+ "note": "官方画布前端全量基线 V1。文件名为官方哈希名（版本指纹）；index.html 为官方动态壳（登录/挑战后加载 SPA）。",
+ "files": [
+  {
+   "rel": "assets/AiChat-CqUSPlfR.js",
+   "sha256": "48941480ad30131f471fcf866184c53a115c00acbb4cb2fd3a3dca693925fab2",
+   "size": 832146
+  },
+  {
+   "rel": "assets/AiChat-DYtHmQuT.css",
+   "sha256": "3887d5e4fa948d64a2d651a8bee52e378bc933a6688f4f7b8bc0d5f1ac0e719c",
+   "size": 139417
+  },
+  {
+   "rel": "assets/CanvasPage-BeAK-sgf.js",
+   "sha256": "1a60119d8c1e52ad532a745ab96f58ea05d46bc95c7c99141a1d342bedea68c3",
+   "size": 1317553
+  },
+  {
+   "rel": "assets/CanvasPage-Cdat9oTO.css",
+   "sha256": "b75871ef65c774cedfe39ca5681ab65d940a239b5bb482318eb2989ef21aae42",
+   "size": 257809
+  },
+  {
+   "rel": "assets/ModelOrderSettings-CYSRZsb9.css",
+   "sha256": "e2f4601adc8193ea7005b4c484a78af4c71443b6bd3f9ac50168e80b49adebd0",
+   "size": 3914
+  },
+  {
+   "rel": "assets/ModelOrderSettings-D0A6OKpz.js",
+   "sha256": "70048acc644fd5e33e3da6554714e23edeb9f0201ced7ac5b78b6259fa030217",
+   "size": 8929
+  },
+  {
+   "rel": "assets/SkillStudioPage-BgQB3MtO.js",
+   "sha256": "d9da356d0d60c50e14c4dc5e88dc4ca845d9ed980b9c8b3aeeae43b3093a5bc1",
+   "size": 39605
+  },
+  {
+   "rel": "assets/SkillStudioPage-sPEN-xpw.css",
+   "sha256": "83964f552c460bf9050022818fd601baca8cdf711c026c69288a37ea907c121d",
+   "size": 3628
+  },
+  {
+   "rel": "assets/__vite-browser-external-ke9ZaMpT.js",
+   "sha256": "5f99cc47a5a551232e3490e96385e878335c58619886b588e06d959d88786746",
+   "size": 130
+  },
+  {
+   "rel": "assets/agentV2Store-BRxImz4G.js",
+   "sha256": "13304a126698a312d27dcbc9fa25ebe1fd703d4e1af5ff4aaab0d67cd7c1550c",
+   "size": 58070
+  },
+  {
+   "rel": "assets/custom-coder-DK4lgxaI.js",
+   "sha256": "d05f03f0e9f5a8f11f779a0e6147c80fb692706c6c7a72a12e529c9b5273f1d4",
+   "size": 106988
+  },
+  {
+   "rel": "assets/element-utils-BRxJOxiN.js",
+   "sha256": "33f922d18d6dd4b6aafc338e1881ba2287f3c2955b29f22228e81a500f202451",
+   "size": 164477
+  },
+  {
+   "rel": "assets/eye-CpO7XjtF.js",
+   "sha256": "9c6ece50785c687cf8fd357667db0b78cbcfebb4c6fcc4f3168a06f3980b9dca",
+   "size": 978
+  },
+  {
+   "rel": "assets/home-hero-inspiration-fCSlUkle.svg",
+   "sha256": "7016e19b68f9b0e05e17e8c3cb3b6d7825fdd405a183e9faae23bf6e8135e722",
+   "size": 5433
+  },
+  {
+   "rel": "assets/icon.png",
+   "sha256": "6cf88e1d3f768c062f076d511f326986c529467b013f2843d5496c9e275322f8",
+   "size": 7452
+  },
+  {
+   "rel": "assets/index-BkYdSifV.css",
+   "sha256": "8f6f3d50533875d6214f8508267ef5aa7987b34fed903619f3f80e3972bf8c34",
+   "size": 784590
+  },
+  {
+   "rel": "assets/index-CYGWsGI4.js",
+   "sha256": "d57940fd0e80a323b3b3e4f67aeeb87949f6d274de13ef98e37ab741faef6bc7",
+   "size": 27540
+  },
+  {
+   "rel": "assets/index-DIacAYsa.js",
+   "sha256": "59584be52c02b8cddedc4e120aa512b78acfa186d6b8501723ebddfd3abeccee",
+   "size": 1028261
+  },
+  {
+   "rel": "assets/index-QqZ65vJw.js",
+   "sha256": "c4c3ae423e303fe9bd88fbbd6fe4f4295c70e045e08331075ec8189369fb1824",
+   "size": 587
+  },
+  {
+   "rel": "assets/index-oglmR9lj.js",
+   "sha256": "ac0f5be9f8d443631e3c752d793ce3890a6b6839abc68260eef7a453a54286ea",
+   "size": 4808663
+  },
+  {
+   "rel": "assets/index.browser-BY9c7rfI.js",
+   "sha256": "5506e061e31ee7f0da725e39240ff1eda536ba20afcda4baa89f2788295c5594",
+   "size": 190
+  },
+  {
+   "rel": "assets/logo-Dvb322_T.png",
+   "sha256": "937e528aa4328ff123e9fa03e8512af32ec3b1cf60336f2668ce0bf832c6cfae",
+   "size": 15854
+  },
+  {
+   "rel": "assets/logo-white-Q1OtdgrK.png",
+   "sha256": "197d2615f8ae36b58a0b0cbbf4e085089300b9c2c5decca6290be0a4b9449ead",
+   "size": 16401
+  },
+  {
+   "rel": "assets/material-package-service-BrrpV5Ww.js",
+   "sha256": "95dac3e1ebd1d02181b97d2a6b08f26c64f012103a4bee00856e92c18188bcba",
+   "size": 10889
+  },
+  {
+   "rel": "assets/mediabunny-mp3-encoder-SHyOfeEl.js",
+   "sha256": "e3c113bcf0f63d40e6a13d06ec51e539f190d410705f14576775499753771df8",
+   "size": 310981
+  },
+  {
+   "rel": "assets/middleware-WYGlAF-S.js",
+   "sha256": "7818553963721f64e8fdb2d8fcc37b258c0d66fa3090ea89891817cc5f0742b4",
+   "size": 2040
+  },
+  {
+   "rel": "assets/midjourneyModelDisplay-_y4Tmh8-.js",
+   "sha256": "c93aecfc3142c1972bb08402bd504934867ec6893511b5856fff47fb79e78c2c",
+   "size": 375
+  },
+  {
+   "rel": "assets/midjourneyModels-IoDix6wX.js",
+   "sha256": "5867ba324a275aecc30e2f254e26be622ac15ff6c3837aa38386b0accd9f8211",
+   "size": 2639
+  },
+  {
+   "rel": "assets/multipartUpload-DJ6XYCz2.js",
+   "sha256": "9a9d66f8da6243500db204bdc849a80cc2803c91747ad350cbf1b0995803b32d",
+   "size": 2525
+  },
+  {
+   "rel": "assets/opencut_wasm_bg-1Wej821i.wasm",
+   "sha256": "9ba93b51f845bab201eab8231b954f8220df71f59f4a9883aac25d045b5416cf",
+   "size": 2726011
+  },
+  {
+   "rel": "assets/opfs-adapter-CGZ2sP4p.js",
+   "sha256": "17689cdc80d9b670202c6fdf28e99313e77c2d92e8ab195beb7d1671d9f80aac",
+   "size": 2667
+  },
+  {
+   "rel": "assets/output-B_qKgK1N.js",
+   "sha256": "121f5ce079c29e52d29e95b369712e0705e02c7df1614e03e2cc1b07067a1da2",
+   "size": 527371
+  },
+  {
+   "rel": "assets/service-CkYu2byy.js",
+   "sha256": "b550acc3a44d8afe8533e60898a45e9f808aa712248bf90811a6564f7c063d3b",
+   "size": 1049
+  },
+  {
+   "rel": "assets/stateBridge-FAgZo4sp.js",
+   "sha256": "4b529709eef41e47be1cc3810a7fd5886c6d47d4aae873d2f7ee09615d4c45a8",
+   "size": 7822
+  },
+  {
+   "rel": "assets/storyboard-store-BgUHbgop.js",
+   "sha256": "e61531ee4d87a483347e2b5101a02244d2b1ec91ef9d55312e95400ec386a20d",
+   "size": 8080
+  },
+  {
+   "rel": "assets/task-complete-JReB4hg9.mp3",
+   "sha256": "4326a3d876393c12364c45ff70ad1a633d67793985a3b2f2f1a7eef558a51378",
+   "size": 7254
+  },
+  {
+   "rel": "assets/three.module-Cnsl6XRn.js",
+   "sha256": "58ff5495bf10dbd42a4c263cf0e0dccd5db0b3c80d9abd20dc86a0be9c37beb7",
+   "size": 604283
+  },
+  {
+   "rel": "assets/timeline-metadata-BC-oNjc6.js",
+   "sha256": "8e80ad06783b099ce6579b2a93108ab6431ab2d4b074f17481b2712d0d46c30f",
+   "size": 229
+  },
+  {
+   "rel": "index.html",
+   "sha256": "6cb50b1bc09a5d705fb8decd887d07a846d3847a0df5f879ee2fba6d01afe081",
+   "size": 14084
+  },
+  {
+   "rel": "seed/b-mirror__biliMirror.umd.mini.js",
+   "sha256": "6cde295a714286b3b9066ad937d18e884a68eb6936347988bb34dba0480cf0c0",
+   "size": 114708
+  },
+  {
+   "rel": "seed/kv-sdk__index.js",
+   "sha256": "288b558fee65b0e0381fe4fd25ced9f02c7f93cef5b447e3589b1ca7a3190bc4",
+   "size": 14812
+  },
+  {
+   "rel": "seed/minntaki-wasm-sdk__bili-sc-sdk.umd.js",
+   "sha256": "1358f3b2006add8176f7258fbad44b4188fe48987efc5a8f932ea69a78468f0d",
+   "size": 377583
+  },
+  {
+   "rel": "seed/short__reporter-pb__index.js",
+   "sha256": "36b97550a75ea9f8f52b815c3b1c94075e4561006df15c2b7f47537a20a437d4",
+   "size": 120794
+  }
+ ]
+}

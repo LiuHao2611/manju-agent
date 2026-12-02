@@ -1,0 +1,5 @@
+﻿CMD=D:\AI\manju_agent\server\.venv\Scripts\python.exe  main.py  
+MANJU_DB_PATH=
+MANJU_LOG_DIR=
+MANJU_RUN_DIR=
+WRITTEN

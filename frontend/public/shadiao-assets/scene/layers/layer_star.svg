@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<g id="star">
+<circle cx="400" cy="90" r="3" fill="#FFF"/>
+<circle cx="980" cy="150" r="4" fill="#FFF"/>
+<circle cx="700" cy="60" r="3" fill="#FFF"/>
+<circle cx="1600" cy="90" r="3" fill="#FFF"/>
+<circle cx="1180" cy="420" r="3" fill="#FFF"/>
+</g>
+</svg>

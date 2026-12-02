@@ -1,0 +1,85 @@
+{
+  "id": "1790450093842",
+  "title": "未命名项目",
+  "script_text": "",
+  "script_path": "",
+  "mode": "simple",
+  "scenes": [],
+  "refs": [],
+  "assets": {
+    "characters": [],
+    "scenes": [],
+    "props": []
+  },
+  "status": "draft",
+  "run_dir": "",
+  "video_url": "",
+  "ckpt": "Realistic_Vision_V6.0_NV_B1_fp16.safetensors",
+  "animated": true,
+  "use_ip": false,
+  "canvas_state": null,
+  "characters": [
+    {
+      "id": "c1",
+      "name": "主角",
+      "relation": "主人公",
+      "age": "青年",
+      "notes": "",
+      "refs": []
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "片段 01",
+      "active": true
+    }
+  ],
+  "segments": [],
+  "story": {
+    "setting": "",
+    "timeline": "",
+    "notes": ""
+  },
+  "model_config": {
+    "model": "Seedance 2.0 Mini",
+    "resolution": "720p",
+    "ratio": "16:9",
+    "duration": 12,
+    "audio": true,
+    "seed": -1
+  },
+  "output_params": {
+    "format": "mp4",
+    "fps": 24,
+    "codec": "H.264",
+    "quality": "标准"
+  },
+  "palette": [
+    {
+      "name": "主色",
+      "color": "#3a5bd9"
+    },
+    {
+      "name": "辅色1",
+      "color": "#d9a23a"
+    },
+    {
+      "name": "辅色2",
+      "color": "#c23ad9"
+    },
+    {
+      "name": "肤色",
+      "color": "#e8c4a2"
+    }
+  ],
+  "anchors": [],
+  "checks": {
+    "character_photo": false,
+    "storyboard": false,
+    "director_guide": false,
+    "video_clip": false
+  },
+  "created_at": 1790450093842,
+  "updated_at": 1790450093842
+}

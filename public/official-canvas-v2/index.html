@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Updream 画布 - 独立运行版</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body, #root { width: 100%; height: 100%; overflow: hidden; }
+    body {
+      font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #fafafa;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script>
+    // ========== Mock 数据拦截层 ==========
+    (function() {
+      const ACCESS_TOKEN = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMDQ5OTIiLCJyZWdfYXQiOjE3ODU3NjA2OTgsImV4cCI6MTc5MjY3NDg3MiwidHlwZSI6ImFjY2VzcyIsImNsaWVudF90eXBlIjoid2ViIiwianRpIjoiYzk5YmVkZjktMDUzZi00MmNjLWFlNmUtYjIyNjU3NzY3NzAyIn0.9q0DJLMCqJ6csULokhPgZo8AYNVoebgeNssur8AZ-_Y';
+      const REFRESH_TOKEN = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzMDQ5OTIiLCJyZWdfYXQiOjE3ODU3NjA2OTgsImV4cCI6MTc5NTI2Njg3MiwidHlwZSI6InJlZnJlc2giLCJjbGllbnRfdHlwZSI6IndlYiIsImp0aSI6ImM5OWJlZGY5LTA1M2YtNDJjYy1hZTZlLWIyMjY1Nzc2NzcwMiJ9.LPWaM903b9ZePq52D5zY3EKSBIIcyrH_DRGE7hHjlbs';
+
+      localStorage.setItem('access_token', ACCESS_TOKEN);
+      localStorage.setItem('refresh_token', REFRESH_TOKEN);
+      localStorage.setItem('workspace_owner_user_id', '304992');
+      localStorage.setItem('ai-canvas-theme', 'dark');
+
+      function getPath(url) {
+        try { return new URL(url, location.origin).pathname; }
+        catch { return url; }
+      }
+
+      const origFetch = window.fetch;
+      window.fetch = function(input, opts) {
+        const url = typeof input === 'string' ? input : (input?.url || '');
+        const path = getPath(url);
+
+        if (url.includes('.js') || url.includes('.css') || url.includes('.png') || url.includes('.woff')) {
+          return origFetch.call(this, input, opts);
+        }
+
+        return new Promise((res) => setTimeout(() => {
+          const data = { code: 0, data: {}, message: 'success' };
+          res(new Response(JSON.stringify(data), { status: 200, headers: { 'Content-Type': 'application/json' } }));
+        }, 10));
+      };
+
+      const origOpen = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function(method, url, ...args) {
+        this._mockUrl = url;
+        return origOpen.call(this, method, url, ...args);
+      };
+
+      const origSend = XMLHttpRequest.prototype.send;
+      XMLHttpRequest.prototype.send = function(body) {
+        const xhr = this;
+        const url = xhr._mockUrl || '';
+
+        if (url.includes('.js') || url.includes('.css') || url.includes('.png')) {
+          return origSend.call(this, body);
+        }
+
+        setTimeout(() => {
+          const r = JSON.stringify({ code: 0, data: {}, message: 'success' });
+          Object.defineProperty(xhr, 'readyState', { value: 4, configurable: true });
+          Object.defineProperty(xhr, 'status', { value: 200, configurable: true });
+          Object.defineProperty(xhr, 'responseText', { value: r, configurable: true });
+          Object.defineProperty(xhr, 'response', { value: r, configurable: true });
+          if (xhr.onload) xhr.onload();
+        }, 10);
+      };
+
+      console.log('[Mock] 拦截层已启动');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./assets/index-BkYdSifV.css" />
+  <link rel="stylesheet" href="./assets/CanvasPage-Cdat9oTO.css" />
+  <link rel="stylesheet" href="./assets/AiChat-DYtHmQuT.css" />
+  <script type="module" src="./assets/index-oglmR9lj.js"></script>
+</body>
+</html>

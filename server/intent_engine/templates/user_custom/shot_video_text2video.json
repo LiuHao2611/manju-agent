@@ -1,0 +1,49 @@
+{
+  "template_id": "shot_txt2img",
+  "semantic_nodes": {
+    "checkpoint_loader": {
+      "class_type": "CheckpointLoaderSimple",
+      "inputs": {
+        "ckpt_name": "{{checkpoint}}"
+      }
+    },
+    "ksampler": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "checkpoint_loader",
+          0
+        ],
+        "seed": "{{seed}}",
+        "steps": "{{steps}}",
+        "cfg": "{{cfg_scale}}"
+      }
+    }
+  },
+  "placeholder_schema": {
+    "checkpoint": {
+      "type": "string",
+      "default": "model.safetensors",
+      "source": "user_template",
+      "required": false
+    },
+    "seed": {
+      "type": "int",
+      "default": 42,
+      "source": "user_template",
+      "required": false
+    },
+    "steps": {
+      "type": "int",
+      "default": 28,
+      "source": "user_template",
+      "required": false
+    },
+    "cfg_scale": {
+      "type": "float",
+      "default": 8.5,
+      "source": "user_template",
+      "required": false
+    }
+  }
+}

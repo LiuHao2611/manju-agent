@@ -1,0 +1,1 @@
+[["open","https://www.updream.cn/"],["wait","4000"],["find","text","注册 / 登录","click"],["wait","2000"],["screenshot","D:\\AI\\manju_agent\\_ab_L3.png"],["snapshot"]]

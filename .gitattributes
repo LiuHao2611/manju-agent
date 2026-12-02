@@ -1,0 +1,5 @@
+# SnowLuma WebUI 第三方构建产物：压缩 JS/CSS 必须按字节原样存储，
+# 禁止 git 的换行转换（autocrlf）改写，否则可能破坏压缩代码/校验和。
+data/snowluma/dist/** -text
+data/snowluma/dist/**/*.png binary
+data/snowluma/dist/**/*.ttf binary

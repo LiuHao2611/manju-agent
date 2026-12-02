@@ -1,0 +1,158 @@
+0.0s REQ mac-dmg-prompt-services-DF8kpAOT.js
+0.0s REQ services-BMIev-Fy.js
+0.1s REQ services-CFgfBE6F.js
+0.1s REQ services-DelvjIOg.js
+0.1s REQ services-Djg74Fmu.js
+0.1s REQ services-VBMQN3vU.js
+0.1s REQ services-XlZGEOI_.js
+0.1s REQ services-Zy94zUHO.js
+0.1s REQ modulepreload-polyfill-B5Qt9EMX.js
+0.1s REQ vendor-react-BCFOnpZD.js
+0.1s REQ vendor-dompurify-DcSE9iEF.js
+0.1s REQ vendor-ui-shared-CyyM9DAU.js
+0.1s REQ vite-preload-helper-PPVm8Dsz.js
+0.1s REQ vendor-hljs-DZ3UvLrs.js
+0.1s REQ vendor-katex-CmE3DlAf.js
+0.1s REQ vendor-markdown-V2BjiFGN.js
+0.1s REQ vendor-lodash-3t2I4DiS.js
+0.1s REQ vendor-parsers-B_LlBmFT.js
+0.1s REQ genie-chat-ui-BkFBoRck.js
+0.1s REQ vendor-zustand-CQwjgLPB.js
+0.1s REQ shared-account-http-DUBBMGAl.js
+0.1s REQ shared-i18n-WAHDte3M.js
+0.1s REQ genie-monitor-B15nGeYg.js
+0.1s REQ entry-shared-wJFeuNra.js
+0.1s REQ main-BydZbC0-.js
+0.8s REQ vendor-katex-CmE3DlAf.js
+0.8s REQ main-BydZbC0-.js
+0.8s REQ vendor-react-BCFOnpZD.js
+0.8s REQ vendor-dompurify-DcSE9iEF.js
+0.8s REQ vendor-zustand-CQwjgLPB.js
+0.8s REQ vite-preload-helper-PPVm8Dsz.js
+0.8s REQ shared-account-http-DUBBMGAl.js
+0.8s REQ shared-i18n-WAHDte3M.js
+0.8s REQ genie-monitor-B15nGeYg.js
+0.8s REQ entry-shared-wJFeuNra.js
+0.8s REQ bridge-C5OieZkq.js
+0.8s REQ deeplink-DmSDhNYw.js
+0.8s REQ vendor-ui-shared-CyyM9DAU.js
+0.8s REQ vendor-markdown-V2BjiFGN.js
+0.8s REQ vendor-hljs-DZ3UvLrs.js
+0.9s REQ zh-cn-BeHq-I_f.js
+0.9s REQ genie-chat-ui-BkFBoRck.js
+0.9s REQ vendor-lodash-3t2I4DiS.js
+0.9s REQ vendor-parsers-B_LlBmFT.js
+1.0s REQ bridge-C5OieZkq.js
+1.0s REQ deeplink-DmSDhNYw.js
+1.8s REQ qcloudStatApi.js
+1.8s REQ index.esm-BE7A-pUb.js
+1.8s REQ vendor-aegis-DSaml4wP.js
+1.8s REQ vendor-aegis-DSaml4wP.js
+2.2s CONSOLE log [ModuleRegistry] Registered: expert
+2.2s CONSOLE log [ModuleRegistry] Registered: home
+2.2s CONSOLE log [ModuleRegistry] Registered: claw
+2.2s CONSOLE log [ModuleRegistry] Registered: conversation
+2.2s CONSOLE log [ModuleRegistry] Registered: conversation-list
+2.2s CONSOLE log [ModuleRegistry] Registered: ardot
+2.2s CONSOLE log [ModuleRegistry] Registered: skills
+2.2s CONSOLE log [ModuleRegistry] Registered: skill-recommend
+2.2s CONSOLE log [ModuleRegistry] Registered: collab
+2.2s CONSOLE log [ModuleRegistry] Registered: automation
+2.2s CONSOLE log [ModuleRegistry] Registered: agent-mail
+2.2s CONSOLE log [ModuleRegistry] Registered: idle-capability
+2.2s CONSOLE log [ModuleRegistry] Registered: input-intents
+2.2s CONSOLE log [ModuleRegistry] Registered: slot
+2.2s CONSOLE log [ModuleRegistry] Registered: industry
+2.2s CONSOLE log [ModuleRegistry] Registered: ima
+2.2s CONSOLE log [ModuleRegistry] Registered: tencent-docs
+2.2s CONSOLE log [ModuleRegistry] Registered: wechat-chat-history
+2.2s CONSOLE log [ModuleRegistry] Registered: lexiang
+2.2s CONSOLE log [ModuleRegistry] Registered: mcp-apps
+2.2s CONSOLE log [ModuleRegistry] Registered: openplatform
+2.2s CONSOLE log [ModuleRegistry] Registered: deeplink
+2.2s CONSOLE log [ModuleRegistry] Registered: expert-url-entry
+2.2s CONSOLE log [ModuleRegistry] Registered: mac-dmg-prompt
+2.2s CONSOLE log [ModuleRegistry] Registered: default-landing
+2.3s REQ services-XlZGEOI_.js
+2.3s REQ get-source-url-BJ7Kr3bj.js
+2.3s REQ permission-preference-service-EhlDulZ2.js
+2.3s REQ services-CFgfBE6F.js
+2.3s REQ services-VBMQN3vU.js
+2.3s REQ industry-config-provider-YHXDxkRL.js
+2.3s REQ services-Djg74Fmu.js
+2.3s REQ services-BMIev-Fy.js
+2.3s REQ services-Zy94zUHO.js
+2.3s REQ services-DelvjIOg.js
+2.3s REQ task-deeplink-coordinator-vOiphGRl.js
+2.3s REQ expert-url-entry-coordinator-D8VczjHD.js
+2.3s REQ mac-dmg-prompt-services-DF8kpAOT.js
+2.3s REQ storage-quota-exceeded-dialog-host-C5d_yDuy.js
+2.3s REQ skill-detail-request-host-Dp-fsApg.js
+2.3s REQ standalone-skill-detail-modal-DHyZULDN.js
+2.3s REQ skill-detail-modal-DVgAI639.js
+2.3s REQ index-CCM5kw0K.js
+2.4s REQ wecom-oauth-modal-CYzP3lzL.js
+2.4s REQ conversation-Cr50cFbf.js
+2.4s REQ conversation-route-redirect-D_4tBsTq.js
+2.4s REQ index-WMQIvxRR.js
+2.4s REQ use-colleague-document-preview-C0iKsS7Z.js
+2.4s REQ use-describe-upload-error-BJIX2iQl.js
+2.4s REQ index-DWZ_JfO4.js
+2.4s REQ vendor-oneid-B7TtqVnB.js
+2.5s REQ permission-preference-service-EhlDulZ2.js
+2.5s REQ industry-config-provider-YHXDxkRL.js
+2.5s REQ task-deeplink-coordinator-vOiphGRl.js
+2.5s REQ expert-url-entry-coordinator-D8VczjHD.js
+2.5s REQ wecom-oauth-modal-CYzP3lzL.js
+2.5s REQ conversation-Cr50cFbf.js
+2.7s REQ get-source-url-BJ7Kr3bj.js
+2.7s REQ storage-quota-exceeded-dialog-host-C5d_yDuy.js
+2.7s REQ skill-detail-request-host-Dp-fsApg.js
+2.7s REQ index-WMQIvxRR.js
+2.7s REQ index-DWZ_JfO4.js
+2.8s REQ vendor-oneid-B7TtqVnB.js
+2.8s REQ conversation-route-redirect-D_4tBsTq.js
+2.9s REQ standalone-skill-detail-modal-DHyZULDN.js
+2.9s REQ use-colleague-document-preview-C0iKsS7Z.js
+2.9s REQ use-describe-upload-error-BJIX2iQl.js
+2.9s REQ index-Dy4Sz4gF.js
+3.0s REQ index-Dy4Sz4gF.js
+3.0s REQ skill-detail-modal-DVgAI639.js
+3.1s REQ index-CCM5kw0K.js
+3.7s REQ gtm.js?id=GTM-KV8Z8NK
+3.7s REQ analytics.js?max_age=31536000
+4.1s REQ analytics.js?max_age=31536000
+4.4s REQ monaco-init-CdJxsjOC.js
+4.4s REQ vendor-monaco-BGd_OBeQ.js
+4.6s REQ monaco-init-CdJxsjOC.js
+4.8s REQ vendor-monaco-BGd_OBeQ.js
+5.4s CONSOLE log [Monaco Config] Preload completed with local monaco-editor module
+5.4s CONSOLE log [Monaco] Core modules loaded
+9.7s REQ 20835792581583824
+9.7s REQ acp-Chn_in5q.js
+9.8s RES 200 20835792581583824
+9.8s RES 200 acp-Chn_in5q.js
+10.3s REQ copilot-thinking-icon-C6eYDhq4.js
+10.3s REQ copilot-thinking-icon-C6eYDhq4.js
+39.7s REQ 20835792581583824
+39.7s FAIL 20835792581583824 net::ERR_ABORTED
+39.7s RES 200 20835792581583824
+40.6s REQ 20835792581583824
+40.6s RES 200 20835792581583824
+=== resource timing ===
+[
+ {
+  "n": "20835792581583824",
+  "start": 9652,
+  "dur": 30028,
+  "size": 300,
+  "init": "fetch"
+ },
+ {
+  "n": "20835792581583824",
+  "start": 39677,
+  "dur": 2,
+  "size": 983,
+  "init": "fetch"
+ }
+]

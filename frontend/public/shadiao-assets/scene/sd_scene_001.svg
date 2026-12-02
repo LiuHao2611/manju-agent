@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="576" viewBox="0 0 1024 576">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF3E0"/>
+    <stop offset="1" stop-color="#FFE0B2"/>
+  </linearGradient>
+  <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3E7B4E"/>
+    <stop offset="1" stop-color="#2F6B3F"/>
+  </linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#BBDEFB"/>
+    <stop offset="1" stop-color="#E3F2FD"/>
+  </linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#EFE4D0"/>
+    <stop offset="1" stop-color="#DCCDB4"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="576" fill="url(#wall)"/>
+<!-- 后墙线 -->
+<path d="M0,344 L1024,344" stroke="#E8C9A0" stroke-width="4"/>
+<!-- 大窗（窗外渐变天空+树影） -->
+<rect x="60" y="40" width="360" height="280" rx="10" fill="url(#sky)" stroke="#B08968" stroke-width="14"/>
+<path d="M60,40 q60,34 100,20 l-10,30 q-40,12 -90,-6z" fill="#9CCC65"/>
+<path d="M130,60 q80,30 120,60 q-40,40 -110,30 q-30,-40 -10,-90z" fill="#8BC34A" opacity="0.9"/>
+<rect x="104" y="140" width="20" height="180" fill="#B08968"/>
+<rect x="240" y="40" width="20" height="280" fill="#B08968"/>
+<rect x="356" y="140" width="20" height="180" fill="#B08968"/>
+<rect x="60" y="150" width="360" height="18" fill="#B08968"/>
+<path d="M220,300 l40,44 M340,300 l-40,44" stroke="#B08968" stroke-width="10" stroke-linecap="round"/>
+<!-- 黑板+讲台 -->
+<rect x="470" y="46" width="300" height="196" rx="8" fill="url(#board)" stroke="#5D4037" stroke-width="12"/>
+<rect x="486" y="62" width="268" height="24" rx="4" fill="#FFFDE7" opacity="0.9"/>
+<path d="M500,108 l40,8 l-10,34 l-40,-12z" fill="#FFFFFF" opacity="0.85"/>
+<path d="M560,110 q30,10 60,2" stroke="#FFFFFF" stroke-width="6" fill="none" opacity="0.7" stroke-linecap="round"/>
+<path d="M640,120 l30,-18" stroke="#FFFFFF" stroke-width="6" opacity="0.6"/>
+<rect x="600" y="78" width="40" height="26" rx="4" fill="#FFF" opacity="0.85"/>
+<path d="M520,232 l180,0 l30,34 l-240,0z" fill="#6D4C41" stroke="#5D4037" stroke-width="8"/>
+<path d="M560,232 l40,-18 l40,18" fill="#8D6E63"/>
+<!-- 课桌×3 -->
+<g>
+  <path d="M96,392 l140,0 l0,56 l-140,0z" fill="#8D6E63" stroke="#5D4037" stroke-width="6"/>
+  <path d="M116,448 l-16,44 M216,448 l16,44" stroke="#5D4037" stroke-width="8"/>
+  <path d="M96,392 l140,0 l10,14 l-160,0z" fill="#A1887F"/>
+  <rect x="430" y="392" width="140" height="56" rx="4" fill="#8D6E63" stroke="#5D4037" stroke-width="6"/>
+  <path d="M450,448 l-16,44 M550,448 l16,44" stroke="#5D4037" stroke-width="8"/>
+  <path d="M430,392 l140,0 l10,14 l-160,0z" fill="#A1887F"/>
+  <rect x="764" y="392" width="140" height="56" rx="4" fill="#8D6E63" stroke="#5D4037" stroke-width="6"/>
+  <path d="M784,448 l-16,44 M884,448 l16,44" stroke="#5D4037" stroke-width="8"/>
+  <path d="M764,392 l140,0 l10,14 l-160,0z" fill="#A1887F"/>
+  <rect x="150" y="366" width="34" height="24" rx="4" fill="#64B5F6"/>
+  <rect x="480" y="366" width="34" height="24" rx="4" fill="#EF5350"/>
+  <rect x="814" y="366" width="34" height="24" rx="4" fill="#66BB6A"/>
+</g>
+<!-- 地面+地砖线 -->
+<rect y="492" width="1024" height="84" fill="url(#floor)"/>
+<path d="M170,492 L170,576 M512,492 L512,576 M854,492 L854,576" stroke="#C9B694" stroke-width="5"/>
+<path d="M0,492 L1024,492" stroke="#B08968" stroke-width="8"/>
+<!-- 绿植盆栽 -->
+<g>
+  <path d="M940,492 l-18,52 l36,0z" fill="#BF6A3A" stroke="#8D4A22" stroke-width="5"/>
+  <path d="M922,470 q-10,-34 16,-40 q26,-8 30,30 q-14,14 -46,10z" fill="#66BB6A" stroke="#43A047" stroke-width="4"/>
+  <path d="M948,452 q14,-26 40,-10 q4,24 -18,34 q-18,-6 -22,-24z" fill="#81C784"/>
+  <path d="M928,440 q-6,-22 12,-30 q22,0 16,24 q-12,8 -28,6z" fill="#A5D6A7"/>
+</g>
+<!-- 纸飞机装饰 -->
+<path d="M700,110 l36,16 l-36,4 l-10,-12z" fill="#FFD54F" stroke="#F9A825" stroke-width="4"/>
+<path d="M396,96 l30,14 l-30,3 l-8,-10z" fill="#64B5F6" stroke="#1E88E5" stroke-width="4"/>
+<!-- 挂钟 -->
+<circle cx="812" cy="90" r="34" fill="#FFF" stroke="#5D4037" stroke-width="8"/>
+<path d="M812,90 l0,-20 M812,90 l14,8" stroke="#5D4037" stroke-width="5" stroke-linecap="round"/>
+</svg>

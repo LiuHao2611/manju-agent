@@ -1,0 +1,92 @@
+# ===== 依赖 =====
+node_modules/
+
+# ===== Python 缓存（但保留 server/_vendor 恢复用 .pyc） =====
+__pycache__/
+*.py[cod]
+!server/_vendor/
+!server/_vendor/*.pyc
+
+# ===== 数据库 / 用户数据（绝不入库，避免把用户数据/密钥提交） =====
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.uploads/
+_archives/
+_archives_legacy_projects_json/
+_archive_legacy_projects_json/
+
+# ===== 运行时日志 =====
+logs/
+*.log
+__web_*.log
+
+# ===== 环境变量 / 密钥 =====
+.env
+.env.*
+.venv/
+venv/
+envs/
+
+# ===== 构建产物（线上服务目录在 C: 的 MANJU_FRONTEND_DIR） =====
+dist/
+build/
+frontend/dist/
+
+# 例外：SnowLuma WebUI 前端是第三方构建产物，必须随仓库分发
+# （否则会逼用户装 Docker 从镜像提取——用户明确反对；门禁对 dist/ 本就跳过）
+!data/snowluma/dist/
+!data/snowluma/dist/**
+# 但控制台自己的运行时状态（外观/主题偏好）不入库：每台机器各自一份
+data/snowluma/ui.json
+
+# ===== 调试 / 临时产物（根级下划线文件） =====
+_shots/
+_shots_v3/
+_check_*.png
+_shot_*.png
+_ui_final.png
+*.accident
+*.bak
+.backups/
+
+# ===== 生成物 / 自动备份 / 构建残留（可重新生成，不入库） =====
+outputs/
+versions/
+gen_test.out
+*.out
+*.png
+*.jpg
+*.jpeg
+*.gif
+# 例外：控制台 logo 需随仓库分发（上面的 *.png 会覆盖更早的宽泛规则，故此处再声明）
+!data/snowluma/dist/logo.png
+vite.config.js.timestamp-*.mjs
+*.timestamp-*.mjs
+__pycache__/*.txt
+__pycache__/dis_*.txt
+__pycache__/route_map.txt
+__pycache__/pyc_strings.txt
+
+# ===== 系统 =====
+Thumbs.db
+.DS_Store
+
+# ===== 工作区临时 / 智能体记忆 / 调试探针（绝不入库） =====
+.tmp/
+.workbuddy/
+
+# ===== WorkBuddy 本地版前端（2026-10-18 迁移：7.6GB 静态资源 + 本地 stub 含凭据，绝不入库） =====
+workbuddy_ui/app/
+workbuddy_ui/logs/
+workbuddy_ui/stub_data/
+frontend/dist.bak*/
+server/_deploy_write_probe
+*.lnk
+_writetest.txt
+web.err
+web_app.err
+pytest.ini
+

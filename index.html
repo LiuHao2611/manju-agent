@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>惟微 · AI 创作平台</title>
+<script>
+/* ============================================================================
+ * 左侧参数栏严格校验注入器（2026-09-01，2026-09-02 上移到源码 index.html）
+ *
+ * 背景：文生图/图生图提交时，若模板工作流把 steps/seed/width/height 等写死为
+ * 字面量（无 {{...}} 占位符），用户在左侧参数栏的设置会被静默忽略。本注入器
+ * monkey-patch window.fetch 拦截 t2i/i2i 提交，先调
+ * /api/v1/(t2i|i2i)/check-params 预检，若有参数未注入则 window.confirm 弹窗
+ * 让用户选「确认继续」/「取消」。
+ *
+ * 为什么放在源码 index.html 而不是 dist/index.html：
+ *   vite build 的 outDir 是 frontend/dist，会用本文件生成 frontend/dist/index.html。
+ *   若注入脚本只写在 dist/index.html，每次构建都会被覆盖丢失。上移到源码后，
+ *   构建产物自动带上注入，红线功能得以保留。
+ *
+ * 设计：
+ *   - 仅拦截 POST /api/v1/t2i/generate 与 POST /api/v1/t2i/edit；
+ *   - 复制 request 读取 body（不消耗原 body）；
+ *   - 任何异常 → fail-open（直接走原 fetch，不阻断用户）。
+ * ========================================================================== */
+(function () {
+  if (window.__manjuParamCheckInstalled) return;
+  window.__manjuParamCheckInstalled = true;
+  var ORIG_FETCH = window.fetch.bind(window);
+
+  function isT2i(url) { return url.indexOf("/api/v1/t2i/generate") >= 0; }
+  function isI2i(url) { return url.indexOf("/api/v1/t2i/edit") >= 0; }
+
+  function fmtIssues(issues) {
+    if (!issues || !issues.length) return "";
+    var lines = ["以下左侧参数未注入 ComfyUI（工作流硬编码值不同且无占位符）：", ""];
+    for (var i = 0; i < issues.length; i++) {
+      lines.push("- " + issues[i].reason);
+    }
+    lines.push("");
+    lines.push("点击「确定」按工作流硬编码值生成（忽略您设置的参数），");
+    lines.push("点击「取消」放弃本次生成。");
+    return lines.join("\n");
+  }
+
+  function formDataToCheckBody(fd) {
+    var o = {};
+    var numKeys = { steps:1, cfg:1, seed:1, strength:1, denoise:1, count:1, width:1, height:1 };
+    try {
+      var entries = fd.entries ? Array.from(fd.entries()) : [];
+      for (var i = 0; i < entries.length; i++) {
+        var k = entries[i][0], v = entries[i][1];
+        if (typeof v === "string" && numKeys[k]) {
+          var n = Number(v);
+          if (v === "" || isNaN(n)) o[k] = v;
+          else o[k] = n;
+        } else {
+          o[k] = v;
+        }
+      }
+    } catch (e) { return null; }
+    return JSON.stringify(o);
+  }
+
+  async function runPreflight(url, init) {
+    try {
+      var reqObj = (typeof Request !== "undefined" && init && init.body instanceof Request)
+        ? init.body : new Request(url, init || {});
+      var ct = (reqObj.headers && reqObj.headers.get("content-type")) || "";
+      var checkBody = null;
+      if (ct.indexOf("application/json") >= 0) {
+        checkBody = JSON.stringify(await reqObj.clone().json());
+      } else {
+        checkBody = formDataToCheckBody(await reqObj.clone().formData());
+      }
+      if (!checkBody) return { proceed: true };
+
+      var checkUrl = isT2i(url) ? "/api/v1/t2i/check-params" : "/api/v1/i2i/check-params";
+      var resp = await ORIG_FETCH(checkUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: checkBody,
+      });
+      if (!resp.ok) return { proceed: true };
+      var data = null;
+      try { data = await resp.json(); } catch (e) { return { proceed: true }; }
+      var issues = (data && data.data && data.issues) || [];
+      if (!issues.length) return { proceed: true };
+
+      var msg = fmtIssues(issues);
+      var ok = false;
+      try { ok = window.confirm(msg); } catch (e) { ok = true; }
+      if (ok) return { proceed: true, warned: true };
+      throw new Error("用户取消生成（参数未注入已确认）");
+    } catch (e) {
+      if (e && e.message && e.message.indexOf("用户取消") >= 0) throw e;
+      return { proceed: true };
+    }
+  }
+
+  window.fetch = function (input, init) {
+    var url = typeof input === "string" ? input : (input && input.url) || "";
+    var method = ((init && init.method) || (input && input.method) || "GET").toUpperCase();
+    if (method !== "POST" || (!isT2i(url) && !isI2i(url))) {
+      return ORIG_FETCH(input, init);
+    }
+    return (async function () {
+      await runPreflight(url, init);
+      return ORIG_FETCH(input, init);
+    })();
+  };
+})();
+</script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

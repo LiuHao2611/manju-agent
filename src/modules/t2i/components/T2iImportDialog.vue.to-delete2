@@ -1,0 +1,68 @@
+<template>
+    <el-dialog v-model="importVisible" title="导入自定义文生图模板" width="60%" align-center append-to-body destroy-on-close>
+      <el-alert type="info" :closable="false" style="margin-bottom:12px"
+        title="从 ComfyUI 导出 API 工作流 JSON（菜单：Workflow → Export (API Format)）粘贴到下方；可用占位符 {{prompt}} {{negative}} {{seed}} {{width}} {{height}} {{steps}} {{cfg}} {{sampler}} {{scheduler}} {{denoise}} {{checkpoint}}，未用占位符的字段保持你的原始配置。" />
+      <div class="param-group">
+        <div class="param-row"><span class="lab">名称</span><el-input v-model="importForm.name" placeholder="如：我的动漫模型" style="width:280px" /></div>
+        <div class="param-row"><span class="lab">分类</span><el-input v-model="importForm.category" placeholder="如：动漫" style="width:280px" /></div>
+        <div class="param-row" style="align-items:flex-start">
+          <span class="lab">工作流JSON</span>
+          <div class="wf-col">
+            <div class="wf-dropzone" :class="{ 'dragover': wfDragOver, 'filled': importForm.workflowText }"
+                 @dragover.prevent="wfDragOver = true"
+                 @dragleave.prevent="wfDragOver = false"
+                 @drop.prevent="onWfDrop"
+                 @click="!importForm.workflowText && pickWfFile()">
+              <template v-if="!importForm.workflowText">
+                <div class="dz-ico">⬆</div>
+                <div class="dz-title">拖入 ComfyUI 工作流 JSON 文件</div>
+                <div class="dz-sub">或</div>
+                <button class="dz-btn" @click.stop="pickWfFile">选择文件</button>
+                <input ref="wfFileInput" type="file" accept=".json,application/json" hidden @change="onWfFileSelect" />
+              </template>
+              <template v-else>
+                <div class="dz-file">
+                  <span class="dz-name">{{ wfFileName || '工作流.json' }}</span>
+                  <button class="dz-clear" title="移除" @click.stop="clearWfFile">×</button>
+                </div>
+                <div class="dz-sub">已载入工作流，也可在下方编辑</div>
+              </template>
+            </div>
+            <el-input v-model="importForm.workflowText" type="textarea" :rows="8" class="wf-editor"
+              placeholder='{"prompt": {...}} 或节点字典 {...}' />
+          </div>
+        </div>
+        <div class="param-row"><span class="lab">宽</span><el-input-number v-model="importForm.width" :min="64" :max="2048" :step="64" style="width:160px" />
+          <span class="lab" style="margin-left:12px">高</span><el-input-number v-model="importForm.height" :min="64" :max="2048" :step="64" style="width:160px" /></div>
+        <div class="param-row"><span class="lab">步数</span><el-input-number v-model="importForm.steps" :min="1" :max="80" style="width:160px" />
+          <span class="lab" style="margin-left:12px">CFG</span><el-input-number v-model="importForm.cfg" :min="1" :max="30" :step="0.5" style="width:160px" /></div>
+        <div class="param-row"><span class="lab">采样器</span>
+          <el-select v-model="importForm.sampler" style="width:200px">
+            <el-option v-for="s in ['euler','dpmpp_2m','dpmpp_sde','dpmpp_2m_sde','ddim','uni_pc','heun','lcm']" :key="s" :label="s" :value="s" />
+          </el-select>
+          <span class="lab" style="margin-left:12px">调度</span>
+          <el-select v-model="importForm.scheduler" style="width:160px">
+            <el-option v-for="s in ['normal','karras','exponential','simple','beta','ddim_uniform']" :key="s" :label="s" :value="s" />
+          </el-select>
+        </div>
+        <div class="param-row"><span class="lab">去噪</span><el-input-number v-model="importForm.denoise" :min="0" :max="1" :step="0.05" style="width:160px" /></div>
+        <div class="param-row"><span class="lab">底模</span><el-input v-model="importForm.checkpoint" placeholder="留空=用设置中的默认底模" style="width:360px" /></div>
+        <div class="param-row" style="align-items:flex-start"><span class="lab">否定词</span>
+          <el-input v-model="importForm.negative" type="textarea" :rows="2" style="width:520px" placeholder="不希望出现的内容" /></div>
+        <div class="param-row" style="align-items:flex-start"><span class="lab">风格后缀</span>
+          <el-input v-model="importForm.style_suffix" type="textarea" :rows="2" style="width:520px" placeholder="追加到正提示词的画风词，如：anime style, vibrant colors" /></div>
+      </div>
+      <template #footer>
+        <button class="dlg-cancel" @click="importVisible = false">取消</button>
+        <button class="dlg-submit" :disabled="importSubmitting" @click="submitImport">
+          {{ importSubmitting ? '导入中…' : '导入并选用' }}
+        </button>
+      </template>
+    </el-dialog>
+</template>
+
+<script setup>
+import { useT2i } from '../composables/useT2i.js'
+const t2i = useT2i()
+const { clearWfFile, importForm, importSubmitting, importVisible, onWfDrop, onWfFileSelect, pickWfFile, submitImport, wfDragOver, wfFileInput, wfFileName } = t2i
+</script>

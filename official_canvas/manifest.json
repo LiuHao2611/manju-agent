@@ -1,0 +1,133 @@
+{
+ "base": "/assets/",
+ "files": [
+  {
+   "rel": "assets/index-CYGWsGI4.js",
+   "local": "index-CYGWsGI4.js"
+  },
+  {
+   "rel": "assets/custom-coder-DK4lgxaI.js",
+   "local": "custom-coder-DK4lgxaI.js"
+  },
+  {
+   "rel": "assets/output-B_qKgK1N.js",
+   "local": "output-B_qKgK1N.js"
+  },
+  {
+   "rel": "assets/__vite-browser-external-ke9ZaMpT.js",
+   "local": "__vite-browser-external-ke9ZaMpT.js"
+  },
+  {
+   "rel": "assets/ModelOrderSettings-D0A6OKpz.js",
+   "local": "ModelOrderSettings-D0A6OKpz.js"
+  },
+  {
+   "rel": "assets/midjourneyModels-IoDix6wX.js",
+   "local": "midjourneyModels-IoDix6wX.js"
+  },
+  {
+   "rel": "assets/midjourneyModelDisplay-_y4Tmh8-.js",
+   "local": "midjourneyModelDisplay-_y4Tmh8-.js"
+  },
+  {
+   "rel": "assets/ModelOrderSettings-CYSRZsb9.css",
+   "local": "ModelOrderSettings-CYSRZsb9.css"
+  },
+  {
+   "rel": "assets/CanvasPage-BeAK-sgf.js",
+   "local": "CanvasPage-BeAK-sgf.js"
+  },
+  {
+   "rel": "assets/AiChat-CqUSPlfR.js",
+   "local": "AiChat-CqUSPlfR.js"
+  },
+  {
+   "rel": "assets/agentV2Store-BRxImz4G.js",
+   "local": "agentV2Store-BRxImz4G.js"
+  },
+  {
+   "rel": "assets/eye-CpO7XjtF.js",
+   "local": "eye-CpO7XjtF.js"
+  },
+  {
+   "rel": "assets/AiChat-DYtHmQuT.css",
+   "local": "AiChat-DYtHmQuT.css"
+  },
+  {
+   "rel": "assets/element-utils-BRxJOxiN.js",
+   "local": "element-utils-BRxJOxiN.js"
+  },
+  {
+   "rel": "assets/timeline-metadata-BC-oNjc6.js",
+   "local": "timeline-metadata-BC-oNjc6.js"
+  },
+  {
+   "rel": "assets/three.module-Cnsl6XRn.js",
+   "local": "three.module-Cnsl6XRn.js"
+  },
+  {
+   "rel": "assets/CanvasPage-Cdat9oTO.css",
+   "local": "CanvasPage-Cdat9oTO.css"
+  },
+  {
+   "rel": "assets/SkillStudioPage-BgQB3MtO.js",
+   "local": "SkillStudioPage-BgQB3MtO.js"
+  },
+  {
+   "rel": "assets/SkillStudioPage-sPEN-xpw.css",
+   "local": "SkillStudioPage-sPEN-xpw.css"
+  },
+  {
+   "rel": "assets/index-DIacAYsa.js",
+   "local": "index-DIacAYsa.js"
+  },
+  {
+   "rel": "assets/material-package-service-BrrpV5Ww.js",
+   "local": "material-package-service-BrrpV5Ww.js"
+  },
+  {
+   "rel": "assets/opfs-adapter-CGZ2sP4p.js",
+   "local": "opfs-adapter-CGZ2sP4p.js"
+  },
+  {
+   "rel": "assets/storyboard-store-BgUHbgop.js",
+   "local": "storyboard-store-BgUHbgop.js"
+  },
+  {
+   "rel": "assets/middleware-WYGlAF-S.js",
+   "local": "middleware-WYGlAF-S.js"
+  },
+  {
+   "rel": "assets/index.browser-BY9c7rfI.js",
+   "local": "index.browser-BY9c7rfI.js"
+  },
+  {
+   "rel": "assets/index-QqZ65vJw.js",
+   "local": "index-QqZ65vJw.js"
+  },
+  {
+   "rel": "assets/mediabunny-mp3-encoder-SHyOfeEl.js",
+   "local": "mediabunny-mp3-encoder-SHyOfeEl.js"
+  },
+  {
+   "rel": "assets/service-CkYu2byy.js",
+   "local": "service-CkYu2byy.js"
+  },
+  {
+   "rel": "assets/multipartUpload-DJ6XYCz2.js",
+   "local": "multipartUpload-DJ6XYCz2.js"
+  },
+  {
+   "rel": "assets/stateBridge-FAgZo4sp.js",
+   "local": "stateBridge-FAgZo4sp.js"
+  },
+  {
+   "rel": "assets/index-BkYdSifV.css",
+   "local": "index-BkYdSifV.css"
+  },
+  {
+   "rel": "icon.png",
+   "local": "icon.png"
+  }
+ ]
+}

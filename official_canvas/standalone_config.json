@@ -1,0 +1,106 @@
+{
+ "_comment": "自由画布独立运行配置兜底（2026-10-01 从主库导出）。主库存在时以主库为准；此文件仅在主库不可用时生效。",
+ "create": {
+  "provider": "online",
+  "local": {
+   "baseUrl": "http://127.0.0.1:11434",
+   "model": "qwen2.5:7b"
+  },
+  "online": {
+   "provider": "volcano",
+   "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+   "apiKey": "ark-e2b58b60-1c0f-47fd-a371-f006b33acfe9-8935f",
+   "model": "deepseek-v4-pro-ga-260813",
+   "visionModel": "",
+   "connected": true,
+   "lastError": ""
+  }
+ },
+ "canvas": {
+  "provider": "online",
+  "local": {
+   "baseUrl": "http://127.0.0.1:8188",
+   "model": "ComfyUI SD1.5 本地"
+  },
+  "online": {
+   "provider": "volcano",
+   "baseUrl": "https://ark.cn-beijing.volces.com/api/v3/images/generations",
+   "apiKey": "ark-e6c0198a-c70b-4033-b4a0-9e0a655affd6-60936",
+   "model": "doubao-seedream-4-0-250828",
+   "visionModel": "",
+   "connected": true,
+   "lastError": ""
+  }
+ },
+ "img": {
+  "provider": "online",
+  "local": {
+   "baseUrl": "http://127.0.0.1:8188",
+   "model": "ComfyUI SD1.5 本地",
+   "checkpoint": "Realistic_Vision_V6.0_NV_B1_fp16.safetensors"
+  },
+  "online": {
+   "provider": "volcano",
+   "baseUrl": "https://ark.cn-beijing.volces.com/api/v3/images/generations",
+   "apiKey": "ark-e2b58b60-1c0f-47fd-a371-f006b33acfe9-8935f",
+   "model": "doubao-seedream-4-5-251128",
+   "visionModel": "",
+   "connected": true,
+   "lastError": ""
+  }
+ },
+ "video": {
+  "provider": "online",
+  "local": {
+   "baseUrl": "http://127.0.0.1:8188",
+   "model": "ComfyUI 本地视频工作流",
+   "workflowPath": ""
+  },
+  "online": {
+   "provider": "zhipu",
+   "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+   "apiKey": "1c6b2d9a32804317a17dc65f7293f924.NiLAbpNT1Wp1xzJh",
+   "model": "cogvideox-flash"
+  },
+  "onlineProviders": [
+   {
+    "id": "vp-main",
+    "name": "主账号",
+    "provider": "volcano",
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/v3/contents/generations/tasks",
+    "apiKey": "ark-e2b58b60-1c0f-47fd-a371-f006b33acfe9-8935f",
+    "connected": true,
+    "lastError": ""
+   }
+  ],
+  "online_backup_prev": {
+   "provider": "zhipu",
+   "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+   "apiKey": "1c6b2d9a32804317a17dc65f7293f924.NiLAbpNT1Wp1xzJh",
+   "model": "cogvideox-flash",
+   "visionModel": "",
+   "connected": true,
+   "lastError": ""
+  },
+  "providers": {
+   "zhipu": {
+    "provider": "zhipu",
+    "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "apiKey": "1c6b2d9a32804317a17dc65f7293f924.NiLAbpNT1Wp1xzJh",
+    "model": "cogvideox-flash"
+   },
+   "aliyun": {
+    "provider": "aliyun",
+    "baseUrl": "https://dashscope.aliyuncs.com/api/v1",
+    "apiKey": "sk-ws-H.PLEXEML.c3XX.MEQCIHzxQ-n2FOW5m0Z6P8zNQdXI7ynDemFnR1YSF_9MgM8TAiB-aClRSJ9lJCET-strW3-0Y4BYZH8SuH4K_zSRiePz2g",
+    "model": "wan2.7-r2v-2026-06-12"
+   },
+   "minimax": {
+    "provider": "minimax",
+    "baseUrl": "https://api.minimax.cn",
+    "apiKey": "sk-api-nfMiUe5WeP1HGutXbgy-NvtfScehfA4GtfgmtglamDfqRJfvyobwjZODW5hBdrt74hvppo_G4SztCKQts29KtgrUJIcegaBd5QnEfIYvfJrakq8Yf7mHYxU",
+    "model": "MiniMax-H3"
+   }
+  }
+ }
+}

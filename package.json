@@ -1,0 +1,45 @@
+{
+  "name": "manju-workbench",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build && node scripts/sync_public.mjs",
+    "preview": "vite preview --port 4173",
+    "test:e2e:nav": "node tests/verify_nav_loading.mjs",
+    "test:e2e:orb": "node tests/verify_orb_skin.mjs",
+    "test:e2e:think": "node tests/verify_workbench_thinking_latency.mjs",
+    "test:e2e:aichat-parity": "node tests/verify_workbench_aichat_parity.mjs",
+    "test:e2e:wifi": "node tests/verify_wifi_console.mjs",
+    "test:py": "node scripts/run_py_tests.mjs",
+    "test:py:unit": "node scripts/run_py_tests.mjs unit",
+    "test:py:server": "node scripts/run_py_tests.mjs server"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@tiptap/extension-character-count": "^3.31.3",
+    "@tiptap/extension-color": "^3.31.3",
+    "@tiptap/extension-placeholder": "^3.31.3",
+    "@tiptap/extension-text-style": "^3.31.3",
+    "@tiptap/extension-underline": "^3.31.3",
+    "@tiptap/starter-kit": "^3.31.3",
+    "@tiptap/vue-3": "^3.31.3",
+    "@vue-flow/background": "^1.3.2",
+    "@vue-flow/controls": "^1.1.3",
+    "@vue-flow/core": "^1.48.2",
+    "@vue-flow/minimap": "^1.5.4",
+    "element-plus": "^2.14.3",
+    "jszip": "^3.10.2",
+    "litegraph.js": "^0.7.13",
+    "three": "^0.160.0",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "playwright": "^1.62.1",
+    "vite": "^5.2.0"
+  }
+}

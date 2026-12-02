@@ -1,0 +1,10 @@
+import { chromium } from 'playwright'
+const b = await chromium.launch()
+const p = await (await b.newContext({ viewport: { width: 1680, height: 1100 } })).newPage()
+await p.goto('http://127.0.0.1:8099/qq-bridge', { waitUntil: 'domcontentloaded' })
+await p.getByRole('button', { name: /任务中心/ }).first().click()
+await p.waitForSelector('.tc-plan')
+await p.waitForTimeout(500)
+await p.screenshot({ path: 'tests/_shot_full.png', fullPage: true })
+console.log('ok')
+await b.close()

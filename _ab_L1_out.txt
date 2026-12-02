@@ -1,0 +1,233 @@
+鉁?updream瀹樼綉-AI瑙嗛鍒涗綔鍔╂墜
+  https://www.updream.cn/
+
+鉁?Done
+
+node.exe : 鉁?Unknown ref: e17
+所在位置 行:445 字符: 52
++ ... son" -Raw | & "C:\Users\L\.workbuddy\binaries\node\versions\22.22.2-3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (鉁?Unknown ref: e17:String) [], Re 
+   moteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+鉁?Done
+
+鉁?Screenshot saved to D:\AI\manju_agent\_ab_login_dialog.png
+
+- generic
+  - generic [ref=e1] clickable [onclick]
+    - generic
+      - generic
+        - image "logo"
+        - navigation "鍏ㄥ眬瀵艰埅" [ref=e16]
+          - button "棣栭〉" [ref=e18]
+            - StaticText "棣栭〉"
+          - button "椤圭洰" [ref=e19]
+            - StaticText "椤圭洰"
+          - button "鎶€鑳? [ref=e20]
+            - StaticText "鎶€鑳?
+        - button "娉ㄥ唽 / 鐧诲綍" [ref=e17]
+      - generic
+        - generic
+          - generic
+            - heading "鐏垫劅锛屼粠杩欓噷寮€濮? [level=1, ref=e28]
+              - image "鐏垫劅"
+              - StaticText "浠庤繖閲屽紑濮?
+            - link "鑳屾櫙瑙嗛淇℃伅锛歶pdream鐗圭害瀵兼紨锛屽皫婕斿懆杩繆JANCHAU" [ref=e29]
+              - StaticText "updream鐗圭害瀵兼紨"
+              - StaticText "灏庢紨鍛ㄨ开淇奐ANCHAU"
+          - region "蹇€熷垱浣? [ref=e21]
+            - button "鏂板缓鐢诲竷" [ref=e30]
+              - StaticText "鏂板缓鐢诲竷"
+            - button "3D棰勬紨鍙? [ref=e31]
+              - StaticText "3D棰勬紨鍙?
+            - button "鍒涗綔鍓ф湰" [ref=e32]
+              - StaticText "鍒涗綔鍓ф湰"
+            - button "璁捐瑙掕壊" [ref=e33]
+              - StaticText "璁捐瑙掕壊"
+            - button "鎷嗗垎鍒嗛暅" [ref=e34]
+              - StaticText "鎷嗗垎鍒嗛暅"
+          - region "娲诲姩鎺ㄨ崘" [ref=e22]
+            - button "updream脳楦ｆ疆AI鍒涗綔澶ц禌 鐡滃垎涓板帤鐜伴噾濂栧姳锛屼紭璐ㄤ綔鍝佸彲鑾风Н鍒嗘姤閿€" [ref=e39]
+              - strong
+                - StaticText "updream脳楦ｆ疆AI鍒涗綔澶ц禌"
+              - StaticText "鐡滃垎涓板帤鐜伴噾濂栧姳锛屼紭璐ㄤ綔鍝佸彲鑾风Н鍒嗘姤閿€"
+            - button "鐗圭害瀵兼紨璁″垝姝ｅ紡涓婄嚎 鎻愪氦浣滃搧閾炬帴锛岃幏寰楃Н鍒嗗鍔? [ref=e40]
+              - strong
+                - StaticText "鐗圭害瀵兼紨璁″垝姝ｅ紡涓婄嚎"
+              - StaticText "鎻愪氦浣滃搧閾炬帴锛岃幏寰楃Н鍒嗗鍔?
+            - button "updream 脳 HiShorts! AI鐭墖澶ц禌寮€鍚?绉垎澶у鏇濆厜鍔犳寔锛屾彁鍚嶄綔鍝佸皢浜浉HiShorts!绾夸笅灞曟槧" [ref=e41]
+              - strong
+                - StaticText "updream 脳 HiShorts! AI鐭墖澶ц禌寮€鍚?
+              - StaticText "绉垎澶у鏇濆厜鍔犳寔锛屾彁鍚嶄綔鍝佸皢浜浉HiShorts!绾夸笅灞曟槧"
+            - button "updream脳DNF鍒涗綔婵€鍔辫鍒?妯″瀷绱犳潗鍙笅杞斤紝AI瀵煎笀鍘熷垱skill鐩存帴鐢? [ref=e42]
+              - strong
+                - StaticText "updream脳DNF鍒涗綔婵€鍔辫鍒?
+              - StaticText "妯″瀷绱犳潗鍙笅杞斤紝AI瀵煎笀鍘熷垱skill鐩存帴鐢?
+            - button "棰勬紨鍙?.0鏇存柊 鏃犻渶浼氬憳锛屼竴閿敓鎴?D鍦烘櫙寤烘ā" [ref=e43]
+              - strong
+                - StaticText "棰勬紨鍙?.0鏇存柊"
+              - StaticText "鏃犻渶浼氬憳锛屼竴閿敓鎴?D鍦烘櫙寤烘ā"
+            - button "璐归偅濂囧姩鐢诲懆 脳 updream AI鍔ㄧ敾鐗瑰埆灞曟槧寰侀泦" [ref=e44]
+              - strong
+                - StaticText "璐归偅濂囧姩鐢诲懆 脳 updream"
+              - StaticText "AI鍔ㄧ敾鐗瑰埆灞曟槧寰侀泦"
+            - button "瑙嗛缂栬緫鍔熻兘锛岄檺鏃朵簲鎶? [ref=e45]
+              - strong
+                - StaticText "瑙嗛缂栬緫鍔熻兘锛岄檺鏃朵簲鎶?
+            - button "Seedance 2.0 Fast 闄愭椂5鎶?浣庤嚦 0.07鍏?绉? [ref=e46]
+              - strong
+                - StaticText "Seedance 2.0 Fast 闄愭椂5鎶?
+              - StaticText "浣庤嚦 0.07鍏?绉?
+            - button "涓婁竴涓箍鍛? [ref=e35]
+            - button "涓嬩竴涓箍鍛? [ref=e36]
+            - generic "骞垮憡杞挱浣嶇疆"
+              - button "鍒囨崲鍒扮 1 涓箍鍛? [ref=e47]
+              - button "鍒囨崲鍒扮 2 涓箍鍛? [ref=e48]
+              - button "鍒囨崲鍒扮 3 涓箍鍛? [ref=e49]
+              - button "鍒囨崲鍒扮 4 涓箍鍛? [ref=e50]
+              - button "鍒囨崲鍒扮 5 涓箍鍛? [ref=e51]
+              - button "鍒囨崲鍒扮 6 涓箍鍛? [ref=e52]
+              - button "鍒囨崲鍒扮 7 涓箍鍛? [ref=e53]
+              - button "鍒囨崲鍒扮 8 涓箍鍛? [ref=e54]
+          - generic
+            - heading "绮鹃€夋妧鑳? [level=2, ref=e37]
+            - button "鏌ョ湅鍏ㄩ儴" [ref=e38]
+              - StaticText "鏌ョ湅鍏ㄩ儴"
+              - image
+            - generic
+              - button "updream瀹樻柟 浣跨敤娆℃暟 3.1k 鍥剧墖椋庢牸杩佺Щ" [ref=e55]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "3.1k"
+                - StaticText "鍥剧墖椋庢牸杩佺Щ"
+              - button "updream瀹樻柟 浣跨敤娆℃暟 3.3w 鍓ф湰绛栧垝鍔╂墜" [ref=e56]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "3.3w"
+                - StaticText "鍓ф湰绛栧垝鍔╂墜"
+              - button "updream瀹樻柟 浣跨敤娆℃暟 5.9k 鍓ф湰鐩村嚭缇庢湳璧勪骇" [ref=e57]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "5.9k"
+                - StaticText "鍓ф湰鐩村嚭缇庢湳璧勪骇"
+              - button "updream瀹樻柟 浣跨敤娆℃暟 1.7w 鍓ф湰杞垎闀滄晠浜嬫澘" [ref=e58]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "1.7w"
+                - StaticText "鍓ф湰杞垎闀滄晠浜嬫澘"
+              - button "updream瀹樻柟 浣跨敤娆℃暟 1.5w 鍓ф湰杞棰戞彁绀鸿瘝" [ref=e59]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "1.5w"
+                - StaticText "鍓ф湰杞棰戞彁绀鸿瘝"
+              - button "updream瀹樻柟 浣跨敤娆℃暟 1w 浜虹墿澶氳瑙掔敓鎴? [ref=e60]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "1w"
+                - StaticText "浜虹墿澶氳瑙掔敓鎴?
+              - button "updream瀹樻柟 浣跨敤娆℃暟 4.4k 闂瑙嗛杩斾慨" [ref=e61]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "4.4k"
+                - StaticText "闂瑙嗛杩斾慨"
+              - button "updream瀹樻柟 浣跨敤娆℃暟 1.8k B绔欒棰戝垱浣滅洃淇? [ref=e62]
+                - generic
+                  - Video
+                  - StaticText "updream瀹樻柟"
+                  - StaticText "浣跨敤娆℃暟"
+                  - StaticText " "
+                  - StaticText "1.8k"
+                - StaticText "B绔欒棰戝垱浣滅洃淇?
+          - button "鐢ㄦ埛鍗忚" [ref=e23]
+          - StaticText "|"
+          - button "闅愮鏀跨瓥" [ref=e24]
+          - StaticText "|"
+          - button "鐗瑰埆楦ｈ阿" [ref=e25]
+          - button "鐭ヨ瘑浜ф潈鍙婄敤鎴峰悎瑙勫０鏄? [ref=e26]
+          - link "铚€ICP澶?025153849鍙? [ref=e27]
+  - generic
+    - StaticText "绉垎璇︽儏"
+    - button [ref=e12]
+      - image
+  - StaticText "褰撳墠鍓╀綑绉垎"
+  - StaticText "鈥?
+  - StaticText "="
+  - StaticText "闀挎湡绉垎"
+  - StaticText "鈥?
+  - StaticText "+"
+  - generic
+    - StaticText "鐭湡绉垎"
+    - button [ref=e13]
+    - StaticText "鈥?
+  - button "璐拱绉垎" [ref=e2]
+  - generic
+    - StaticText "鍐荤粨绉垎"
+    - StaticText "0"
+  - StaticText "浠婃棩娑堣€?
+  - StaticText "0"
+  - StaticText "鏈湀娑堣€?
+  - StaticText "0"
+  - button "绉垎璁¤垂琛? [ref=e3]
+  - button "鍏嶈垂鑾峰彇绉垎" [ref=e4]
+  - button "娑堣€楁槑缁? [ref=e5]
+  - button "鍙戞斁璁板綍" [ref=e6]
+  - StaticText "鏃堕棿"
+  - StaticText "妯″瀷"
+  - StaticText "浠诲姟"
+  - StaticText "娑堣€楃Н鍒?
+  - StaticText "鏆傛棤娑堣垂璁板綍"
+  - generic
+    - StaticText "绉垎璇︽儏"
+    - button [ref=e14]
+      - image
+  - StaticText "褰撳墠鍓╀綑绉垎"
+  - StaticText "鈥?
+  - StaticText "="
+  - StaticText "闀挎湡绉垎"
+  - StaticText "鈥?
+  - StaticText "+"
+  - generic
+    - StaticText "鐭湡绉垎"
+    - button [ref=e15]
+    - StaticText "鈥?
+  - button "璐拱绉垎" [ref=e7]
+  - generic
+    - StaticText "鍐荤粨绉垎"
+    - StaticText "0"
+  - StaticText "浠婃棩娑堣€?
+  - StaticText "0"
+  - StaticText "鏈湀娑堣€?
+  - StaticText "0"
+  - button "绉垎璁¤垂琛? [ref=e8]
+  - button "鍏嶈垂鑾峰彇绉垎" [ref=e9]
+  - button "娑堣€楁槑缁? [ref=e10]
+  - button "鍙戞斁璁板綍" [ref=e11]
+  - StaticText "鏃堕棿"
+  - StaticText "妯″瀷"
+  - StaticText "浠诲姟"
+  - StaticText "娑堣€楃Н鍒?
+  - StaticText "鏆傛棤娑堣垂璁板綍"

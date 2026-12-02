@@ -1,0 +1,8 @@
+agent-browser.cmd : 鉁?Evaluation error: SyntaxError: Unexpected token ':'
+所在位置 行:445 字符: 347
++ ... e(0,40)})'; & "C:\Users\L\AppData\Roaming\npm\agent-browser.cmd" eval ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (鉁?Evaluation er...ected token ':' 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

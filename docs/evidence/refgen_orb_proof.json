@@ -1,0 +1,22 @@
+{
+  "pid": "caf4132c-7d90-4414-967a-fe7f76bcf65e",
+  "tab": "场景",
+  "visibleCards": 3,
+  "queueCount": 3,
+  "queueAssetNames": [
+    "县城老巷子（石巷）",
+    "5.18（循环日期/教室）",
+    "黑色虚空（结尾字幕区）"
+  ],
+  "base": {
+    "conv": 0,
+    "alerts": 0
+  },
+  "after": {
+    "conv": 4,
+    "alerts": 2
+  },
+  "sawReviewBubble": true,
+  "sawFailNotice": true,
+  "failures": 0
+}

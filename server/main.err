@@ -1,0 +1,112 @@
+D:\AI\manju_agent\server\main.py:105: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+D:\AI\manju_agent\server\main.py:144: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+2026-08-31 10:46:17 [INFO] backend [ROUTE-AUDIT] OK: all 6 critical routes registered
+2026-08-31 10:46:20 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_aff7a09f2d7f idx=0 url=https://s3.siliconflow.cn/temporary/None/fti_m036d897i9tccl53_6054c1d379773146617bf21e474a0c93_6cab245c_0f021f61_00001_.
+2026-08-31 10:46:21 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_eea8c8bfcac6 idx=0 url=https://s3.siliconflow.cn/temporary/None/fti_mkhrzbc5jgodtm57_53ec55e446a01b188e9f5517155da420_0ebd052f_9b59bd75_00001_.
+2026-08-31 10:46:21 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_35178c0e6960 idx=0 url=https://s3.siliconflow.cn/temporary/None/fti_r6c5bp6o9vgrvmij_e4d14376df31590327cb71f7a80759a3_9e90665c_a6508c6e_00001_.
+2026-08-31 10:46:21 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_14e595c97994 idx=0 url=https://s3.siliconflow.cn/temporary/None/fti_readcnwttkq2tx1v_4538d7d893acb5fd0a0d80a03afb96bd_e3b12ec7_15e1baa7_00001_.
+2026-08-31 10:46:21 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_5d3c4643ecc7 idx=0 url=https://s3.siliconflow.cn/temporary/None/fti_x2hr8bxh3qfjq3dm_944efdbbb2477c89ed5d3a34742e741f_a7fc38bc_de710c39_00001_.
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_5d3c4643ecc7 idx=1 url=https://s3.siliconflow.cn/temporary/None/fti_x2hr8bxh3qfjq3dm_c943af6ac63958d8047d927feec1d990_a7fc38bc_de710c39_00002_.
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_4ae772175352 idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/021787678256049301882a34d7ebe490413419f66f1eeee
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_823d324dc3ac idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/021787679894817650199c56ec016826a8a57eb1bcd9630
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_9a1eebccfcb8 idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/0217876806316492dc0f013dd9de882804ee1715bc98a4a
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_2e28d30b90d0 idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/02178768075406427e8fc0fa0715a86ae045e34656b3bc8
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_10cf3ade6e8f idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/021787680974038d43c98a3a6422f05688e398a72cec5f4
+2026-08-31 10:46:22 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_db1e7b5e9e73 idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/0217876812040113d36ed5cbc04d4422f43e960f0b7897e
+2026-08-31 10:46:23 [WARNING] routers [ONLINE_PERSIST] download failed task_id=online_4394923bee10 idx=0 url=https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedream-5-0/021787681278921cd2cfaf2275915feb63370f28ffb18cb
+2026-08-31 10:46:23 [INFO] backend [REQ] POST /api/v1/t2i/online/redownload -> 200 req_id=069e468bd2ee44a989acbe05055ea671 2568.4ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/notifications -> 200 req_id=b4fb413f77514a64ba70f31d0d901e3d 25.9ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/health -> 200 req_id=38fd0633ae2c4c5ab9c057248c8fb611 28.7ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/modules -> 200 req_id=aff1d99fc1a24c219d2a7ef0c4ed1198 30.6ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/services/dify-config -> 200 req_id=d9760aba9a864a4c9b974b559a892fbf 7.8ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/t2i/tasks -> 200 req_id=4f2a4b76b49041d6ab233d334c2cc2ff 16.3ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/t2i/templates -> 200 req_id=5640280221ed4e7b98203a8eba7bbc21 9.6ms
+2026-08-31 10:49:06 [INFO] backend [REQ] GET /api/v1/t2i/online/providers -> 200 req_id=635eec4ce55447b3b01686b375756d45 5.6ms
+2026-08-31 10:49:06 [INFO] backend [REQ] POST /api/v1/t2i/online/models -> 200 req_id=45aa2a14264e4cd59d3931da7f533787 440.3ms
+2026-08-31 10:49:07 [INFO] backend [REQ] POST /api/v1/t2i/online/models -> 200 req_id=2b2558ff6c2e45ccb6b175c472b23436 874.7ms
+2026-08-31 10:49:12 [INFO] backend [REQ] GET /api/v1/t2i/tasks -> 200 req_id=24670c9169e84909965b78c684bcb796 8.1ms
+2026-08-31 10:49:16 [INFO] backend [REQ] GET /api/v1/t2i/tasks -> 200 req_id=ed921ba41df94453b496c74c7a984e5a 12.5ms
+2026-08-31 10:49:19 [INFO] backend [REQ] GET /api/v1/t2i/tasks -> 200 req_id=567d74e928d442ef96f32df922eeaf5b 7.1ms
+2026-08-31 10:59:33 [INFO] backend [REQ] GET /api/v1/projects -> 200 req_id=306908e9bcce4979be246a4c8522e5d9 20.8ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99 -> 200 req_id=7c663c1e799347048bafb98ec50f256b 13.2ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99 -> 200 req_id=637a3fcc2a9343739742090bca960af2 5.6ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/decisions -> 200 req_id=7c8acdc580ef4e8890da9479fa437d44 17.0ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99 -> 200 req_id=f2a54af847d24e5c998917fee878a009 11.0ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/assets -> 200 req_id=998874120baa418083a1bc2172da78e2 80.5ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/settings -> 200 req_id=702795be2f404a64b48d16ce34aa373a 77.2ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/segments -> 200 req_id=2c124f3f4c444e74b44a0d55bab2fd93 4.2ms
+2026-08-31 10:59:34 [INFO] ai_local.online_video {"event": "online_video_http_ok", "method": "GET", "url": "https://ark.cn-beijing.volces.com/api/v3/models", "attempt": 1, "duration_ms": 310, "request": "", "response": "{\"data\":[{\"created\":1714982195,\"domain\":\"\",\"features\":{},\"id\":\"doubao-lite-128k-240428\",\"name\":\"doubao-lite-128k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240428\"},{\"created\":1714991851,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-128k-240515\",\"name\":\"doubao-pro-128k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240515\"},{\"created\":1715137903,\"domain\":\"\",\"features\":{},\"id\":\"doubao-lite-4k-240328\",\"name\":\"doubao-lite-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240328\"},{\"created\":1715141913,\"domain\":\"\",\"features\":{},\"id\":\"doubao-lite-32k-240428\",\"name\":\"doubao-lite-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240428\"},{\"created\":1715170090,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-4k-240515\",\"name\":\"doubao-pro-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240515\"},{\"created\":1715269330,\"domain\":\"\",\"features\":{},\"id\":\"doubao-lite-4k-character-240515\",\"name\":\"doubao-lite-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"character-240515\"},{\"created\":1715588483,\"domain\":\"Embedding\",\"features\":{},\"id\":\"doubao-embedding-text-240515\",\"modalities\":{\"input_modalities\":[\"text\"]},\"name\":\"doubao-embedding\",\"object\":\"model\",\"status\":\"Retiring\",\"task_type\":[\"TextEmbedding\"],\"token_limits\":{},\"version\":\"text-240515\"},{\"created\":1715666514,\"domain\":\"\",\"features\":{},\"id\":\"mistral-7b-instruct-v0.2\",\"name\":\"mistral-7b\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"instruct-v0.2\"},{\"created\":1715676753,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-4k-character-240515\",\"name\":\"doubao-pro-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"character-240515\"},{\"created\":1715676960,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-4k-functioncall-240515\",\"name\":\"doubao-pro-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"functioncall-240515\"},{\"created\":1715863817,\"domain\":\"\",\"features\":{},\"id\":\"doubao-lite-4k-pretrain-character-240516\",\"name\":\"doubao-lite-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"pretrain-character-240516\"},{\"created\":1716875160,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-32k-character-240528\",\"name\":\"doubao-pro-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"character-240528\"},{\"created\":1716898221,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-4k-browsing-240524\",\"name\":\"doubao-pro-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"browsing-240524\"},{\"created\":1717640934,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-32k-functioncall-240515\",\"name\":\"doubao-pro-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"functioncall-240515\"},{\"created\":1718181900,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-4k-functioncall-240615\",\"name\":\"doubao-pro-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"functioncall-240615\"},{\"created\":1718185692,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-32k-browsing-240615\",\"name\":\"doubao-pro-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"browsing-240615\"},{\"created\":1718269628,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-32k-240615\",\"name\":\"doubao-pro-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240615\"},{\"created\":1719493913,\"domain\":\"\",\"features\":{},\"id\":\"doubao-lite-32k-240628\",\"name\":\"doubao-lite-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240628\"},{\"created\":1719716798,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-128k-240628\",\"name\":\"doubao-pro-128k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"240628\"},{\"created\":1720700820,\"domain\":\"Embedding\",\"features\":{},\"id\":\"doubao-embedding-text-240715\",\"modalities\":{\"input_modalities\":[\"text\"]},\"name\":\"doubao-embedding\",\"object\":\"model\",\"status\":\"Retiring\",\"task_type\":[\"TextEmbedding\"],\"token_limits\":{},\"version\":\"text-240715\"},{\"created\":1721811261,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-4k-character-240728\",\"name\":\"doubao-pro-4k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"character-240728\"},{\"created\":1724918081,\"domain\":\"\",\"features\":{},\"id\":\"doubao-pro-32k-functioncall-240815\",\"name\":\"doubao-pro-32k\",\"object\":\"model\",\"status\":\"Shutdown\",\"version\":\"functioncall-240815\"},{\"created\":1725440807,\""}
+2026-08-31 10:59:34 [INFO] backend [REQ] POST /api/v1/video/online/models/aggregate -> 200 req_id=2504e2731f444613808fdf7546a09a51 318.9ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/segments -> 200 req_id=1389d78bf90d436fbaba677fcf1f5b0d 4.8ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/segments/83e65ef4-d465-413c-86a2-9183cf76b3b6 -> 200 req_id=13ff016db7524ce1b3a1f42333eec4b5 11.7ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/assets -> 200 req_id=0bf1472064a94f0ea9c66b8343378c83 3.6ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/production -> 200 req_id=58169da35a4a40b0a9a30fb56ab444ce 8.1ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/36d1ff0b-f6e4-4955-9d9f-e12c6c1d4c67/stages-with-poses -> 200 req_id=0a237c03f4774b7695ed4491e552c7e8 9.2ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/b4a19373-d9d3-4c12-ada0-50e3f60ddc04/stages-with-poses -> 200 req_id=c42921cc1c514b07a9962c23ef951571 5.5ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/fa5f2ea8-164a-40f7-9462-7d03b4fd67ed/stages-with-poses -> 200 req_id=dfb70498bc5a4a0cb4c6b122d59ae5df 8.9ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/5e5c2cc6-8d2d-4cdc-870c-444621fc74d0/stages-with-poses -> 200 req_id=11b7a0d4a4334ce2b04ad9383a125a47 8.6ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/8128aafb-e677-478e-94d8-bb52906d30c1/stages-with-poses -> 200 req_id=f42aa3b2e51b42e4b4de3f065d5358c9 9.9ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/e3bba005-221f-44e5-93c0-64352449492d/stages-with-poses -> 200 req_id=42b21c0713c940de921dbfc49f30d5e6 7.7ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/a6f6a545-7676-4373-8764-d1c9ff7b92ee/stages-with-poses -> 200 req_id=12fd161a7c684297a8ce762e059d7e37 11.4ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/d56d69a1-3bf4-49d1-9363-b498cc9d90b4/stages-with-poses -> 200 req_id=5fea1eb514254e66a1aec69546f24cdc 7.6ms
+2026-08-31 10:59:34 [INFO] backend [REQ] GET /api/v1/assets/628df390-ee03-4d6a-b052-e3a7df616057/stages-with-poses -> 200 req_id=e44c33670f2a49baa39b0560c239c5ae 2.8ms
+2026-08-31 10:59:38 [INFO] backend [REQ] POST /api/v1/llm/online/models -> 200 req_id=3f61a3e167de4ecfbd483ed383a7bcad 8.8ms
+2026-08-31 10:59:38 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/decisions -> 200 req_id=0f3ea4a853cf4877b710b3c6f72a5a60 3.6ms
+2026-08-31 10:59:38 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/script-analysis -> 200 req_id=4cdfd5cf5f4c4488be987ed887c04fb6 20.5ms
+2026-08-31 10:59:38 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/story/version -> 200 req_id=049cf90b69dc4429b690fdac1e332989 9.4ms
+2026-08-31 10:59:38 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99 -> 200 req_id=fc2c932b784f4680a691aabb9080ea3d 10.2ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/models/local -> 200 req_id=76785ba8fd1b4e6884fe62970b7252a9 2038.9ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/segments -> 200 req_id=68339d6c512a4feab1cffbbc8ef8d5b9 6.9ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/script-analysis -> 200 req_id=4ef30fd6d7994885b94dda6492b126e0 10.1ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/segments/83e65ef4-d465-413c-86a2-9183cf76b3b6 -> 200 req_id=f67fcf035a9c4a22bb9cfdd808d167da 5.8ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/assets -> 200 req_id=10eca15e12d0432ca1e4a6c0fabdc5da 4.4ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/b4a19373-d9d3-4c12-ada0-50e3f60ddc04/stages-with-poses -> 200 req_id=9fe7c0d9dbb546fa9943933aaca11c8b 5.0ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/5e5c2cc6-8d2d-4cdc-870c-444621fc74d0/stages-with-poses -> 200 req_id=43469627fd9246439f8d2a8c4cba1f83 4.3ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/fa5f2ea8-164a-40f7-9462-7d03b4fd67ed/stages-with-poses -> 200 req_id=fec218202d9e4f9cb66d4f9a89f67644 6.5ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/a6f6a545-7676-4373-8764-d1c9ff7b92ee/stages-with-poses -> 200 req_id=53dccb2aaebe445b8939d34581ff9fb6 9.6ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/36d1ff0b-f6e4-4955-9d9f-e12c6c1d4c67/stages-with-poses -> 200 req_id=83adbb3a1ecd428eaec424f6ce911d10 9.8ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/d56d69a1-3bf4-49d1-9363-b498cc9d90b4/stages-with-poses -> 200 req_id=65065933ca6d457a8d6ac649a687eb8a 7.0ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/e3bba005-221f-44e5-93c0-64352449492d/stages-with-poses -> 200 req_id=2d6f6400140843889e7effc698cfa5c0 8.6ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/8128aafb-e677-478e-94d8-bb52906d30c1/stages-with-poses -> 200 req_id=ad4f287485e04704bbac4fa638c99aff 9.6ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/assets/628df390-ee03-4d6a-b052-e3a7df616057/stages-with-poses -> 200 req_id=79e64e6ee9d644b9810808efcc0de7d0 6.4ms
+2026-08-31 10:59:40 [INFO] backend [REQ] POST /api/v1/llm/online/models -> 200 req_id=da4096f7ffd346218ded4b5b3c5c6b21 9.8ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/decisions -> 200 req_id=0d0617ee2b8443018f6f6250fe477a07 6.2ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=3b74a41c302c4bef99db2d1d1d66b8bc 18.9ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/reference/workflow -> 200 req_id=5ea52b09995b47d3bd7606244270982c 14.4ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/assets/reference-set/queue -> 200 req_id=5ba42a3c27ab44d7aa1eb2ff77143ef7 20.1ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/resource/estimate -> 200 req_id=06290933e556432b83255860ba22fcbf 12.7ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/t2i/online/providers -> 200 req_id=ec821db0e21343f2b9ab56055abd2a4b 11.5ms
+2026-08-31 10:59:40 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99 -> 200 req_id=4b81325a09aa42ddaebbf5d7d9a05cc2 9.0ms
+2026-08-31 10:59:41 [INFO] backend [REQ] POST /api/v1/t2i/online/models -> 200 req_id=64bd874f2b0c44eca2f0f65f85842d58 291.3ms
+2026-08-31 10:59:41 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/assets -> 200 req_id=ddd990b8f64d4f3ea31a6019ab056306 5.7ms
+2026-08-31 10:59:41 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/story/detailed -> 200 req_id=162e5ca0a9bc47cd8c94f5d3ffdf883e 19.6ms
+2026-08-31 10:59:41 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/story/version -> 200 req_id=3ae2a4c62bcd42ada266ac9b22261807 5.6ms
+2026-08-31 10:59:41 [INFO] backend [REQ] GET /api/v1/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/segments -> 200 req_id=c6bc3c49b9874bf78672691c6055bf5a 6.1ms
+2026-08-31 10:59:43 [INFO] backend [REQ] GET /api/v1/models/local -> 200 req_id=4f78da9fcb384c05ab6bbf8527600bfc 2039.6ms
+2026-08-31 10:59:44 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=ed2e3832c50144e79d326aabadebfa5e 9.1ms
+2026-08-31 10:59:44 [INFO] backend [REQ] GET /api/v1/projects -> 200 req_id=9dd58bdae2f648d397df0170fb1e5d71 13.3ms
+2026-08-31 10:59:49 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=c66e42c5ca994f35b2a916f02002a93b 7.2ms
+2026-08-31 10:59:54 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=2f2f6834a0e04695bf44def0f0a748ae 12.2ms
+2026-08-31 10:59:59 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=48f8d77062c64679ae67cf4ac9b5ff09 7.5ms
+2026-08-31 11:00:04 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=ec79bf96fd6a4f6f9b1a909d7a6bd6c8 6.9ms
+2026-08-31 11:00:09 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=a7718b8a0e34424a939c6806cb3211c8 8.4ms
+2026-08-31 11:00:14 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=f8746d7fd6d64ab586983d136d1bb890 9.9ms
+2026-08-31 11:00:19 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=027a9aef4b48480195bc8696a7a5ef8e 8.7ms
+2026-08-31 11:00:24 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=47c13d6bfa2a47e69796c7838631ab74 8.3ms
+2026-08-31 11:00:29 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=4531f82d74984f429a00c94fe731f2da 6.8ms
+2026-08-31 11:00:34 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=23e4eaab75ff497793957c0082147aaa 9.4ms
+2026-08-31 11:00:39 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=f34070aa46d846ad87bd2bed56f07a50 8.4ms
+2026-08-31 11:00:44 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=b77bb23af74f4a0faa8d99012ea596dc 6.9ms
+2026-08-31 11:00:49 [INFO] backend [REQ] GET /api/v1/orb/projects/ac4bb044-fbf9-49cc-8dfb-4aed3da2ff99/asset-readiness -> 200 req_id=1d0197f95e80449d8c62e4d7253d7be3 7.4ms
