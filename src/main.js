@@ -9,7 +9,6 @@ import 'element-plus/theme-chalk/dark/css-vars.css'
 import App from './App.vue'
 import router from './router'
 import './style.css'
-
 // dayjs 设为中文：日期选择器 format 里的 ddd（星期）才会输出「周日」而非「Sun」
 dayjs.locale('zh-cn')
 

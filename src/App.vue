@@ -30,6 +30,7 @@ const route = useRoute()
 const showLlmDrawer = computed(() => route.path.startsWith('/projects/'))
 const pid = computed(() => route.params.id || '')
 
+
 // keep-alive 白名单（响应式 · 基于当前路由）：
 // - 创作者三类工具页（始终缓存）：Txt2Img / Img2Img / Creative
 // - 五阶段页（仅在 /projects/:id/* 时缓存，离开到项目中心主页 /projects 时清空缓存）：

@@ -773,8 +773,21 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Length", len(data))
             self.end_headers()
             self.wfile.write(data)
+        except urllib.error.URLError as e:
+            # 连不上上游 = 后端没启动。这与「接口返回业务错误」是两件事，
+            # 不能把 Python 异常原文（WinError 10061）甩给界面。
+            self._send(503, json.dumps({
+                "code": 50301,
+                "message": "后端服务没在跑（127.0.0.1:7788 连不上）。启动后端后刷新这一页。",
+                "data": None,
+            }, ensure_ascii=False))
         except Exception as e:
-            self._send(502, json.dumps({"error": "api_v1 proxy error", "detail": str(e)}, ensure_ascii=False))
+            print("[proxy] api_v1 error: %r" % (e,), flush=True)
+            self._send(502, json.dumps({
+                "code": 50201,
+                "message": "后端代理出错，请稍后重试",
+                "data": None,
+            }, ensure_ascii=False))
         return True
 
     def _proxy_ws(self):

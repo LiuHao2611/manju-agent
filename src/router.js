@@ -22,6 +22,15 @@ import Membership from './components/Membership.vue'
 import MyData from './components/MyData.vue'
 import Messages from './components/Messages.vue'
 import Help from './components/Help.vue'
+// 界面语言 v2 组件基线验收页（docs/design/ui/README.md 第 4 节）
+import UiKit from './pages/UiKit.vue'
+import V2Projects from './pages/V2Projects.vue'
+import ScriptWorkbench from './pages/ScriptWorkbench.vue'
+import StoryboardWorkbench from './pages/StoryboardWorkbench.vue'
+import TimelineWorkbench from './pages/TimelineWorkbench.vue'
+import GenerationWorkbench from './pages/GenerationWorkbench.vue'
+import AudioWorkbench from './pages/AudioWorkbench.vue'
+import AssetsWorkbench from './pages/AssetsWorkbench.vue'
 import Logs from './components/Logs.vue'
 import Settings from './components/Settings.vue'
 import SystemManager from './components/SystemManager.vue'
@@ -38,6 +47,12 @@ const router = createRouter({
   routes: [
     { path: '/', component: Home },
     { path: '/projects', component: ProjectsList },
+    { path: '/projects/:id/script', component: ScriptWorkbench },
+    { path: '/projects/:id/storyboard', component: StoryboardWorkbench },
+    { path: '/projects/:id/timeline', component: TimelineWorkbench },
+    { path: '/projects/:id/generation', component: GenerationWorkbench },
+    { path: '/projects/:id/audio', component: AudioWorkbench },
+    { path: '/projects/:id/assets-v2', component: AssetsWorkbench },
     { path: '/tasks', component: TaskCenter },
     // 生图计划批量下发：跨切面工具页，与 /tasks 同级，不挂 moduleKey
     // （避免被业务模块灰度开关误杀：计划执行期间页面必须始终可达）
@@ -59,6 +74,8 @@ const router = createRouter({
     { path: '/my-data', component: MyData },
     { path: '/messages', component: Messages },
     { path: '/help', component: Help },
+    { path: '/ui-kit', component: UiKit },
+    { path: '/v2', component: V2Projects },
     { path: '/logs', component: Logs },
     { path: '/settings', component: Settings },
     { path: '/projects/:id/planning', component: ProjectPlanning, meta: { moduleKey: 'planning' } },

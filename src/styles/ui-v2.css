@@ -1,0 +1,540 @@
+/* ==========================================================================
+   界面语言 v2「暗房」· 隔离样式层
+   --------------------------------------------------------------------------
+   为什么全部加 u2- 前缀：
+   现有 src/style.css 已占用 .btn / .btn.solid / .btn.ghost（带紫色投影与上浮
+   动画），且 135 个既有组件依赖它。v2 若复用同名类会反向污染主线。故本文件
+   一律 u2- 前缀 + --u2- 变量，只被 v2 页面引用，既有页面零影响。
+
+   依据：docs/design/ui/README.md（界面语言 v1）+ SPEC-MOD-000 v1.1。
+   字体：生产环境应自托管 Inter Tight / Noto Serif SC / IBM Plex Mono（均 OFL），
+   下方字体栈为无自托管时的降级链；不使用微软雅黑（系统自带 ≠ 可商用）。
+   ========================================================================== */
+
+:root {
+  /* 表面：暖黑五级，靠明度分层 */
+  --u2-void: #12100e;
+  --u2-surface: #191512;
+  --u2-panel: #201b17;
+  --u2-raise: #2a231e;
+  --u2-line: #342b25;
+  --u2-line-2: #4a3e35;
+
+  /* 墨：米白四级 */
+  --u2-ink: #efe7da;
+  --u2-ink-2: #b3a697;
+  --u2-ink-3: #7a6e61;
+  --u2-ink-4: #574c42;
+
+  /* 语义：只做状态 */
+  --u2-primary: #6fa69c;
+  --u2-primary-dim: #3e625c;
+  --u2-primary-soft: rgba(111, 166, 156, 0.12);
+  --u2-amber: #c8923e;
+  --u2-amber-soft: rgba(200, 146, 62, 0.12);
+  --u2-rose: #d9543f;
+  --u2-rose-soft: rgba(217, 84, 63, 0.12);
+  --u2-run: #8fa8c8;
+  --u2-paper: #f4ede0;
+  --u2-paper-ink: #241e19;
+  --u2-paper-ink-2: #5c5045;
+  --u2-paper-warn: #8a5f1c;        /* 纸面上的琥珀警示字（钩子缺失） */
+  --u2-paper-note: #4a3f35;        /* 纸面上的次级说明字 */
+  --u2-paper-field: #fffdf7;       /* 纸面上的输入底 */
+
+  /* 字体三役 */
+  --u2-f-ui: "Inter Tight", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --u2-f-read: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --u2-f-mono: "IBM Plex Mono", "Sarasa Mono SC", ui-monospace, Consolas, monospace;
+
+  /* 形状二元：控件 2px，内容 12px，无中间值 */
+  --u2-r-ctl: 2px;
+  --u2-r-card: 12px;
+
+  /* 动效 */
+  --u2-ease: cubic-bezier(0.2, 0, 0.2, 1);
+  --u2-t-fast: 120ms;
+  --u2-t-base: 160ms;
+}
+
+/* --------------------------------------------------------------------------
+   v2 容器：只在这里重置基础排版，避免影响全局
+   -------------------------------------------------------------------------- */
+.u2-root {
+  background: var(--u2-void);
+  color: var(--u2-ink);
+  font-family: var(--u2-f-ui);
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+.u2-root *,
+.u2-root *::before,
+.u2-root *::after { box-sizing: border-box; }
+
+/* 旧全局有 h1–h6 { color: var(--txt) }（浅色），会把纸面上的标题刷成白字白底。
+   标题颜色一律改为继承：暗面继承米白，纸面继承纸墨。 */
+.u2-root h1,
+.u2-root h2,
+.u2-root h3,
+.u2-root h4,
+.u2-root h5,
+.u2-root h6 { color: inherit; }
+
+/* --------------------------------------------------------------------------
+   按钮：五态齐全（Normal / Hover / Pressed / Disabled / Focus）
+   -------------------------------------------------------------------------- */
+.u2-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: var(--u2-r-ctl);
+  border: 1px solid var(--u2-line-2);
+  background: var(--u2-panel);
+  color: var(--u2-ink-2);
+  font: inherit;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--u2-t-fast) var(--u2-ease),
+              color var(--u2-t-fast) var(--u2-ease),
+              border-color var(--u2-t-fast) var(--u2-ease);
+}
+.u2-btn:hover {
+  background: var(--u2-raise);
+  color: var(--u2-ink);
+  border-color: var(--u2-ink-4);
+}
+.u2-btn:active { transform: translateY(0.5px); }
+.u2-btn:focus-visible {
+  outline: 2px solid var(--u2-primary);
+  outline-offset: 1px;
+}
+.u2-btn:disabled,
+.u2-btn[aria-disabled="true"] {
+  opacity: 0.38;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* 主操作：米白实心。一屏只允许一个 */
+.u2-btn--solid {
+  background: var(--u2-ink);
+  border-color: var(--u2-ink);
+  color: var(--u2-void);
+  font-weight: 500;
+}
+.u2-btn--solid:hover {
+  background: #fff8ec;
+  border-color: #fff8ec;
+  color: var(--u2-void);
+}
+/* 次强：显影青实心，用于「确认采用」这类不可逆但非花钱的动作 */
+.u2-btn--primary {
+  background: var(--u2-primary-dim);
+  border-color: var(--u2-primary-dim);
+  color: var(--u2-ink);
+}
+.u2-btn--primary:hover {
+  background: #4a746d;
+  border-color: #4a746d;
+  color: var(--u2-ink);
+}
+.u2-btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--u2-ink-3);
+}
+.u2-btn--ghost:hover {
+  background: var(--u2-panel);
+  color: var(--u2-ink);
+  border-color: transparent;
+}
+.u2-btn--danger {
+  background: transparent;
+  border-color: #5a2f27;
+  color: var(--u2-rose);
+}
+.u2-btn--danger:hover {
+  background: var(--u2-rose-soft);
+  border-color: var(--u2-rose);
+  color: #f07a66;
+}
+
+.u2-btn--sm { height: 24px; padding: 0 8px; font-size: 11px; }
+.u2-btn--lg { height: 34px; padding: 0 18px; font-size: 13px; }
+.u2-btn--block { width: 100%; }
+
+/* 按钮内的成本数字：花钱的动作必须让金额与动作同时出现 */
+.u2-btn__cost {
+  font-family: var(--u2-f-mono);
+  font-size: 10px;
+  color: var(--u2-ink-3);
+}
+.u2-btn--solid .u2-btn__cost { color: rgba(18, 16, 14, 0.6); }
+
+/* --------------------------------------------------------------------------
+   字段：label + 控件 + 提示/错误，四种控件形态
+   -------------------------------------------------------------------------- */
+.u2-field { display: flex; flex-direction: column; gap: 5px; }
+.u2-field__label {
+  font-size: 10px;
+  color: var(--u2-ink-3);
+  letter-spacing: 0.04em;
+}
+.u2-field__hint {
+  font-size: 10.5px;
+  color: var(--u2-ink-4);
+  line-height: 1.6;
+}
+.u2-field__error {
+  font-size: 10.5px;
+  color: var(--u2-rose);
+  line-height: 1.6;
+}
+
+.u2-input,
+.u2-textarea,
+.u2-select {
+  width: 100%;
+  min-height: 28px;
+  padding: 5px 9px;
+  background: var(--u2-void);
+  border: 1px solid var(--u2-line);
+  border-radius: var(--u2-r-ctl);
+  color: var(--u2-ink);
+  font: inherit;
+  font-size: 12px;
+  transition: border-color var(--u2-t-fast) var(--u2-ease),
+              box-shadow var(--u2-t-fast) var(--u2-ease);
+}
+.u2-input:hover,
+.u2-textarea:hover,
+.u2-select:hover { border-color: var(--u2-line-2); }
+.u2-input:focus,
+.u2-textarea:focus,
+.u2-select:focus {
+  outline: none;
+  border-color: var(--u2-primary-dim);
+  box-shadow: 0 0 0 2px var(--u2-primary-soft);
+}
+.u2-input::placeholder,
+.u2-textarea::placeholder { color: var(--u2-ink-4); }
+.u2-textarea {
+  min-height: 64px;
+  resize: vertical;
+  line-height: 1.65;
+  font-family: var(--u2-f-read);
+  font-size: 13px;
+}
+/* 数字/时间码：等宽，否则竖排对不齐 */
+.u2-input--num {
+  font-family: var(--u2-f-mono);
+  font-size: 11.5px;
+}
+.u2-field.is-error .u2-input,
+.u2-field.is-error .u2-textarea,
+.u2-field.is-error .u2-select { border-color: #5a2f27; }
+.u2-field.is-error .u2-input:focus,
+.u2-field.is-error .u2-textarea:focus { box-shadow: 0 0 0 2px var(--u2-rose-soft); }
+.u2-field.is-disabled { opacity: 0.45; }
+.u2-input:disabled,
+.u2-textarea:disabled,
+.u2-select:disabled { cursor: not-allowed; }
+
+/* --------------------------------------------------------------------------
+   分段控件：视图切换（表 / 宫格 / 导演台）
+   -------------------------------------------------------------------------- */
+.u2-seg {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--u2-line);
+  border-radius: var(--u2-r-ctl);
+  background: var(--u2-void);
+}
+.u2-seg__btn {
+  height: 22px;
+  padding: 0 9px;
+  border: none;
+  border-radius: 1px;
+  background: transparent;
+  color: var(--u2-ink-3);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background var(--u2-t-fast) var(--u2-ease),
+              color var(--u2-t-fast) var(--u2-ease);
+}
+.u2-seg__btn:hover { color: var(--u2-ink-2); }
+.u2-seg__btn.is-on {
+  background: var(--u2-raise);
+  color: var(--u2-ink);
+}
+.u2-seg__btn:focus-visible {
+  outline: 2px solid var(--u2-primary);
+  outline-offset: -1px;
+}
+
+/* --------------------------------------------------------------------------
+   状态：六种，全平台只用这六个词与六个色
+   -------------------------------------------------------------------------- */
+.u2-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--u2-ink-2);
+  white-space: nowrap;
+}
+.u2-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6b6157; /* draft */
+  flex: none;
+}
+.u2-status--review::before { background: var(--u2-amber); }
+.u2-status--ready::before { background: var(--u2-primary); }
+.u2-status--run::before {
+  background: var(--u2-run);
+  animation: u2-pulse 1.6s ease-in-out infinite;
+}
+.u2-status--fail::before { background: var(--u2-rose); }
+.u2-status--lock::before { background: #8d7f6f; }
+
+@keyframes u2-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* 左边缘色带：卡片与表格行的状态语言，不占文字位 */
+.u2-bar {
+  position: relative;
+  padding-left: 11px;
+}
+.u2-bar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  border-radius: 2px 0 0 2px;
+  background: #6b6157;
+}
+.u2-bar--review::before { background: var(--u2-amber); }
+.u2-bar--ready::before { background: var(--u2-primary); }
+.u2-bar--run::before { background: var(--u2-run); }
+.u2-bar--fail::before { background: var(--u2-rose); }
+
+/* --------------------------------------------------------------------------
+   片/标签
+   -------------------------------------------------------------------------- */
+.u2-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 11px;
+  border: 1px solid var(--u2-line);
+  background: var(--u2-panel);
+  color: var(--u2-ink-2);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.u2-chip:hover { border-color: var(--u2-line-2); color: var(--u2-ink); }
+.u2-chip.is-on {
+  background: var(--u2-primary-soft);
+  border-color: var(--u2-primary-dim);
+  color: var(--u2-primary);
+}
+
+.u2-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 2px;
+  border: 1px solid var(--u2-line);
+  background: var(--u2-panel);
+  color: var(--u2-ink-3);
+  font-family: var(--u2-f-mono);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.u2-tag--pk {
+  color: var(--u2-primary);
+  border-color: var(--u2-primary-dim);
+  background: var(--u2-primary-soft);
+}
+.u2-tag--warn {
+  color: var(--u2-amber);
+  border-color: #55401f;
+  background: var(--u2-amber-soft);
+}
+.u2-tag--err {
+  color: var(--u2-rose);
+  border-color: #5a2f27;
+  background: var(--u2-rose-soft);
+}
+
+/* --------------------------------------------------------------------------
+   卡与纸：内容用 12px 圆角，工具用 2px
+   -------------------------------------------------------------------------- */
+.u2-card {
+  background: var(--u2-panel);
+  border: 1px solid var(--u2-line);
+  border-radius: var(--u2-r-card);
+  padding: 14px;
+}
+.u2-card:hover { border-color: var(--u2-line-2); }
+
+.u2-paper {
+  background: var(--u2-paper);
+  color: var(--u2-paper-ink);
+  border-radius: var(--u2-r-card);
+  padding: 28px 32px;
+  font-family: var(--u2-f-read);
+}
+.u2-paper__kicker {
+  font-family: var(--u2-f-ui);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--u2-paper-ink-2);
+  text-transform: uppercase;
+}
+.u2-paper h2 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 8px 0 6px;
+}
+.u2-paper p {
+  font-size: 14.5px;
+  line-height: 1.95;
+  margin: 0 0 13px;
+}
+.u2-paper__meta {
+  display: flex;
+  gap: 18px;
+  margin: 6px 0 18px;
+  font-family: var(--u2-f-mono);
+  font-size: 10.5px;
+  color: var(--u2-paper-ink-2);
+}
+.u2-paper__slug {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--u2-f-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 6px 0 4px;
+  margin-top: 18px;
+  border-top: 1px solid rgba(36, 30, 25, 0.18);
+}
+/* 台词：角色名固定 74px，三种形态（对白/画外/独白）共用一套对齐 */
+.u2-line {
+  display: grid;
+  grid-template-columns: 74px 1fr auto;
+  gap: 0 10px;
+  align-items: start;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(36, 30, 25, 0.1);
+}
+.u2-line:hover { background: rgba(36, 30, 25, 0.035); }
+.u2-line__who {
+  font-family: var(--u2-f-ui);
+  font-size: 10.5px;
+  font-weight: 600;
+  padding-top: 5px;
+}
+.u2-line__say { font-size: 14.5px; line-height: 1.85; }
+.u2-line__cue {
+  font-family: var(--u2-f-ui);
+  font-size: 9.5px;
+  color: var(--u2-paper-ink-2);
+  opacity: 0.5;
+  padding-top: 5px;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   表格：密集但可读，行高随密度档切换
+   -------------------------------------------------------------------------- */
+.u2-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.u2-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  text-align: left;
+  padding: 7px 10px;
+  background: var(--u2-surface);
+  border-bottom: 1px solid var(--u2-line);
+  color: var(--u2-ink-4);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.u2-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #251f1a;
+  vertical-align: middle;
+}
+.u2-table tbody tr:hover td { background: var(--u2-panel); }
+.u2-table tbody tr.is-sel td { background: var(--u2-raise); }
+.u2-root[data-density="comfy"] .u2-table td { padding: 11px 10px; }
+.u2-table .is-mono { font-family: var(--u2-f-mono); font-size: 11px; color: var(--u2-ink-2); }
+.u2-table .is-thin { font-size: 11.5px; color: var(--u2-ink-3); }
+
+/* --------------------------------------------------------------------------
+   工具类（只保留 v2 页面实际用到的）
+   -------------------------------------------------------------------------- */
+.u2-row { display: flex; align-items: center; gap: 8px; }
+.u2-row--wrap { flex-wrap: wrap; }
+.u2-grow { flex: 1; }
+.u2-stack { display: flex; flex-direction: column; gap: 10px; }
+.u2-mono { font-family: var(--u2-f-mono); }
+.u2-dim { color: var(--u2-ink-3); }
+.u2-tiny { font-size: 10.5px; }
+.u2-hr { height: 1px; background: var(--u2-line); margin: 10px 0; }
+
+/* 空状态：一句现状 + 一个动作 + 一句为什么，不给插画 */
+.u2-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 460px;
+  padding: 40px 28px;
+  border: 1px dashed var(--u2-line-2);
+  border-radius: var(--u2-r-card);
+}
+.u2-empty h4 { font-size: 13px; font-weight: 600; }
+.u2-empty p { font-size: 12px; line-height: 1.7; color: var(--u2-ink-3); }
+
+/* 无障碍：尊重系统减弱动效 */
+@media (prefers-reduced-motion: reduce) {
+  .u2-btn,
+  .u2-input,
+  .u2-textarea,
+  .u2-select,
+  .u2-seg__btn { transition: none; }
+  .u2-status--run::before { animation: none; opacity: 1; }
+}
+

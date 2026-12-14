@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>模块界面 05–08 · 万能短剧</title>
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+<div class="shell">
+
+  <div class="topbar">
+    <a class="brand" href="index.html"><b>万能短剧</b><span>UI v1</span></a>
+    <div class="crumb"><em>项目</em><em>/</em><strong>半日闲客栈</strong><em>/</em><span>第 1 集</span></div>
+    <div class="phase">
+      <a href="modules-a.html#m01"><i>01</i>剧本</a>
+      <a href="modules-a.html#m02"><i>02</i>资产</a>
+      <a href="modules-a.html#m03"><i>03</i>分镜</a>
+      <a href="modules-a.html#m04"><i>04</i>生成</a>
+      <a href="#m05" class="on"><i>05</i>音频</a>
+      <a href="#m06"><i>06</i>后期</a>
+      <a href="#m07"><i>07</i>治理</a>
+      <a href="#m08"><i>08</i>发布</a>
+    </div>
+    <div class="grow"></div>
+    <button class="cmdk"><span class="mono" style="font-size:10px">⌘K</span> 搜索、跳转、执行</button>
+    <span class="tag">本月 ￥86.40</span>
+  </div>
+
+  <!-- ============================================================ 05 音频 -->
+  <section id="m05">
+    <div class="body with-insp" style="height:calc(100vh - 46px)">
+
+      <nav class="nav">
+        <div class="nav-sec">
+          <h6>声音工作台</h6>
+          <div class="tree">
+            <div class="tree-row on"><span class="no">·</span><span class="ttl">配音</span><span class="n">38</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">音色库</span><span class="n">12</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">音乐音效</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">字幕</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">译制</span><span class="tag warn">3 语</span></div>
+          </div>
+        </div>
+        <div class="nav-sec">
+          <h6>本集</h6>
+          <div class="tree">
+            <div class="tree-row on"><span class="no">1-3</span><span class="ttl">柴房 · 对峙</span><span class="mono tiny dim">31</span></div>
+            <div class="tree-row"><span class="no">1-2</span><span class="ttl">大堂</span><span class="mono tiny dim">22</span></div>
+            <div class="tree-row"><span class="no">1-1</span><span class="ttl">山门外</span><span class="mono tiny dim">14</span></div>
+          </div>
+        </div>
+        <div class="grow"></div>
+        <div class="nav-sec" style="border-top:1px solid var(--line)">
+          <div class="tiny dim" style="padding:0 8px;line-height:1.8">
+            台词总时长 <span class="mono" style="color:var(--ink)">41.2s</span><br>
+            镜头总时长 <span class="mono" style="color:var(--ink)">41.0s</span><br>
+            <span style="color:var(--amber)">超出 0.2s · 1 处需处理</span>
+          </div>
+        </div>
+      </nav>
+
+      <div class="stage">
+        <div class="stage-head">
+          <h1>配音表 · 场 1-3</h1>
+          <span class="sub">31 条 · 已配 28 · 需重配 2 · 未配 1</span>
+          <div class="grow"></div>
+          <div class="seg"><button class="on">全部</button><button>未配</button><button>需重配</button></div>
+          <button class="btn sm">批量生成 <span class="cost">￥0.00</span></button>
+        </div>
+        <div class="stage-body">
+
+          <table class="tbl">
+            <thead><tr>
+              <th style="width:52px">镜号</th><th style="width:66px">角色</th><th>台词</th>
+              <th style="width:104px">音色</th><th style="width:62px">情绪</th>
+              <th style="width:52px">语速</th><th style="width:58px">时长</th>
+              <th style="width:60px">试听</th><th style="width:88px">操作</th>
+            </tr></thead>
+            <tbody>
+              <tr class="sel">
+                <td class="mono">1-3</td><td>云淮</td>
+                <td>你以为你赢了？这盘棋，从你进门那刻起就是我在下。</td>
+                <td class="thin">青年男 · 冷</td><td><span class="tag">压抑</span></td>
+                <td class="mono">0.95</td><td class="mono">2.4s</td>
+                <td><div class="wave"><i style="height:6px"></i><i style="height:11px"></i><i class="hot" style="height:16px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:7px"></i><i style="height:4px"></i></div></td>
+                <td><button class="btn sm">重配</button></td>
+              </tr>
+              <tr>
+                <td class="mono">1-3</td><td>姬冰雪</td>
+                <td>你凭什么？你连这扇门都是跪着进来的。</td>
+                <td class="thin">少女 · 清冷</td><td><span class="tag">颤抖</span></td>
+                <td class="mono">1.00</td><td class="mono">1.8s</td>
+                <td><div class="wave"><i style="height:5px"></i><i style="height:12px"></i><i class="hot" style="height:14px"></i><i style="height:8px"></i><i style="height:10px"></i><i style="height:4px"></i><i style="height:3px"></i></div></td>
+                <td><button class="btn sm ghost">编辑</button></td>
+              </tr>
+              <tr>
+                <td class="mono">1-3</td><td>云淮</td>
+                <td>跪着进来，不代表跪着出去。</td>
+                <td class="thin">青年男 · 冷</td><td><span class="tag">克制</span></td>
+                <td class="mono">0.92</td><td class="mono">2.0s</td>
+                <td><div class="wave"><i style="height:6px"></i><i class="hot" style="height:15px"></i><i style="height:11px"></i><i style="height:7px"></i><i style="height:9px"></i><i style="height:5px"></i><i style="height:3px"></i></div></td>
+                <td><button class="btn sm ghost">编辑</button></td>
+              </tr>
+              <tr style="background:var(--amber-soft)">
+                <td class="mono">1-3</td><td>老鸨</td>
+                <td>这玉……你从哪来的？</td>
+                <td class="thin" style="color:var(--amber)">未指定</td><td><span class="tag warn">需重配</span></td>
+                <td class="mono">—</td><td class="mono">2.9s</td>
+                <td><button class="btn sm ghost">试听</button></td>
+                <td><button class="btn sm">配这一句</button></td>
+              </tr>
+              <tr>
+                <td class="mono">1-3</td><td>旁白</td>
+                <td>炭火"啪"地爆了一声。</td>
+                <td class="thin">中年男 · 温</td><td><span class="tag">平静</span></td>
+                <td class="mono">0.98</td><td class="mono">1.4s</td>
+                <td><div class="wave"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i><i style="height:6px"></i><i style="height:3px"></i><i style="height:2px"></i><i style="height:2px"></i></div></td>
+                <td><button class="btn sm ghost">编辑</button></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="row" style="padding:12px 14px;border-bottom:1px solid var(--line);gap:10px">
+            <button class="btn sm">整场连续试听</button>
+            <span class="tag warn">1-3 场台词 41.2s / 镜头 41.0s · 超出 0.2s</span>
+            <div class="grow"></div>
+            <span class="tiny dim">处理：</span>
+            <button class="btn sm">压缩语速至 0.93</button>
+            <button class="btn sm">延长镜 14 至 4.2s</button>
+            <button class="btn sm ghost">拆分台词</button>
+          </div>
+
+          <div class="pad">
+            <div class="card bar review" style="max-width:640px">
+              <div class="row" style="margin-bottom:6px">
+                <b style="font-size:12.5px">老鸨这一句还没有音色</b>
+                <div class="grow"></div>
+                <span class="tag warn">必填</span>
+              </div>
+              <p class="tiny dim" style="line-height:1.8">该角色在 02 资产里已绑定「中年女 · 市侩」，但本场情绪标记为「骤变」，与默认情绪差异较大。建议复制默认音色后单独调情绪，不要改角色默认值。</p>
+              <div class="row" style="margin-top:8px;gap:6px">
+                <button class="btn sm solid">用默认音色 + 骤变情绪</button>
+                <button class="btn sm ghost">从音色库选</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <aside class="insp">
+        <div class="insp-head"><h5>音色与译制</h5><div class="grow"></div><span class="tag">本集 6 角色</span></div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">01</span>本场角色音色</h4>
+          <div class="stack" style="gap:7px">
+            <div class="row"><span class="tiny" style="width:56px">云淮</span><span class="chip on">青年男 · 冷</span><div class="grow"></div><span class="tag">克隆</span></div>
+            <div class="row"><span class="tiny" style="width:56px">姬冰雪</span><span class="chip">少女 · 清冷</span></div>
+            <div class="row"><span class="tiny" style="width:56px">老鸨</span><span class="chip" style="border-color:var(--amber);color:var(--amber)">待选</span></div>
+          </div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">02</span>情绪预设</h4>
+          <div class="row wrap" style="gap:5px">
+            <span class="chip">平静</span><span class="chip on">压抑</span><span class="chip">克制</span>
+            <span class="chip">骤变</span><span class="chip">颤抖</span><span class="chip">讥讽</span>
+          </div>
+          <p class="tiny dim" style="margin-top:8px;line-height:1.7">情绪只改本句，不动角色默认值；跨集复用需在 02 资产里显式保存。</p>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">03</span>译制 · 三语</h4>
+          <div class="stack" style="gap:7px">
+            <div class="row"><span class="tiny">英语</span><div class="meter grow"><i style="width:100%"></i></div><span class="tag pk">已完成</span></div>
+            <div class="row"><span class="tiny">西班牙语</span><div class="meter grow"><i style="width:66%"></i></div><span class="tag warn">校对中</span></div>
+            <div class="row"><span class="tiny">阿拉伯语</span><div class="meter grow"><i style="width:8%"></i></div><span class="tag">排队</span></div>
+          </div>
+          <div class="hr"></div>
+          <div class="row tiny" style="justify-content:space-between"><span class="dim">术语命中</span><span class="mono">玉佩 → jade pendant</span></div>
+          <div class="row tiny" style="justify-content:space-between;margin-top:5px"><span class="dim">时长变化</span><span style="color:var(--amber)">ES +6.2%</span></div>
+        </div>
+
+        <div class="insp-sec" style="border-bottom:none">
+          <h4><span class="idx">04</span>字幕样式</h4>
+          <div class="row" style="gap:8px">
+            <div class="field grow"><label>字号</label><input class="input num" value="28"></div>
+            <div class="field grow"><label>描边</label><input class="input num" value="2"></div>
+          </div>
+          <div style="margin-top:9px;background:#0d0b09;border-radius:4px;padding:16px;text-align:center">
+            <span style="font-size:13px;color:#fff;text-shadow:0 1px 2px #000,0 0 2px #000">这盘棋，从你进门那刻起就是我在下</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================================================ 06 后期 -->
+  <section id="m06">
+    <div class="body with-insp" style="height:100vh">
+
+      <nav class="nav">
+        <div class="nav-sec">
+          <h6>后期</h6>
+          <div class="tree">
+            <div class="tree-row"><span class="no">·</span><span class="ttl">快速合成</span></div>
+            <div class="tree-row on"><span class="no">·</span><span class="ttl">时间线精剪</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">导出</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">版本对比</span></div>
+          </div>
+        </div>
+        <div class="nav-sec">
+          <h6>素材</h6>
+          <div class="tree">
+            <div class="tree-row"><span class="no">·</span><span class="ttl">片段</span><span class="n">142</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">音轨</span><span class="n">38</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">字幕</span><span class="n">38</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">贴图</span><span class="n">6</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">片头片尾</span><span class="n">2</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">特效</span><span class="n">11</span></div>
+          </div>
+        </div>
+        <div class="grow"></div>
+        <div class="nav-sec" style="border-top:1px solid var(--line)">
+          <div class="tiny dim" style="padding:0 8px">时间线缩放 <span class="mono">100%</span></div>
+          <div class="meter" style="margin:7px 8px 0"><i style="width:52%"></i></div>
+        </div>
+      </nav>
+
+      <div class="stage">
+        <div class="stage-head">
+          <h1>时间线 · 第 1 集</h1>
+          <span class="sub">92.4s · 5 轨 · 12 场</span>
+          <div class="grow"></div>
+          <div class="seg"><button>快速合成</button><button class="on">精剪</button></div>
+          <button class="btn sm">预览质量 ▾</button>
+          <button class="btn sm">版本对比</button>
+          <button class="btn sm solid">导出</button>
+        </div>
+        <div class="stage-body" style="display:flex;flex-direction:column">
+
+          <div style="display:grid;grid-template-columns:1fr 210px;gap:1px;background:var(--line)">
+            <div style="background:#0d0b09;aspect-ratio:16/5.4;position:relative;display:grid;place-items:center">
+              <span class="mono tiny" style="color:#4a4038">柴房 · 镜 14 · 00:01:12:08</span>
+              <div style="position:absolute;left:6%;top:8%;right:6%;bottom:8%;border:1px dashed rgba(239,231,218,.12);border-radius:2px"></div>
+              <div style="position:absolute;bottom:8px;left:10px" class="tag">AI 生成内容标识预览</div>
+            </div>
+            <div style="background:var(--surface);padding:10px 12px;display:flex;flex-direction:column;gap:6px">
+              <span class="tiny dim">逐帧</span>
+              <div class="mono" style="font-size:15px">00:01:12:08</div>
+              <div class="hr" style="margin:4px 0"></div>
+              <div class="row tiny" style="justify-content:space-between"><span class="dim">画幅</span><span class="mono">16:9</span></div>
+              <div class="row tiny" style="justify-content:space-between"><span class="dim">时长</span><span class="mono">92.4s</span></div>
+              <div class="row tiny" style="justify-content:space-between"><span class="dim">帧率</span><span class="mono">25</span></div>
+              <div class="row tiny" style="justify-content:space-between"><span class="dim">标识</span><span style="color:var(--primary)">已开启</span></div>
+              <div class="grow"></div>
+              <button class="btn sm" style="width:100%">安全区</button>
+            </div>
+          </div>
+
+          <div class="tl-zoom" style="padding:7px 14px;border-bottom:1px solid var(--line)">
+            <span>缩放</span>
+            <div class="meter" style="width:120px"><i style="width:52%"></i></div>
+            <span>100%</span>
+            <div class="grow"></div>
+            <span class="dim">磁吸</span><span class="tag pk">开</span>
+            <span class="dim">对齐</span><span class="tag">场 / 台词 / 节拍</span>
+          </div>
+
+          <div class="tl">
+            <div class="tl-ruler" style="margin-left:76px">
+              <span style="left:0%">0s</span><span style="left:12.5%">10s</span><span style="left:25%">20s</span>
+              <span style="left:50%">40s</span><span style="left:75%">60s</span><span style="left:100%">92s</span>
+            </div>
+
+            <div class="tl-track">
+              <div class="hd">V2 贴图</div>
+              <div class="lane">
+                <div class="tl-clip" style="left:6%;width:9%">片头字</div>
+                <div class="tl-clip" style="left:62%;width:12%">地点条</div>
+              </div>
+            </div>
+
+            <div class="tl-track">
+              <div class="hd">V1 画面</div>
+              <div class="lane">
+                <div class="tl-clip v" style="left:0;width:14%">1-1 镜01-04</div>
+                <div class="tl-clip v" style="left:14%;width:13%">1-2 镜05-09</div>
+                <div class="tl-clip v" style="left:27%;width:8%">转场</div>
+                <div class="tl-clip v on" style="left:35%;width:10%">1-3 镜12</div>
+                <div class="tl-clip v" style="left:45%;width:9%">镜13</div>
+                <div class="tl-clip v" style="left:54%;width:11%">镜14</div>
+                <div class="tl-clip v" style="left:65%;width:12%">镜15-16</div>
+                <div class="tl-clip v" style="left:77%;width:23%">1-4 收尾</div>
+              </div>
+            </div>
+
+            <div class="tl-track">
+              <div class="hd">A1 对白</div>
+              <div class="lane">
+                <div class="tl-clip a" style="left:2%;width:5%">云淮</div>
+                <div class="tl-clip a" style="left:9%;width:4%">门内</div>
+                <div class="tl-clip a" style="left:16%;width:6%">老鸨</div>
+                <div class="tl-clip a" style="left:24%;width:4%">云淮</div>
+                <div class="tl-clip a on" style="left:36%;width:8%">云淮·长句</div>
+                <div class="tl-clip a" style="left:46%;width:6%">姬冰雪</div>
+                <div class="tl-clip a" style="left:55%;width:7%">云淮</div>
+                <div class="tl-clip a" style="left:66%;width:5%">老鸨</div>
+              </div>
+            </div>
+
+            <div class="tl-track">
+              <div class="hd">A2 音乐</div>
+              <div class="lane">
+                <div class="tl-clip a" style="left:0;width:38%">雨夜底噪 · 环境</div>
+                <div class="tl-clip a" style="left:38%;width:44%">对峙 · 低频脉冲</div>
+                <div class="tl-clip a" style="left:82%;width:18%">收束 · 单音</div>
+              </div>
+            </div>
+
+            <div class="tl-track">
+              <div class="hd">A3 音效</div>
+              <div class="lane">
+                <div class="tl-clip a" style="left:18%;width:3%">炭爆</div>
+                <div class="tl-clip a" style="left:41%;width:2%">门轴</div>
+                <div class="tl-clip a" style="left:72%;width:3%">雨骤</div>
+              </div>
+            </div>
+
+            <div class="tl-track">
+              <div class="hd">S 字幕</div>
+              <div class="lane">
+                <div class="tl-clip s" style="left:3%;width:7%">三年了。我回来了。</div>
+                <div class="tl-clip s" style="left:17%;width:8%">热水两文。柴房再两文。</div>
+                <div class="tl-clip s" style="left:37%;width:12%">这盘棋，从你进门那刻起就是我在下。</div>
+                <div class="tl-clip s" style="left:56%;width:9%">跪着进来，不代表跪着出去。</div>
+              </div>
+            </div>
+
+            <div style="position:relative;height:0;margin-left:76px">
+              <div class="tl-play" style="left:57%"></div>
+            </div>
+          </div>
+
+          <div class="row" style="padding:10px 14px;gap:10px;border-top:1px solid var(--line);margin-top:auto">
+            <span class="tag">V1 选中 · 镜 14 · 4.0s</span>
+            <span class="tiny dim">← → 微移 1 帧 · Shift 磁吸对齐 · Del 移出轨道</span>
+            <div class="grow"></div>
+            <span class="tiny dim">9 处转场 · 3 处缺音乐余量</span>
+          </div>
+
+        </div>
+      </div>
+
+      <aside class="insp">
+        <div class="insp-head"><h5>导出</h5><div class="grow"></div><span class="tag">未开始</span></div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">01</span>目的</h4>
+          <div class="row wrap" style="gap:5px">
+            <span class="chip on">直接投稿</span><span class="chip">剪映精剪</span>
+            <span class="chip">专业软件</span><span class="chip">审片小样</span><span class="chip">归档</span>
+          </div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">02</span>参数</h4>
+          <div class="row" style="gap:8px">
+            <div class="field grow"><label>分辨率</label><input class="input num" value="1080×1920"></div>
+            <div class="field grow"><label>帧率</label><input class="input num" value="25"></div>
+          </div>
+          <div class="row" style="gap:8px;margin-top:8px">
+            <div class="field grow"><label>码率</label><input class="input num" value="8 Mbps"></div>
+            <div class="field grow"><label>格式</label><input class="input" value="MP4 / H.264"></div>
+          </div>
+          <div class="row wrap" style="gap:5px;margin-top:9px">
+            <span class="chip on">烧字幕</span><span class="chip on">含标识</span><span class="chip">多语轨</span>
+          </div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">03</span>范围</h4>
+          <div class="seg" style="width:100%"><button class="on" style="flex:1">全集</button><button style="flex:1">指定集</button><button style="flex:1">时间段</button></div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">04</span>标识与版权检查</h4>
+          <div class="check-list">
+            <div class="ci ok"><span class="mk">✓</span><span>显式标识（片内可读）</span><span class="hint">已开启</span></div>
+            <div class="ci ok"><span class="mk">✓</span><span>隐式元数据</span><span class="hint">已写入</span></div>
+            <div class="ci no"><span class="mk">!</span><span>音乐授权凭证</span><span class="hint">缺 1 条</span></div>
+            <div class="ci ok"><span class="mk">✓</span><span>角色形象来源</span><span class="hint">项目内自制</span></div>
+          </div>
+          <p class="tiny" style="margin-top:8px;color:var(--amber);line-height:1.7">「对峙 · 低频脉冲」未登记授权来源，导出前需补一条凭证或替换素材。</p>
+        </div>
+
+        <div class="insp-sec" style="border-bottom:none">
+          <button class="btn solid" style="width:100%" disabled>开始导出</button>
+          <p class="tiny dim" style="margin-top:6px;text-align:center">先补全 1 项授权检查</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================================================ 07 治理 -->
+  <section id="m07">
+    <div class="body with-insp" style="height:100vh">
+
+      <nav class="nav">
+        <div class="nav-sec">
+          <h6>治理</h6>
+          <div class="tree">
+            <div class="tree-row on"><span class="no">·</span><span class="ttl">进度</span><span class="n">34</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">审片</span><span class="n">5</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">版本</span><span class="n">12</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">成本</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">资产与版权</span><span class="n">3</span></div>
+          </div>
+        </div>
+        <div class="nav-sec">
+          <h6>范围</h6>
+          <div class="tree">
+            <div class="tree-row on"><span class="no">·</span><span class="ttl">第 1 集</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">全部集</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">仅阻塞项</span><span class="st fail"></span></div>
+          </div>
+        </div>
+        <div class="grow"></div>
+        <div class="nav-sec" style="border-top:1px solid var(--line)">
+          <div class="tiny dim" style="padding:0 8px;line-height:1.9">
+            单人模式 · 无登录<br>
+            版本与成本完整可用
+          </div>
+        </div>
+      </nav>
+
+      <div class="stage">
+        <div class="stage-head">
+          <h1>第 1 集 · 进度</h1>
+          <span class="sub">12 场 · 34 镜 · 完成 24</span>
+          <div class="grow"></div>
+          <div class="seg"><button class="on">看板</button><button>列表</button></div>
+          <button class="btn sm">创建快照</button>
+        </div>
+        <div class="stage-body">
+          <div class="pad" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px">
+
+            <div class="card" style="padding:12px">
+              <div class="row"><span class="tiny dim">已就绪</span><div class="grow"></div><span class="mono" style="color:var(--primary)">24</span></div>
+              <div class="meter" style="margin-top:8px"><i style="width:71%"></i></div>
+              <div class="tiny dim" style="margin-top:6px">占本集 71%</div>
+            </div>
+            <div class="card" style="padding:12px">
+              <div class="row"><span class="tiny dim">待确认</span><div class="grow"></div><span class="mono" style="color:var(--amber)">5</span></div>
+              <div class="meter amber" style="margin-top:8px"><i style="width:15%"></i></div>
+              <div class="tiny dim" style="margin-top:6px">集中在场 1-3</div>
+            </div>
+            <div class="card" style="padding:12px">
+              <div class="row"><span class="tiny dim">阻塞</span><div class="grow"></div><span class="mono" style="color:var(--rose)">3</span></div>
+              <div class="meter rose" style="margin-top:8px"><i style="width:9%"></i></div>
+              <div class="tiny dim" style="margin-top:6px">显存 2 · 授权 1</div>
+            </div>
+            <div class="card" style="padding:12px">
+              <div class="row"><span class="tiny dim">本集成本</span><div class="grow"></div><span class="mono">￥28.60</span></div>
+              <div class="meter" style="margin-top:8px"><i style="width:38%"></i></div>
+              <div class="tiny dim" style="margin-top:6px">预算 ￥75 · 余 ￥46.40</div>
+            </div>
+
+          </div>
+
+          <div class="pad" style="padding-top:0;display:grid;grid-template-columns:1.4fr 1fr;gap:12px">
+            <div class="card" style="padding:0;overflow:hidden">
+              <div class="row" style="padding:11px 14px;border-bottom:1px solid var(--line)">
+                <b style="font-size:12.5px">阻塞与待处理</b>
+                <div class="grow"></div>
+                <span class="tag err">3 阻塞</span>
+              </div>
+              <div class="check-list">
+                <div class="ci no"><span class="mk">!</span><span>1-1 镜 03 · 显存不足（11.2 / 12 GB）</span><span class="hint">04 生成</span></div>
+                <div class="ci no"><span class="mk">!</span><span>1-3 镜 18 · 同一镜头失败 3 次</span><span class="hint">换模型</span></div>
+                <div class="ci no"><span class="mk">!</span><span>配乐「低频脉冲」授权凭证缺失</span><span class="hint">06 导出</span></div>
+                <div class="ci"><span class="mk" style="color:var(--amber)">·</span><span>1-3 场台词超镜头 0.2s</span><span class="hint">05 音频</span></div>
+                <div class="ci"><span class="mk" style="color:var(--amber)">·</span><span>老鸨音色未指定</span><span class="hint">05 音频</span></div>
+              </div>
+            </div>
+
+            <div class="card" style="padding:0;overflow:hidden">
+              <div class="row" style="padding:11px 14px;border-bottom:1px solid var(--line)">
+                <b style="font-size:12.5px">待我审核</b>
+                <div class="grow"></div>
+                <span class="tag warn">2 条</span>
+              </div>
+              <div style="padding:12px 14px" class="stack">
+                <div class="row" style="align-items:flex-start">
+                  <span class="tag warn">镜 14</span>
+                  <div style="flex:1">
+                    <div class="tiny">相似度 0.71，低于阈值 0.75。建议重生成或手动改用相邻帧。</div>
+                    <div class="row" style="margin-top:6px;gap:4px">
+                      <button class="btn sm">查看对比</button><button class="btn sm ghost">返回修改</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="hr" style="margin:2px 0"></div>
+                <div class="row" style="align-items:flex-start">
+                  <span class="tag warn">镜 09</span>
+                  <div style="flex:1">
+                    <div class="tiny">时长 2.1s，短于分镜要求 3.4s。可延长或调整剪辑点。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pad" style="padding-top:0">
+            <div class="card" style="padding:0;overflow:hidden">
+              <div class="row" style="padding:11px 14px;border-bottom:1px solid var(--line)">
+                <b style="font-size:12.5px">版本树</b>
+                <div class="grow"></div>
+                <span class="tiny dim">每次快照记录范围 · 摘要 · 时间 · 关联批注</span>
+              </div>
+              <div class="vtree" style="padding:8px">
+                <div class="node now"><span class="mono" style="color:var(--primary)">●</span><span class="v">v12</span><span class="d">第 2 集结尾钩子调整 <span class="tag pk">当前</span></span><span class="t">今天 15:02</span></div>
+                <div class="stem"></div>
+                <div class="node"><span class="mono dim">○</span><span class="v">v11</span><span class="d">调整第 2 集结尾钩子</span><span class="t">昨天 21:40</span></div>
+                <div class="node"><span class="mono dim">○</span><span class="v">v10</span><span class="d">第 1 集时间线定稿</span><span class="t">昨天 18:12</span></div>
+                <div class="node"><span class="mono dim">○</span><span class="v">v9</span><span class="d">云淮新增夜行衣造型</span><span class="t">12-01 16:30</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="insp">
+        <div class="insp-head"><h5>成本台账</h5><div class="grow"></div><span class="tag">单人</span></div>
+
+        <div class="insp-sec">
+          <div class="row" style="gap:14px;align-items:flex-end">
+            <div>
+              <div class="tiny dim">本月已耗</div>
+              <div class="mono" style="font-size:22px">￥86.40</div>
+            </div>
+            <div class="grow"></div>
+            <div class="tiny dim" style="text-align:right">预算<br><span class="mono" style="font-size:12px;color:var(--ink-2)">￥300</span></div>
+          </div>
+          <div class="meter" style="margin-top:10px"><i style="width:29%"></i></div>
+          <div class="row tiny dim" style="margin-top:6px;justify-content:space-between"><span>29%</span><span>余 ￥213.60</span></div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">01</span>按维度</h4>
+          <div class="row tiny" style="justify-content:space-between"><span class="dim">视频生成</span><span class="mono">￥61.20</span></div>
+          <div class="meter" style="margin:4px 0 8px"><i style="width:71%"></i></div>
+          <div class="row tiny" style="justify-content:space-between"><span class="dim">配音与译制</span><span class="mono">￥14.80</span></div>
+          <div class="meter" style="margin:4px 0 8px"><i style="width:17%"></i></div>
+          <div class="row tiny" style="justify-content:space-between"><span class="dim">参考图</span><span class="mono">￥8.60</span></div>
+          <div class="meter" style="margin:4px 0 8px"><i style="width:10%"></i></div>
+          <div class="row tiny" style="justify-content:space-between"><span class="dim">失败消耗</span><span class="mono" style="color:var(--rose)">￥1.80</span></div>
+          <div class="meter rose" style="margin:4px 0"><i style="width:2%"></i></div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">02</span>模型成本排名</h4>
+          <div class="stack" style="gap:6px">
+            <div class="row tiny"><span class="mono" style="width:14px">1</span><span>Seedance 1.5</span><div class="grow"></div><span class="mono">￥32.40</span></div>
+            <div class="row tiny"><span class="mono" style="width:14px">2</span><span>WAN 2.2（本地）</span><div class="grow"></div><span class="mono">￥18.20</span></div>
+            <div class="row tiny"><span class="mono" style="width:14px">3</span><span>配音 · 在线</span><div class="grow"></div><span class="mono">￥14.80</span></div>
+          </div>
+        </div>
+
+        <div class="insp-sec" style="border-bottom:none">
+          <h4><span class="idx">03</span>版权台账</h4>
+          <div class="check-list">
+            <div class="ci ok"><span class="mk">✓</span><span>角色形象</span><span class="hint">自制</span></div>
+            <div class="ci no"><span class="mk">!</span><span>配乐授权</span><span class="hint">12-31 到期</span></div>
+            <div class="ci ok"><span class="mk">✓</span><span>字体</span><span class="hint">OFL</span></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================================================ 08 发布 -->
+  <section id="m08">
+    <div class="body with-insp" style="height:100vh">
+
+      <nav class="nav">
+        <div class="nav-sec">
+          <h6>分发</h6>
+          <div class="tree">
+            <div class="tree-row on"><span class="no">·</span><span class="ttl">发布中心</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">出海批量</span><span class="tag warn">3 语</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">数据回收</span></div>
+          </div>
+        </div>
+        <div class="nav-sec">
+          <h6>生态</h6>
+          <div class="tree">
+            <div class="tree-row"><span class="no">·</span><span class="ttl">技能</span><span class="n">4</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">模板</span><span class="n">7</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">供应商</span><span class="n">3</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">接口</span></div>
+            <div class="tree-row"><span class="no">·</span><span class="ttl">工具</span></div>
+          </div>
+        </div>
+        <div class="grow"></div>
+        <div class="nav-sec" style="border-top:1px solid var(--line)">
+          <div class="tiny dim" style="padding:0 8px;line-height:1.8">
+            未接入平台默认<br>只导出「平台包」，不代发
+          </div>
+        </div>
+      </nav>
+
+      <div class="stage">
+        <div class="stage-head">
+          <h1>发布 · 第 1 集</h1>
+          <span class="sub">成片 v3 · 92.4s · 1080×1920</span>
+          <div class="grow"></div>
+          <button class="btn sm">保存为草稿</button>
+          <button class="btn sm solid" disabled>立即发布</button>
+        </div>
+        <div class="stage-body">
+
+          <div class="pad" style="border-bottom:1px solid var(--line)">
+            <div class="tiny dim" style="margin-bottom:8px">目标平台</div>
+            <div class="plat">
+              <div class="p on"><i></i>抖音</div>
+              <div class="p on"><i></i>视频号</div>
+              <div class="p"><i class="no"></i>快手 · 未接入</div>
+              <div class="p"><i class="no"></i>TikTok · 未接入</div>
+              <div class="p"><i class="no"></i>YouTube · 未接入</div>
+            </div>
+          </div>
+
+          <div class="pad" style="display:grid;grid-template-columns:1.1fr .9fr;gap:14px">
+
+            <div class="stack" style="gap:10px">
+              <div class="field">
+                <label>标题 · 抖音 18/30 字</label>
+                <input class="input" value="她跪着进门，却让整个客栈跪着送她走">
+              </div>
+              <div class="field">
+                <label>简介</label>
+                <div class="textarea" style="min-height:56px;font-size:12.5px">三年后归来，半块玉佩揭开旧案。第 1 集。</div>
+              </div>
+              <div class="row" style="gap:6px">
+                <span class="chip">短剧</span><span class="chip">古装</span><span class="chip">复仇</span>
+                <span class="chip" style="border-style:dashed">+ 标签</span>
+              </div>
+              <div class="row" style="gap:10px;margin-top:2px">
+                <div style="width:56px;aspect-ratio:9/16;border-radius:3px;background:linear-gradient(160deg,#2b231c,#191410);border:1px solid var(--line);display:grid;place-items:center">
+                  <span class="mono tiny dim">封面</span>
+                </div>
+                <div class="stack" style="gap:4px">
+                  <span class="tiny">封面已选 · 镜 14 帧</span>
+                  <span class="tiny dim">建议加 6 字以内的钩子文案</span>
+                  <button class="btn sm">换一张</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card" style="padding:0;overflow:hidden">
+              <div class="row" style="padding:10px 12px;border-bottom:1px solid var(--line)">
+                <b style="font-size:12px">平台规格检查</b>
+                <div class="grow"></div>
+                <span class="tag err">2 项未过</span>
+              </div>
+              <div class="check-list">
+                <div class="ci ok"><span class="mk">✓</span><span>画幅 9:16</span><span class="hint">1080×1920</span></div>
+                <div class="ci ok"><span class="mk">✓</span><span>时长 ≤ 180s</span><span class="hint">92.4s</span></div>
+                <div class="ci ok"><span class="mk">✓</span><span>文件大小 ≤ 4GB</span><span class="hint">86 MB</span></div>
+                <div class="ci ok"><span class="mk">✓</span><span>码率 ≥ 6 Mbps</span><span class="hint">8 Mbps</span></div>
+                <div class="ci ok"><span class="mk">✓</span><span>AI 标识</span><span class="hint">片内 + 元数据</span></div>
+                <div class="ci no"><span class="mk">!</span><span>标题字数 ≤ 30</span><span class="hint">18 字 · 通过</span></div>
+                <div class="ci no"><span class="mk">!</span><span>音乐授权凭证</span><span class="hint">缺 1 条</span></div>
+              </div>
+              <div style="padding:10px 12px;border-top:1px solid var(--line)">
+                <p class="tiny" style="color:var(--amber);line-height:1.7">「立即发布」被 1 项阻断：配乐授权。可先「仅导出平台包」自行上传。</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="pad" style="padding-top:0">
+            <div class="card" style="padding:0;overflow:hidden">
+              <div class="row" style="padding:10px 14px;border-bottom:1px solid var(--line)">
+                <b style="font-size:12.5px">发布记录</b>
+                <div class="grow"></div>
+                <span class="tiny dim">3 条</span>
+              </div>
+              <table class="tbl">
+                <thead><tr><th style="width:70px">平台</th><th style="width:90px">账号</th><th style="width:130px">时间</th><th style="width:80px">状态</th><th>链接 / 失败原因</th><th style="width:80px">数据</th></tr></thead>
+                <tbody>
+                  <tr><td>抖音</td><td class="thin">半日闲剧场</td><td class="mono">12-02 20:10</td><td><span class="st ready">已发布</span></td><td class="thin">douyin.com/video/73…</td><td class="mono">12.4w 播</td></tr>
+                  <tr><td>视频号</td><td class="thin">半日闲</td><td class="mono">12-02 20:12</td><td><span class="st ready">已发布</span></td><td class="thin">channels.weixin…</td><td class="mono">3.1w 播</td></tr>
+                  <tr><td>抖音</td><td class="thin">半日闲剧场</td><td class="mono">12-01 19:02</td><td><span class="st fail">失败</span></td><td class="thin" style="color:#e08a78">凭据过期，需重新授权</td><td class="thin">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <aside class="insp">
+        <div class="insp-head"><h5>出海批量</h5><div class="grow"></div><span class="tag">3 语种</span></div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">01</span>源版本</h4>
+          <div class="row tiny" style="justify-content:space-between"><span class="dim">成片</span><span class="mono">v3 · 92.4s</span></div>
+          <div class="row tiny" style="justify-content:space-between;margin-top:5px"><span class="dim">字幕</span><span>中文（已烧）</span></div>
+          <div class="row tiny" style="justify-content:space-between;margin-top:5px"><span class="dim">配音</span><span>中文原声</span></div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">02</span>目标语种</h4>
+          <div class="stack" style="gap:7px">
+            <div class="row"><span class="tiny" style="width:58px">英语</span><span class="tag pk">口型已适配</span><div class="grow"></div><span class="mono tiny">+2.1%</span></div>
+            <div class="row"><span class="tiny" style="width:58px">西班牙语</span><span class="tag warn">口型未做</span><div class="grow"></div><span class="mono tiny" style="color:var(--amber)">+6.2%</span></div>
+            <div class="row"><span class="tiny" style="width:58px">阿拉伯语</span><span class="tag">排队中</span><div class="grow"></div><span class="mono tiny">—</span></div>
+          </div>
+        </div>
+
+        <div class="insp-sec">
+          <h4><span class="idx">03</span>差异预览</h4>
+          <div class="stack" style="gap:6px">
+            <div class="row tiny"><span class="dim">时长变化</span><span class="grow"></span><span style="color:var(--amber)">ES 最长 +5.7s</span></div>
+            <div class="row tiny"><span class="dim">字幕长度</span><span class="grow"></span><span>2 条超宽</span></div>
+            <div class="row tiny"><span class="dim">画幅预设</span><span class="grow"></span><span>按平台自动</span></div>
+          </div>
+          <div class="hr"></div>
+          <p class="tiny dim" style="line-height:1.75">每语种输出一个完整包：成片、字幕、配音轨、封面、发布文案。可单独重试。</p>
+        </div>
+
+        <div class="insp-sec" style="border-bottom:none">
+          <button class="btn solid" style="width:100%">生成 3 个语种包 <span class="cost">￥18.60</span></button>
+          <div class="row tiny dim" style="margin-top:8px;justify-content:center;gap:4px">
+            <span>需 3 项人工校对</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</div>
+<script>
+/* 滚动切屏时同步顶部阶段条高亮（跨文件锚点只高亮本页的） */
+(function () {
+  const secs = Array.from(document.querySelectorAll("section[id]"));
+  const links = Array.from(document.querySelectorAll(".phase a"));
+  const io = new IntersectionObserver((es) => {
+    es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      links.forEach((a) => {
+        const h = a.getAttribute("href") || "";
+        a.classList.toggle("on", h === "#" + e.target.id || h.endsWith("#" + e.target.id));
+      });
+    });
+  }, { threshold: 0.55 });
+  secs.forEach((s) => io.observe(s));
+})();
+</script>
+</body>
+</html>

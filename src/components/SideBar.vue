@@ -42,6 +42,7 @@ const groups = computed(() => {
     {
       name: '主导航', items: [
         { icon: '🏠', label: '首页', path: '/' },
+        { icon: '◧', label: '新版工作台', path: '/v2' },
         { icon: '🎬', label: '项目中心', path: '/projects', action: goProjectCenter },
         { icon: '📝', label: '推理监控', path: '/tasks' },
         { icon: '📦', label: '批量生图', path: '/batch-t2i' },

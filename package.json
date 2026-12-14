@@ -14,7 +14,8 @@
     "test:e2e:wifi": "node tests/verify_wifi_console.mjs",
     "test:py": "node scripts/run_py_tests.mjs",
     "test:py:unit": "node scripts/run_py_tests.mjs unit",
-    "test:py:server": "node scripts/run_py_tests.mjs server"
+    "test:py:server": "node scripts/run_py_tests.mjs server",
+    "e2e:blackbox": "node e2e/blackbox.mjs"
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",

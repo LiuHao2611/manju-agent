@@ -109,6 +109,24 @@ ERROR_CODES = {
     "FACE_NO_IMAGE":           (20013, 400, "缺少人脸参考图"),
     "FACE_STORE_FAILED":       (40014, 500, "人脸向量提取成功但落库失败"),
     "ASSET_NOT_FOUND":         (40405, 404, "资产不存在"),
+    # 02 资产 v2（SPEC-DEV-002）：40428/40429 原为空号，不与 40430/40431（记忆块/笔记）冲突
+    "LOOK_NOT_FOUND":          (40428, 404, "造型不存在"),
+    "SUB_ITEM_NOT_FOUND":      (40429, 404, "这个设定项不存在"),
+    # C1/C3 场景空间（SPEC-DEV-002）：40428/40429 已用，40433 起
+    "LAYOUT_NOT_FOUND":        (40433, 404, "场景布局不存在"),
+    "MARK_NOT_FOUND":          (40434, 404, "这个站位标记不存在"),
+    "SPOT_NOT_FOUND":          (40435, 404, "这个机位不存在"),
+    "IMMUTABLE_MARK":          (20058, 422, "固定元素不能删除，只能改位置"),
+    # 04 生成中心（SPEC-DEV-004）
+    "INVALID_STATE":           (20009, 409, "当前状态不允许这个操作"),
+    "GEN_TASK_NOT_FOUND":      (40436, 404, "生成任务不存在"),
+    # 05 音频（SPEC-DEV-005）
+    "DUB_NOT_FOUND":           (40437, 404, "配音条目不存在"),
+    "TRACK_NOT_FOUND":         (40438, 404, "音轨不存在"),
+    "NO_ADOPTED_TRACK":        (20060, 422, "还没有采用的音轨，不能确认"),
+    # 06 导出（SPEC-DEV-006）
+    "EXPORT_NOT_FOUND":        (40439, 404, "导出任务不存在"),
+    "EXPORT_RENDER_FAILED":    (40061, 500, "渲染失败"),
     "REFERENCE_SET_EMPTY":     (40406, 404, "该角色尚未生成参考图集"),
     "BAD_REF_KIND":            (10003, 400, "非法的参考图类型"),
     "READINESS_PROBE_FAILED":  (40015, 500, "就绪度探测失败"),
@@ -258,6 +276,35 @@ ERROR_CODES = {
     "SHADIAO_CSV_BAD":        (41103, 400, "沙雕模块 CSV 解析失败"),
     "SHADIAO_NOT_FOUND":      (41104, 404, "沙雕模块资源不存在"),
     "SHADIAO_CONFLICT":       (41105, 409, "沙雕模块资源冲突"),
+
+    # ---- SPEC-DEV-001（2026-12-03）剧本与内容策划模块 v2 ----
+    # 编号已对照全表空闲区间（1xxxx 到 50025 无占用），未登记将静默回落 500（红线）。
+    "SCRIPT_NO_SEASON":        (20050, 422, "项目尚无剧集结构"),
+    "SCRIPT_LOCKED":           (20051, 409, "对象已锁定，禁止修改"),
+    "SCRIPT_STRUCTURE_ONLY_V2":(20052, 409, "旧结构项目只读，请新建 v2 项目"),
+    "SCRIPT_VERSION_CONFLICT": (20053, 409, "版本对比目标无效"),
+    "SCRIPT_REORDER_LOCKED":   (20054, 409, "锁定对象不可移动"),
+    "SCRIPT_EPISODE_NOT_FOUND":(40423, 404, "剧集不存在"),
+    "SCRIPT_SCENE_NOT_FOUND":  (40424, 404, "场不存在"),
+    "SCRIPT_LINE_NOT_FOUND":   (40425, 404, "台词不存在"),
+    "SCRIPT_VERSION_NOT_FOUND":(40426, 404, "剧本版本不存在"),
+    # 03 分镜（SPEC-DEV-003）
+    "SCRIPT_SHOT_NOT_FOUND":   (40427, 404, "镜头不存在"),
+    "SCRIPT_IMPORT_BAD_FORMAT":(10027, 400, "仅支持 txt/pdf/docx"),
+    "SCRIPT_IMPORT_PARSE_FAILED": (40035, 500, "文档解析失败"),
+    "SCRIPT_EXPORT_FAILED":    (40036, 500, "剧本导出失败"),
+    "SCRIPT_RESTORE_FAILED":   (40037, 500, "版本回滚失败"),
+    "SCRIPT_OUTLINE_LLM_FAILED":  (50021, 504, "分集大纲生成失败"),
+    "SCRIPT_BIO_LLM_FAILED":      (50022, 504, "人物小传生成失败"),
+    "SCRIPT_EVENTS_LLM_FAILED":   (50023, 504, "事件抽取失败"),
+    "SCRIPT_REVIEW_LLM_FAILED":   (50024, 504, "审稿失败"),
+    "SCRIPT_CHAR_NOT_FOUND":      (40038, 404, "剧本角色不存在"),
+    "SCRIPT_BIO_LOCKED":          (40039, 409, "人物小传已锁定，先解锁再改"),
+    "SCRIPT_REL_NOT_FOUND":       (40040, 404, "人物关系不存在"),
+    "SCRIPT_EVENT_NOT_FOUND":     (40041, 404, "章节事件不存在"),
+    "SCRIPT_EXPAND_LLM_FAILED":   (50025, 504, "单场详写失败"),
+    # 预存遗漏（routers_projects.py:853 使用但未登记，会静默回落 HTTP 500）
+    "EXTRACT_DRAFT_INVALID":      (40042, 400, "提取草稿格式错误"),
 }
 
 

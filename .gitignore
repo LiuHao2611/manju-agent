@@ -77,6 +77,13 @@ Thumbs.db
 # ===== 工作区临时 / 智能体记忆 / 调试探针（绝不入库） =====
 .tmp/
 .workbuddy/
+# 例外：前端设计守卫 skill 与开发守卫是团队共享的强制入口，必须入库
+!.workbuddy/
+.workbuddy/*
+!.workbuddy/skills/
+.workbuddy/skills/*
+!.workbuddy/skills/frontend-design-guard/
+!.workbuddy/skills/manju-dev-guard/
 
 # ===== WorkBuddy 本地版前端（2026-10-18 迁移：7.6GB 静态资源 + 本地 stub 含凭据，绝不入库） =====
 workbuddy_ui/app/

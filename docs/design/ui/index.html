@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>万能短剧 · 界面语言 v1「暗房」</title>
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+<div class="doc">
+
+  <header class="doc-head">
+    <div class="kicker">UI LANGUAGE / v1 · 2026-12-03</div>
+    <h1>暗房</h1>
+    <p>这是片场，不是控制台。创作者在这里看戏、调戏、等显影——不是在读仪表盘。所以界面要像一间关了顶灯的剪辑室：东西都摸得到，光只落在该看的地方。</p>
+    <div class="toc" style="margin-top:18px">
+      <a href="#stance">主张</a>
+      <a href="#reject">三处拒绝</a>
+      <a href="#color">颜色</a>
+      <a href="#type">字体</a>
+      <a href="#layout">版式</a>
+      <a href="#comp">组件</a>
+      <a href="#trend">前沿对账</a>
+      <a href="#index">模块索引</a>
+      <a href="#selfcheck">自检</a>
+    </div>
+  </header>
+
+  <h2 id="stance"><span class="no">01</span>主张</h2>
+  <div class="quote">
+    短剧不是「素材」，是「戏」。所有界面决策只服务一件事：<br>
+    让创作者在任意一层（集 / 场 / 镜 / 帧）都能立刻回答「现在是什么状况，下一步该干什么」。
+  </div>
+  <p style="margin-top:14px">这句话来自游戏 UI 的验收标准，而不是设计理论：<b style="color:var(--ink);font-weight:500">0.5 秒内不看说明就知道现状与下一步</b>。它直接决定了三件事——信息密度必须可切、状态必须靠颜色不用读字、每个空状态必须给出动作。</p>
+
+  <h3>三条由此推导的硬规则</h3>
+  <table class="spec-tbl">
+    <tr><th style="width:170px">规则</th><th>具体做法</th><th style="width:210px">反例（本项目明确禁止）</th></tr>
+    <tr><td><b>控件是仪表，内容是纸</b></td><td>按钮/输入/下拉一律 2px 直角；剧本、台词、通告单用 12px 圆角 + 米白纸面</td><td>全站 8px 圆角卡片，把剧本也做成卡片</td></tr>
+    <tr><td><b>品牌色只做状态，不做装饰</b></td><td>显影青只出现在进度、就绪、选中；页面大面积是暖黑与米白</td><td>青色的装饰线、青色的标题、青色的图标</td></tr>
+    <tr><td><b>每屏只有一个「亮的东西」</b></td><td>同一时刻只允许一个实心米白按钮；其余按钮退为描边或幽灵</td><td>一排三个实心按钮，用户不知道点哪个</td></tr>
+  </table>
+
+  <h2 id="reject"><span class="no">02</span>三处拒绝</h2>
+  <p>设计稿最容易死在「默认审美」上。以下三套是 AI 生成界面最常滑进去的坑，本项目逐个拒绝，并给出替代方案。</p>
+
+  <table class="spec-tbl">
+    <tr><th style="width:150px">被拒绝的默认</th><th>为什么拒绝</th><th style="width:250px">替代</th></tr>
+    <tr>
+      <td><b>IDE 灰</b><br><span class="tiny dim">#1e1e1e 底 + #d4d4d4 字 + 蓝色高亮</span></td>
+      <td>它是「写代码」的视觉方言。用在创作工具上，创作者会下意识觉得自己在配置软件，而不是在拍戏。冷灰还会让肤色缩略图发脏。</td>
+      <td>暖黑五级表面（#12100E → #2A231E）+ 米白墨（#EFE7DA）。缩略图旁不偏色，久看不刺眼。</td>
+    </tr>
+    <tr>
+      <td><b>SaaS 卡片套</b><br><span class="tiny dim">每块内容一张白/深卡，圆角阴影，图标在左标题在右</span></td>
+      <td>卡片是「并列信息」的容器。但剧本、分镜、时间线是<b>嵌套与连续</b>的结构，套卡片会把层级压平，用户失去「我在第几集第几场」的空间感。</td>
+      <td>树 + 舞台 + 检查器三区；只有真正并列的对象（资产、模型、镜头格）才用卡片。</td>
+    </tr>
+    <tr>
+      <td><b>发光赛博</b><br><span class="tiny dim">近黑 + 荧光青绿描边 + 全局 glow</span></td>
+      <td>所有元素都发光 = 没有重点。且长时间盯发光边缘会视觉疲劳，与「一天看八小时素材」的真实工况冲突。</td>
+      <td>发光只保留一处：正在生成的队列行有 1.6s 呼吸点。其余靠明度差与 1px 线分层。</td>
+    </tr>
+  </table>
+
+  <h2 id="color"><span class="no">03</span>颜色</h2>
+  <p>六组表面 + 四组墨 + 五个语义色。语义色全部带 12% 透明底（<code>-soft</code>），用于标签与状态块，避免实心色块抢走画面。</p>
+
+  <h3>表面（暖黑五级，靠明度分层）</h3>
+  <div class="swatch-row">
+    <div class="swatch"><div class="fill" style="background:#12100e"></div><div class="lab"><b>void</b><span>#12100E · 舞台底</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#191512"></div><div class="lab"><b>surface</b><span>#191512 · 导航/顶栏</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#201b17"></div><div class="lab"><b>panel</b><span>#201B17 · 卡/行悬停</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#2a231e"></div><div class="lab"><b>raise</b><span>#2A231E · 选中/浮起</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#342b25"></div><div class="lab"><b>line</b><span>#342B25 · 分隔</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#4a3e35"></div><div class="lab"><b>line-2</b><span>#4A3E35 · 强分隔</span></div></div>
+  </div>
+
+  <h3 style="margin-top:22px">墨（米白四级）</h3>
+  <div class="swatch-row">
+    <div class="swatch"><div class="fill" style="background:#efe7da"></div><div class="lab"><b>ink</b><span>#EFE7DA · 主文字</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#b3a697"></div><div class="lab"><b>ink-2</b><span>#B3A697 · 次级/正文</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#7a6e61"></div><div class="lab"><b>ink-3</b><span>#7A6E61 · 说明</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#574c42"></div><div class="lab"><b>ink-4</b><span>#574C42 · 标签/极弱</span></div></div>
+  </div>
+
+  <h3 style="margin-top:22px">语义（只做状态）</h3>
+  <div class="swatch-row">
+    <div class="swatch"><div class="fill" style="background:#6fa69c"></div><div class="lab"><b>primary · 显影青</b><span>#6FA69C · 就绪/进度/选中</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#c8923e"></div><div class="lab"><b>amber · 安全灯</b><span>#C8923E · 成本/待办/警示</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#d9543f"></div><div class="lab"><b>rose · 朱砂</b><span>#D9543F · 失败/删除/冲突</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#f4ede0"></div><div class="lab"><b>paper · 纸</b><span>#F4EDE0 · 内容区</span></div></div>
+    <div class="swatch"><div class="fill" style="background:#8fa8c8"></div><div class="lab"><b>run · 运行时</b><span>#8FA8C8 · 生成中</span></div></div>
+  </div>
+
+  <table class="spec-tbl" style="margin-top:18px">
+    <tr><th style="width:120px">用途</th><th>取值</th><th>禁止</th></tr>
+    <tr><td>正文对比</td><td class="m">ink 于 void = 13.4:1；ink-2 于 panel = 7.1:1</td><td>用 ink-3 写正文（仅 4.2:1，长读疲劳）</td></tr>
+    <tr><td>状态色</td><td class="m">左边缘 3px 色带，不占文字位</td><td>用整行底色表达状态（会与选中态冲突）</td></tr>
+    <tr><td>成本数字</td><td class="m">amber + mono，仅在「会花钱」的按钮与卡片</td><td>把 amber 当第二品牌色到处点缀</td></tr>
+  </table>
+
+  <h2 id="type"><span class="no">04</span>字体：三个角色，不是三套风格</h2>
+  <p>只用一个字族会丢掉「纸 vs 屏」的关键区分；用三个字族各自长一副表情才是灾难。这里的分工是<b style="color:var(--ink);font-weight:500">按信息性质</b>分的：界面读操作，内容读文字，数据读数字。</p>
+
+  <div class="type-sample">
+    <div class="row-t"><span class="k">UI / 操作</span><span class="v" style="font-family:var(--f-ui);font-size:14px">第 2 集 · 场 3 · 镜 12 ｜ 重新生成 ｜ 参考图完整度 4/6</span></div>
+    <div class="row-t"><span class="k">READ / 内容</span><span class="v" style="font-family:var(--f-read);font-size:15px">姬冰雪：你以为你赢了？这盘棋，从你进门那刻起就是我在下。</span></div>
+    <div class="row-t"><span class="k">MONO / 数据</span><span class="v" style="font-family:var(--f-mono);font-size:12.5px">00:02:14:08 · ￥3.72 · seed 884213 · 0.62</span></div>
+  </div>
+
+  <table class="spec-tbl" style="margin-top:16px">
+    <tr><th style="width:96px">角色</th><th style="width:250px">字族</th><th>用途与理由</th></tr>
+    <tr><td><b>界面</b></td><td class="m">Inter Tight<br>HarmonyOS Sans SC</td><td>所有按钮、标签、导航、表头。Inter 为屏幕优化、x 高度大；中文回退鸿蒙黑体（可商用、几何中性）。<b>字重只用 400/500/600</b>——不引入 300，暗底细字会发灰。</td></tr>
+    <tr><td><b>内容</b></td><td class="m">Noto Serif SC</td><td>剧本正文、台词、批注、通告单。宋体在纸色底上自带「这是戏」的暗示，且与黑体界面形成明确的前后台关系。仅用于<b>纸面区域</b>，不用于任何控件。</td></tr>
+    <tr><td><b>数据</b></td><td class="m">IBM Plex Mono</td><td>时间码、帧号、成本、种子、相似度。<b>时间码必须等宽</b>，否则竖排对不齐、扫读时数字会跳。</td></tr>
+  </table>
+
+  <h3>字号与行高</h3>
+  <table class="spec-tbl">
+    <tr><th style="width:120px">层级</th><th style="width:130px">字号 / 行高</th><th>使用场景</th></tr>
+    <tr><td>页面标题</td><td class="m">14 / 20 · 600</td><td>舞台头，全站统一，不做过大的 H1（工具不是官网）</td></tr>
+    <tr><td>区块标题</td><td class="m">11 / 16 · 600 · 0.08em</td><td>检查器分区，全大写或全中文短词</td></tr>
+    <tr><td>正文/UI</td><td class="m">12 / 18</td><td>表格、列表、表单</td></tr>
+    <tr><td>剧本正文</td><td class="m">13.5 / 26 · Noto Serif</td><td>行高 1.9，行宽 ≤ 62 字符</td></tr>
+    <tr><td>台词（纸面）</td><td class="m">13.5 / 25</td><td>角色名 10.5 / 600，独立列宽 74px</td></tr>
+    <tr><td>标签/脚注</td><td class="m">10 / 14 · 0.08em</td><td>uppercase 仅用于英文；中文不加字距</td></tr>
+  </table>
+
+  <h2 id="layout"><span class="no">05</span>版式</h2>
+  <p>三区结构在 8 个模块里保持不变，只换「舞台」里的东西。这样用户学一次布局，就能在剧本、分镜、配音、后期之间无迁移成本地切换。</p>
+
+  <pre style="font-family:var(--f-mono);font-size:10.5px;line-height:1.65;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px;overflow:auto">
+┌──────────────────────────────────────────────────────────────────────────┐
+│ 46  品牌 · 面包屑（项目 / 集 / 场）        阶段条   ⌘K 命令条   成本 · 队列 │
+├──────────┬───────────────────────────────────────────────┬───────────────┤
+│ 236      │ 舞台                                            │ 336           │
+│          │ ┌───────────────────────────────────────────┐ │ 检查器         │
+│ 结构树    │ │ 舞台头：标题 · 计数 · 视图切换 · 主操作      │ │               │
+│ 集/场/镜  │ ├───────────────────────────────────────────┤ │ 分区 1        │
+│          │ │                                           │ │ 分区 2        │
+│ 资产      │ │   内容（纸 / 表 / 宫格 / 时间线 / 3D）      │ │ 分区 3        │
+│          │ │                                           │ │               │
+│ 治理      │ └───────────────────────────────────────────┘ │ 底部固定操作   │
+└──────────┴───────────────────────────────────────────────┴───────────────┘
+   ^ 可折叠至 58（只留图标）        ^ 唯一弹性区              ^ 可整栏收起
+  </pre>
+
+  <table class="spec-tbl" style="margin-top:16px">
+    <tr><th style="width:150px">规则</th><th>说明</th></tr>
+    <tr><td>舞台永远弹性</td><td>左导航与右检查器定宽，中间吃满剩余。窗口 ≤1280 时检查器自动收起为抽屉（<b>不缩窄</b>，窄检查器无法读数）。</td></tr>
+    <tr><td>顶部只有一条</td><td>不再叠第二层工具条。视图切换放进舞台头，与内容同高，避免「头重脚轻」。</td></tr>
+    <tr><td>密度可切</td><td>表格行高 28（紧凑）/ 36（舒适），全局一个开关；默认紧凑，因为审片时一屏要多看 8 行。</td></tr>
+    <tr><td>滚动只在舞台</td><td>左树与右检查器各自内部滚动，页面本身不滚。滚动条出现时不改变内容宽度（<code>scrollbar-gutter: stable</code>）。</td></tr>
+  </table>
+
+  <h2 id="comp"><span class="no">06</span>组件：五态是底线</h2>
+  <p>AI 生成的界面最常见的缺陷不是丑，是<b style="color:var(--ink);font-weight:500">只画了 Normal 态</b>。下面每个控件都必须在实现时补齐 5 态，缺一即视为未完成。</p>
+
+  <h3>按钮</h3>
+  <div class="row wrap" style="gap:10px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:8px">
+    <button class="btn solid">提交生成 <span class="cost">￥4.20</span></button>
+    <button class="btn">重新生成</button>
+    <button class="btn primary">确认采用</button>
+    <button class="btn ghost">跳过</button>
+    <button class="btn danger">清空档案</button>
+    <button class="btn is-off">提交生成</button>
+  </div>
+  <table class="spec-tbl" style="margin-top:12px">
+    <tr><th style="width:100px">态</th><th>表现</th><th style="width:200px">语义</th></tr>
+    <tr><td>Normal</td><td>描边 + panel 底</td><td>可执行的次要动作</td></tr>
+    <tr><td>Hover</td><td>底升一级（panel→raise）、文字转 ink、边框提到 ink-4</td><td>120ms，不做位移与缩放</td></tr>
+    <tr><td>Pressed</td><td>下移 0.5px，无阴影</td><td>物理反馈，克制</td></tr>
+    <tr><td>Disabled</td><td>opacity .38，指针事件关闭</td><td>必须同时给 title 说明缺什么（如「设定少于 10 字」）</td></tr>
+    <tr><td>Focus</td><td>2px 显影青外描边，offset 1px</td><td>键盘可达，全站统一</td></tr>
+  </table>
+
+  <h3 style="margin-top:22px">状态语言</h3>
+  <div class="row wrap" style="gap:16px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px">
+    <span class="st">草稿</span>
+    <span class="st review">待确认</span>
+    <span class="st ready">就绪</span>
+    <span class="st run">生成中</span>
+    <span class="st fail">失败</span>
+    <span class="st lock">已锁定</span>
+  </div>
+  <p style="margin-top:10px">六个状态覆盖全平台 171 项功能里所有对象（集、场、镜、资产、造型、任务、版本、语种）。实现时<b>只允许</b>用这六个词与六个色，新增状态必须回到本页登记。</p>
+
+  <h2 id="trend"><span class="no">07</span>前沿性对账</h2>
+  <p>下面每条都来自 2026 年一线产品与研究的实际做法（Krea 的设计系统、NN/g《State of UX 2026》、LTX Studio 的制片工作台、Premiere/Resolve 的时间线惯例），并标注在本项目怎么落地、哪条<b style="color:var(--ink);font-weight:500">明确不采纳</b>。</p>
+
+  <table class="spec-tbl">
+    <tr><th style="width:190px">趋势</th><th style="width:66px">采纳</th><th>本项目落地方式</th></tr>
+    <tr><td><b>Calm UI / 认知清晰优先</b></td><td class="m" style="color:var(--primary)">采纳</td><td>每屏只保留一个实心主操作；装饰性插画与渐变全部移除；空状态只给「下一步」不给配图。</td></tr>
+    <tr><td><b>Dark-First 分层表面</b></td><td class="m" style="color:var(--primary)">采纳</td><td>五级暖黑靠明度分层，不用投影堆叠；彩色底一律 12% 透明，不做实心色块。</td></tr>
+    <tr><td><b>反转强调（主按钮用中性色）</b></td><td class="m" style="color:var(--primary)">采纳</td><td>主按钮 = 米白实心 + 暖黑字；品牌青让给状态。这是 Krea 的核心手法，但换成米白以贴合「纸」的隐喻。</td></tr>
+    <tr><td><b>二元形状语言</b></td><td class="m" style="color:var(--primary)">采纳</td><td>控件 2px / 内容 12px，没有 4/6/8 中间值。仪表与纸张的区分靠一个数字就能记住。</td></tr>
+    <tr><td><b>意图画布 / 提案卡</b></td><td class="m" style="color:var(--primary)">采纳</td><td>04 模块的「配方确认卡」：范围、模型、参考、成本、质检五格并排，确认后才允许调用。对应「所有模型调用必须用户显式触发」的项目红线。</td></tr>
+    <tr><td><b>渐进披露 / 密度自适应</b></td><td class="m" style="color:var(--primary)">采纳</td><td>检查器默认只显示 5 个关键字段，「全部参数」折叠；表格密度可切。新手看到决策项，老手展开全部。</td></tr>
+    <tr><td><b>时间线 DOM + 比例尺 + 磁吸</b></td><td class="m" style="color:var(--primary)">采纳</td><td>06 用百分比定位 + CSS 变量 zoom（改一个变量而非重算 N 个 clip）；磁吸容差换算成时间单位；提供键盘移动替代拖拽。</td></tr>
+    <tr><td><b>置信度可视化</b></td><td class="m" style="color:var(--primary)">采纳</td><td>相似度、一次可用率、质检结论用环形/条形 + 数字，不用「高/中/低」形容词。</td></tr>
+    <tr><td><b>Liquid Glass / 毛玻璃</b></td><td class="m" style="color:var(--amber)">克制</td><td>仅用于 3D 导演台的浮层 HUD 与命令面板；正文与表格区禁用（降可读性）。</td></tr>
+    <tr><td><b>Bento 网格</b></td><td class="m" style="color:var(--amber)">克制</td><td>只用于 04 模型市场与 07 治理总览这类「真并列」的信息；不用它做工作台骨架。</td></tr>
+    <tr><td><b>Kinetic Typography</b></td><td class="m" style="color:var(--rose)">不采纳</td><td>动字会干扰读台词。字体表达力放在「纸 vs 屏」的字族对比上，不靠动画。</td></tr>
+    <tr><td><b>Neo-Brutalism</b></td><td class="m" style="color:var(--rose)">不采纳</td><td>高对比硬边框在暗色长时工作中会放大视觉噪声，与「一天八小时」的工况冲突。</td></tr>
+    <tr><td><b>重度 3D / 全站空间化</b></td><td class="m" style="color:var(--rose)">不采纳</td><td>3D 只在 03 导演台出现，且必须提供 2D 俯视图降级（无 GPU 也能排机位）。</td></tr>
+  </table>
+
+  <h2 id="index"><span class="no">08</span>模块索引</h2>
+  <p>8 个模块的关键界面已按设计文档第 4 节的信息架构落成可预览稿。每个都标注了该屏的「唯一亮点」与「刻意留白」。</p>
+  <div class="link-grid">
+    <a class="link-card" href="modules-a.html#m01"><span class="n">01 · SCRIPT</span><b>剧本工作台</b><span>树 / 纸面 / 钩子与节奏。台词行内联音色与情绪。</span></a>
+    <a class="link-card" href="modules-a.html#m02"><span class="n">02 · ASSET</span><b>资产中心与角色详情</b><span>造型集是新的第一公民；参考图 6 格完整度一眼可见。</span></a>
+    <a class="link-card" href="modules-a.html#m03"><span class="n">03 · BOARD</span><b>分镜三视图</b><span>表 / 宫格 / 导演台同源切换，预检条常驻。</span></a>
+    <a class="link-card" href="modules-a.html#m04"><span class="n">04 · GEN</span><b>生成中心</b><span>队列按状态分区；提交前强制过配方卡。</span></a>
+    <a class="link-card" href="modules-b.html#m05"><span class="n">05 · AUDIO</span><b>配音表与译制</b><span>台词时长 vs 镜头时长，溢出即三种处置。</span></a>
+    <a class="link-card" href="modules-b.html#m06"><span class="n">06 · POST</span><b>多轨时间线</b><span>V/A/S 五轨，按场分组，转场在轨内标记。</span></a>
+    <a class="link-card" href="modules-b.html#m07"><span class="n">07 · GOVERN</span><b>治理中心</b><span>版本树 + 审片批注锚点 + 成本台账。</span></a>
+    <a class="link-card" href="modules-b.html#m08"><span class="n">08 · SHIP</span><b>发布中心</b><span>平台规格检查先行，缺项不可发布。</span></a>
+  </div>
+
+  <h2 id="selfcheck"><span class="no">09</span>自检：哪里最可能滑回套路</h2>
+  <table class="spec-tbl">
+    <tr><th style="width:230px">风险点</th><th>为什么危险</th><th style="width:230px">守住的办法</th></tr>
+    <tr><td>把剧本也做成卡片网格</td><td>卡片暗示并列，剧本是嵌套结构；一旦卡片化，「第几集第几场」就消失了</td><td>剧本区永远是纸面 + 树，任何时候不出现卡片</td></tr>
+    <tr><td>给每个模块配一套强调色</td><td>八种色 = 没有色语言，用户无法跨模块迁移状态认知</td><td>只用五个语义色，模块靠「标题 + 内容形态」区分</td></tr>
+    <tr><td>为「高级感」加深色渐变与投影</td><td>暗色里投影几乎不可见，只会让边界发脏</td><td>分层只用明度差 + 1px 线；投影仅用于浮层（命令面板、抽屉）</td></tr>
+    <tr><td>表格里塞图标代替文字</td><td>图标需要学习成本，审片时误读代价高</td><td>表格只用文字 + 状态点；图标仅出现在工具栏且有 tooltip</td></tr>
+    <tr><td>空状态画插画</td><td>把「没事可做」装饰成「值得欣赏」，浪费一次引导机会</td><td>空状态 = 一句现状 + 一个主操作 + 一句为什么</td></tr>
+  </table>
+
+  <div class="hr" style="margin:40px 0 20px"></div>
+  <p class="tiny dim">设计稿依据：<code>docs/design/00_总纲.md</code> 第 5 节通用约束（沉浸感、禁止自动调用模型、成本可见）+ 01–08 模块第 4 节信息架构。字体全部为 SIL OFL 或厂商免费商用授权（Inter Tight / Noto Serif SC / IBM Plex Mono / HarmonyOS Sans），不使用微软雅黑。</p>
+
+</div>
+</body>
+</html>

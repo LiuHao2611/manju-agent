@@ -554,7 +554,7 @@ for _i in range(len(api.routes) - 1, -1, -1):
     if getattr(api.routes[_i], "path", None) == _PROJECTS_LIST_FULL:
         del api.routes[_i]
 
-_PROJECT_LIST_COLS = "project_id,name,description,project_type,ratio,resolution,preset_id,is_favorite,is_draft,progress,tags,ai_model,engine,thumbnail_url,created_at,updated_at,last_opened_at"
+_PROJECT_LIST_COLS = "project_id,name,description,project_type,ratio,resolution,preset_id,is_favorite,is_draft,progress,tags,ai_model,engine,content_structure,thumbnail_url,created_at,updated_at,last_opened_at"
 
 @api.get("/projects")
 async def list_projects(type: str = None, page: int = 1, size: int = 50,
@@ -585,6 +585,11 @@ async def list_projects(type: str = None, page: int = 1, size: int = 50,
             params + [size, (page - 1) * size],
         )
         items = [_clean("projects", r) for r in rows]
+        # content_structure 不在 _clean 的白名单里（该白名单在编译产物 routers_compiled
+        # 中，无法改源码），但项目中心的「新版工作台」入口需要它来区分三级结构/旧结构。
+        # 这里逐行补回，避免改动全局白名单影响其他端点。
+        for _it, _r in zip(items, rows):
+            _it["content_structure"] = _r["content_structure"]
     finally:
         conn.close()
 

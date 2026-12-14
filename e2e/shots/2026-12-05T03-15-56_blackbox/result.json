@@ -1,0 +1,718 @@
+{
+  "runInfo": {
+    "runId": "2026-12-05T03-15-56_blackbox",
+    "projectId": "125ef91a-676c-4717-9e86-e579b7b59226"
+  },
+  "cases": [
+    {
+      "name": "00-项目入口",
+      "rows": [
+        {
+          "id": "0.1",
+          "label": "项目列表有卡片",
+          "ok": true,
+          "detail": "",
+          "shot": "00-项目入口-01-list.png"
+        },
+        {
+          "id": "0.2",
+          "label": "搜索命中新项目",
+          "ok": true,
+          "detail": "6 张"
+        },
+        {
+          "id": "0.3",
+          "label": "每张卡有五个阶段入口",
+          "ok": true,
+          "detail": "写剧本→/projects/125ef91a-676c-4717-9e86-e579b7b59226/script 管资产→/projects/125ef91a-676c-4717-9e86-e579b7b59226/assets-v2 排分镜→/projects/125ef91a-676c-4717-9e86-e57",
+          "shot": "00-项目入口-02-search.png"
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 2
+    },
+    {
+      "name": "01-剧本",
+      "rows": [
+        {
+          "id": "1.1",
+          "label": "新集为空（无场）",
+          "ok": true,
+          "detail": "",
+          "shot": "01-剧本-01-empty.png"
+        },
+        {
+          "id": "1.2",
+          "label": "新增一场",
+          "ok": true,
+          "detail": "",
+          "shot": "01-剧本-02-scene-added.png"
+        },
+        {
+          "id": "1.3",
+          "label": "写入三句台词",
+          "ok": true,
+          "detail": "3 句",
+          "shot": "01-剧本-03-lines.png"
+        },
+        {
+          "id": "1.4",
+          "label": "点台词可改并保存",
+          "ok": true,
+          "detail": "三年了，我终于回来了。"
+        },
+        {
+          "id": "1.5",
+          "label": "钩子同步到纸面",
+          "ok": true,
+          "detail": "雨夜跪门，一句「三年了」交代身世。",
+          "shot": "01-剧本-04-hook.png"
+        },
+        {
+          "id": "1.6",
+          "label": "新增一集",
+          "ok": true,
+          "detail": "2 集"
+        },
+        {
+          "id": "1.7",
+          "label": "切回第 1 集台词仍在",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "1.8",
+          "label": "锁定显示只读提示",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "1.9",
+          "label": "锁定后加台词入口消失",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "1.10",
+          "label": "锁定后新增场不可点",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "1.11",
+          "label": "按钮变解锁",
+          "ok": true,
+          "detail": "",
+          "shot": "01-剧本-05-locked.png"
+        },
+        {
+          "id": "1.12",
+          "label": "解锁后恢复可编辑",
+          "ok": true,
+          "detail": "",
+          "shot": "01-剧本-06-unlocked.png"
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 6
+    },
+    {
+      "name": "02-资产",
+      "rows": [
+        {
+          "id": "2.1",
+          "label": "资产列表初始为空",
+          "ok": true,
+          "detail": "",
+          "shot": "02-资产-01-empty.png"
+        },
+        {
+          "id": "2.2",
+          "label": "建角色出现 1 张卡",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.3",
+          "label": "自动带常服造型",
+          "ok": true,
+          "detail": "常服"
+        },
+        {
+          "id": "2.4",
+          "label": "参考图起始 0/6",
+          "ok": true,
+          "detail": "",
+          "shot": "02-资产-02-role-created.png"
+        },
+        {
+          "id": "2.5",
+          "label": "六类参考图全部标记",
+          "ok": true,
+          "detail": "6/6"
+        },
+        {
+          "id": "2.6",
+          "label": "完成度 6/6",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.7",
+          "label": "状态转可生成",
+          "ok": true,
+          "detail": "可生成",
+          "shot": "02-资产-03-refs-6of6.png"
+        },
+        {
+          "id": "2.8",
+          "label": "可加第二套造型",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.9",
+          "label": "默认造型唯一",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.10",
+          "label": "展开三个一致性区块",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.11",
+          "label": "表情/姿态/签名各加 1 项",
+          "ok": true,
+          "detail": "1,1,1"
+        },
+        {
+          "id": "2.12",
+          "label": "折叠头计数同步",
+          "ok": true,
+          "detail": "一致性设定 表情 1 · 姿态 1 · 必检 1−",
+          "shot": "02-资产-04-consistency.png"
+        },
+        {
+          "id": "2.13",
+          "label": "必检可切换",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.14",
+          "label": "表情可删除",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.15",
+          "label": "挂到剧本角色",
+          "ok": true,
+          "detail": "绑定剧本角色云淮",
+          "shot": "02-资产-05-bound.png"
+        },
+        {
+          "id": "2.16",
+          "label": "场景详情显示布局编辑器",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.17",
+          "label": "布局标记已加",
+          "ok": true,
+          "detail": "正门"
+        },
+        {
+          "id": "2.18",
+          "label": "机位已加",
+          "ok": true,
+          "detail": "正门反打",
+          "shot": "02-资产-06-layout.png"
+        },
+        {
+          "id": "2.19",
+          "label": "机位可拖拽",
+          "ok": true,
+          "detail": "62.8664%",
+          "shot": "02-资产-07-dragged.png"
+        },
+        {
+          "id": "2.20",
+          "label": "机位朝向可编辑",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.21",
+          "label": "归档后移出列表",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "2.22",
+          "label": "可恢复归档",
+          "ok": true,
+          "detail": "",
+          "shot": "02-资产-08-archive-restore.png"
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 8
+    },
+    {
+      "name": "03-分镜",
+      "rows": [
+        {
+          "id": "3.1",
+          "label": "三个视图切换",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.2",
+          "label": "空场无宫格",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.3",
+          "label": "批产 8 镜",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.4",
+          "label": "预检报出连击",
+          "ok": true,
+          "detail": "2 项待处理第 1-8 镜连续 8 个同景别「中景」第 1-8 镜连",
+          "shot": "03-分镜-01-batch.png"
+        },
+        {
+          "id": "3.5",
+          "label": "预检定位选中一镜",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.6",
+          "label": "表视图 8 行",
+          "ok": true,
+          "detail": "",
+          "shot": "03-分镜-02-table.png"
+        },
+        {
+          "id": "3.7",
+          "label": "导演台渲染",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.8",
+          "label": "导演台有场景绑定下拉",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.9a",
+          "label": "提示有镜未选机位",
+          "ok": true,
+          "detail": "8 个镜还没选机位，机位点不会出现在房间布局里用布局机位补齐",
+          "shot": "03-分镜-03-cam-hint.png"
+        },
+        {
+          "id": "3.9",
+          "label": "机位取自真实布局",
+          "ok": true,
+          "detail": "来自场景布局 62.8664%",
+          "shot": "03-分镜-04-stage.png"
+        },
+        {
+          "id": "3.10",
+          "label": "检查器有景别与运镜",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.11",
+          "label": "改景别生效",
+          "ok": true,
+          "detail": "特写 · 固定"
+        },
+        {
+          "id": "3.12",
+          "label": "改运镜生效",
+          "ok": true,
+          "detail": "特写 · 手持"
+        },
+        {
+          "id": "3.13",
+          "label": "改时长生效",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.14",
+          "label": "可加出场角色",
+          "ok": true,
+          "detail": "",
+          "shot": "03-分镜-05-inspector.png"
+        },
+        {
+          "id": "3.15",
+          "label": "锁镜后变解锁",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.16",
+          "label": "锁镜后景别不可点",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.17",
+          "label": "禁用项有原因提示",
+          "ok": true,
+          "detail": "",
+          "shot": "03-分镜-06-shot-locked.png"
+        },
+        {
+          "id": "3.18",
+          "label": "工具栏加一镜",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "3.19",
+          "label": "宫格末尾加一镜",
+          "ok": true,
+          "detail": "",
+          "shot": "03-分镜-07-added.png"
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 7
+    },
+    {
+      "name": "04-生成",
+      "rows": [
+        {
+          "id": "4.1",
+          "label": "空队列空状态",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.2",
+          "label": "红线文案可见",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.3",
+          "label": "八个状态筛选",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.4",
+          "label": "确认面板五区块",
+          "ok": true,
+          "detail": "5"
+        },
+        {
+          "id": "4.5",
+          "label": "顶部标红线",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.6",
+          "label": "底部再述红线",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.7",
+          "label": "可逐镜改模型",
+          "ok": true,
+          "detail": "10 个"
+        },
+        {
+          "id": "4.8",
+          "label": "成本三项",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.9",
+          "label": "质检清单三项",
+          "ok": true,
+          "detail": "",
+          "shot": "04-生成-01-confirm-modal.png"
+        },
+        {
+          "id": "4.10",
+          "label": "取消不建任务（红线）",
+          "ok": true,
+          "detail": "",
+          "shot": "04-生成-02-cancelled.png"
+        },
+        {
+          "id": "4.11",
+          "label": "确认后建任务",
+          "ok": true,
+          "detail": "10 条"
+        },
+        {
+          "id": "4.12",
+          "label": "新建任务都是待确认（不自动跑）",
+          "ok": true,
+          "detail": "",
+          "shot": "04-生成-03-queue.png"
+        },
+        {
+          "id": "4.13",
+          "label": "确认后可排入队列",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.14",
+          "label": "排队后可手动开跑",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.15",
+          "label": "运行后可交质检",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.16",
+          "label": "质检后可通过",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.17",
+          "label": "流转到已完成",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "4.18",
+          "label": "统计条同步",
+          "ok": true,
+          "detail": "1已完成",
+          "shot": "04-生成-04-flow-done.png"
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 4
+    },
+    {
+      "name": "05-声音",
+      "rows": [
+        {
+          "id": "5.1",
+          "label": "四个页签",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.2",
+          "label": "音乐/字幕标后续（不做假入口）",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.3",
+          "label": "红线文案可见",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.4",
+          "label": "空配音表空状态",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.5",
+          "label": "手动同步出台词",
+          "ok": true,
+          "detail": "3 条"
+        },
+        {
+          "id": "5.6",
+          "label": "同步后都是未配（不自动配）",
+          "ok": true,
+          "detail": "",
+          "shot": "05-声音-01-dubs.png"
+        },
+        {
+          "id": "5.7",
+          "label": "建预设音色",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.8",
+          "label": "克隆音色缺授权被拒",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.9",
+          "label": "拒绝原因可读",
+          "ok": true,
+          "detail": "{\"code\":10002,\"data\":n"
+        },
+        {
+          "id": "5.10",
+          "label": "错误以提示条显示（不遮蔽列表）",
+          "ok": true,
+          "detail": "",
+          "shot": "05-声音-02-voices.png"
+        },
+        {
+          "id": "5.11",
+          "label": "可选音色",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.12",
+          "label": "登记音轨并自动采用",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.13",
+          "label": "采用版本唯一",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "5.14",
+          "label": "确认后状态",
+          "ok": true,
+          "detail": "已确认"
+        },
+        {
+          "id": "5.15",
+          "label": "可回退需重配",
+          "ok": true,
+          "detail": "",
+          "shot": "05-声音-03-confirmed.png"
+        },
+        {
+          "id": "5.16",
+          "label": "退回需重配生效",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 3
+    },
+    {
+      "name": "06-后期与导出",
+      "rows": [
+        {
+          "id": "6.1",
+          "label": "六条轨道",
+          "ok": true,
+          "detail": "6"
+        },
+        {
+          "id": "6.2",
+          "label": "V1 有片段",
+          "ok": true,
+          "detail": "10 段"
+        },
+        {
+          "id": "6.3",
+          "label": "场次分隔可见",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "6.4",
+          "label": "导前检查六项",
+          "ok": true,
+          "detail": "",
+          "shot": "06-后期与导出-01-timeline.png"
+        },
+        {
+          "id": "6.5",
+          "label": "点轨道定位",
+          "ok": true,
+          "detail": "00:00:17:07"
+        },
+        {
+          "id": "6.6",
+          "label": "clip 可选中",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "6.7",
+          "label": "缩放 3× 生效",
+          "ok": true,
+          "detail": "",
+          "shot": "06-后期与导出-02-zoom.png"
+        },
+        {
+          "id": "6.8",
+          "label": "剪映丢失项列出",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "6.9",
+          "label": "剪映目的允许导出（可带占位）",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "6.10",
+          "label": "出现导出任务进度",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "id": "6.11",
+          "label": "导出完成显示产物",
+          "ok": true,
+          "detail": "产物：D:\\AI\\manju_agent\\outputs\\exports\\exp_mx9uej8d0"
+        },
+        {
+          "id": "6.12",
+          "label": "占位镜数量如实标注",
+          "ok": true,
+          "detail": "其中 10 镜是占位画面，不是真实素材。",
+          "shot": "06-后期与导出-03-export-done.png"
+        },
+        {
+          "id": "6.13",
+          "label": "投稿目的被拦（占位不能当成品）",
+          "ok": true,
+          "detail": "先处理待办",
+          "shot": "06-后期与导出-04-submission-blocked.png"
+        }
+      ],
+      "consoleErrors": [],
+      "seq": 4
+    }
+  ],
+  "passed": 104,
+  "failed": 0,
+  "consoleErrors": []
+}

@@ -390,6 +390,511 @@ CREATE TABLE IF NOT EXISTS shadiao_render_tasks (
 );
 """
 
+# SPEC-DEV-001（2026-12-03）：剧本与内容策划模块 v2 三级结构（集→场→台词）。
+# 推翻重做决策：与旧 segments/shots 物理隔离，本组表是 v2 唯一写入路径；旧链路零改动。
+# 全部 CREATE TABLE IF NOT EXISTS，executescript 幂等，重启安全。
+_SCRIPT_SCHEMA = """
+CREATE TABLE IF NOT EXISTS script_seasons (
+  season_id   TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  "index"     INTEGER NOT NULL DEFAULT 1,
+  title       VARCHAR(128),
+  target_secs INTEGER NOT NULL DEFAULT 90,
+  status      TEXT NOT NULL DEFAULT 'draft',
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+
+CREATE TABLE IF NOT EXISTS script_episodes (
+  episode_id  TEXT PRIMARY KEY,
+  season_id   TEXT NOT NULL REFERENCES script_seasons(season_id),
+  "index"     INTEGER NOT NULL,
+  title       VARCHAR(128),
+  one_line    TEXT,
+  goal        TEXT,
+  hook_open   TEXT,
+  hook_mid    TEXT,
+  hook_end    TEXT,
+  status      TEXT NOT NULL DEFAULT 'draft'
+              CHECK (status IN ('draft','confirmed','locked','delivered','dropped')),
+  locked      INTEGER NOT NULL DEFAULT 0,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_ep_season ON script_episodes(season_id, "index");
+
+CREATE TABLE IF NOT EXISTS script_scenes (
+  scene_id    TEXT PRIMARY KEY,
+  episode_id  TEXT NOT NULL REFERENCES script_episodes(episode_id),
+  "index"     INTEGER NOT NULL,
+  int_ext     TEXT CHECK (int_ext IN ('INT','EXT','INT/EXT')),
+  location    VARCHAR(128),
+  time_weather VARCHAR(64),
+  action      TEXT,
+  beat        TEXT,
+  status      TEXT NOT NULL DEFAULT 'draft'
+              CHECK (status IN ('draft','edited','confirmed','dropped')),
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_sc_ep ON script_scenes(episode_id, "index");
+
+CREATE TABLE IF NOT EXISTS script_characters (
+  character_id TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  name        VARCHAR(64) NOT NULL,
+  summary     TEXT,
+  asset_id    TEXT,
+  status      TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active','dropped')),
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_char_proj ON script_characters(project_id);
+
+CREATE TABLE IF NOT EXISTS script_lines (
+  line_id     TEXT PRIMARY KEY,
+  scene_id    TEXT NOT NULL REFERENCES script_scenes(scene_id),
+  "index"     INTEGER NOT NULL,
+  character_id TEXT REFERENCES script_characters(character_id),
+  kind        TEXT NOT NULL DEFAULT 'dialogue'
+              CHECK (kind IN ('dialogue','narration','voiceover','inner')),
+  text        TEXT NOT NULL,
+  voice_id    TEXT,
+  emotion     VARCHAR(32),
+  est_secs    REAL,
+  status      TEXT NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','confirmed','dropped')),
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_ln_scene ON script_lines(scene_id, "index");
+
+CREATE TABLE IF NOT EXISTS script_bios (
+  character_id TEXT PRIMARY KEY REFERENCES script_characters(character_id),
+  positioning TEXT,
+  life_story  TEXT,
+  motivation  TEXT,
+  fear        TEXT,
+  arc_start   TEXT,
+  arc_turn    TEXT,
+  arc_end     TEXT,
+  catchphrase TEXT,
+  speech_style TEXT,
+  status      TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','confirmed','locked')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+
+CREATE TABLE IF NOT EXISTS script_relations (
+  relation_id TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  from_char   TEXT NOT NULL REFERENCES script_characters(character_id),
+  to_char     TEXT NOT NULL REFERENCES script_characters(character_id),
+  rel_type    TEXT NOT NULL,
+  visibility  TEXT NOT NULL DEFAULT 'open' CHECK (visibility IN ('open','secret')),
+  note        TEXT,
+  start_scene_id TEXT REFERENCES script_scenes(scene_id),
+  status      TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active','ended','dropped')),
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_rel_proj ON script_relations(project_id);
+
+CREATE TABLE IF NOT EXISTS script_events (
+  event_id    TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  chapter_no  INTEGER NOT NULL,
+  chapter_ref TEXT,
+  event_desc  TEXT NOT NULL,
+  consequence TEXT,
+  characters  TEXT NOT NULL DEFAULT '[]',
+  emotion     TEXT,
+  est_secs    REAL,
+  adapt_status TEXT NOT NULL DEFAULT 'unadapted'
+              CHECK (adapt_status IN ('unadapted','partial','adapted','dropped')),
+  drop_reason TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_ev_proj ON script_events(project_id, chapter_no);
+
+CREATE TABLE IF NOT EXISTS script_setups (
+  setup_id    TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  description TEXT NOT NULL,
+  plant_scene_id  TEXT REFERENCES script_scenes(scene_id),
+  payoff_scene_id TEXT REFERENCES script_scenes(scene_id),
+  status      TEXT NOT NULL DEFAULT 'unpaid' CHECK (status IN ('unpaid','paid','dropped'))
+);
+
+CREATE TABLE IF NOT EXISTS script_versions (
+  version_id  TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  label       VARCHAR(128) NOT NULL,
+  note        TEXT,
+  author      TEXT NOT NULL DEFAULT 'local',
+  parent_id   TEXT REFERENCES script_versions(version_id),
+  snapshot_ref TEXT NOT NULL,
+  diff_summary TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_ver_proj ON script_versions(project_id, created_at);
+
+CREATE TABLE IF NOT EXISTS script_review_notes (
+  note_id     TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  kind        TEXT NOT NULL CHECK (kind IN ('logic','character','setup','timeline')),
+  severity    TEXT NOT NULL DEFAULT 'warn' CHECK (severity IN ('info','warn','error')),
+  episode_id  TEXT,
+  scene_id    TEXT,
+  line_id     TEXT,
+  problem     TEXT NOT NULL,
+  suggestion  TEXT,
+  status      TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open','accepted','dismissed')),
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+
+-- ===== 03 分镜与导演控制（SPEC-DEV-003 T1）=====
+-- 镜是最小生成单元。旧 shots 表挂在已废弃的 segments 上（决策 1），此处为 v2 重建，
+-- 挂 script_scenes；两者不并存，旧表只读归档。
+CREATE TABLE IF NOT EXISTS script_shots (
+  shot_id     TEXT PRIMARY KEY,
+  scene_id    TEXT NOT NULL REFERENCES script_scenes(scene_id),
+  "index"     INTEGER NOT NULL,
+  -- 叙事
+  purpose     TEXT,
+  duration_ms INTEGER NOT NULL DEFAULT 3000 CHECK (duration_ms > 0),
+  line_id     TEXT REFERENCES script_lines(line_id),
+  mood        VARCHAR(64),
+  -- 画面
+  shot_size   TEXT CHECK (shot_size IN
+              ('extreme_wide','wide','medium','medium_close','close','extreme_close','ots','pov')),
+  composition VARCHAR(64),
+  focal_length VARCHAR(16),
+  dof         VARCHAR(16),
+  lighting    VARCHAR(64),
+  -- 镜头运动
+  camera_move TEXT CHECK (camera_move IN
+              ('fixed','pan','tilt','dolly','track','handheld','crane','zoom')),
+  move_dir    VARCHAR(16),
+  camera_pos  VARCHAR(64),
+  -- 场景与参考
+  scene_variant VARCHAR(64),
+  ref_count   INTEGER NOT NULL DEFAULT 0,
+  -- 生成配方（配方实体在 04 模块细化，这里先存真正被生成读取的三列）
+  model_name  VARCHAR(64),
+  seed        TEXT,
+  strength    REAL,
+  cost_est    REAL NOT NULL DEFAULT 0,
+  -- 状态
+  qc_status   TEXT NOT NULL DEFAULT 'pending'
+              CHECK (qc_status IN ('pending','pass','warn','fail')),
+  qc_note     TEXT,
+  status      TEXT NOT NULL DEFAULT 'draft'
+              CHECK (status IN ('draft','ready','generating','done','dropped')),
+  locked      INTEGER NOT NULL DEFAULT 0,
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_script_shot_scene ON script_shots(scene_id, "index");
+
+-- 出场角色用关联表，不把 id 列表塞进 TEXT（项目红线：数据落真实列）
+CREATE TABLE IF NOT EXISTS script_shot_characters (
+  shot_id      TEXT NOT NULL REFERENCES script_shots(shot_id),
+  character_id TEXT NOT NULL REFERENCES script_characters(character_id),
+  costume_id   TEXT,
+  expression   VARCHAR(32),
+  pose         VARCHAR(32),
+  PRIMARY KEY (shot_id, character_id)
+);
+CREATE INDEX IF NOT EXISTS idx_script_shotchar_char ON script_shot_characters(character_id);
+
+-- ===== 02 资产与一致性管理（SPEC-DEV-002 T1）=====
+-- 与 01 的分工：script_characters 是「叙事里的角色」，project_assets 是「要生成的形象」。
+-- 两者通过 script_characters.asset_id 关联，不是同一张表（剧本角色可以还没定形象）。
+-- 表名用 project_assets 而非 assets：旧链路已有 user_id 维度的 assets 表（db.py 早期定义），
+-- 直接复用会因列差异导致建索引失败，也违反「新旧两套概念不得混用」。
+CREATE TABLE IF NOT EXISTS project_assets (
+  asset_id    TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  type        TEXT NOT NULL CHECK (type IN ('role','scene','prop','crowd','portrait')),
+  name        VARCHAR(128) NOT NULL,
+  role_type   TEXT CHECK (role_type IN ('protagonist','supporting','antagonist')),
+  summary     TEXT,
+  rating      TEXT NOT NULL DEFAULT 'B' CHECK (rating IN ('S','A','B','C')),
+  status      TEXT NOT NULL DEFAULT 'draft'
+              CHECK (status IN ('draft','ready','needs_fix','archived')),
+  source      VARCHAR(32),           -- 自制 / 团队库 / 人像库
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_passets_proj ON project_assets(project_id, type);
+
+-- 造型：一个角色可有多套外观，参考图与身份向量都挂在造型上（不是角色上）
+CREATE TABLE IF NOT EXISTS asset_looks (
+  look_id       TEXT PRIMARY KEY,
+  asset_id      TEXT NOT NULL REFERENCES project_assets(asset_id),
+  name          VARCHAR(64) NOT NULL,
+  costume       VARCHAR(128),
+  hair          VARCHAR(128),
+  accessory     VARCHAR(128),
+  makeup        VARCHAR(128),
+  consistency   TEXT,                -- 一致句：生成时必带的外观描述
+  ep_from       INTEGER,
+  ep_to         INTEGER,
+  is_default    INTEGER NOT NULL DEFAULT 0,
+  status        TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active','disabled')),
+  created_at    TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at    TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_looks_asset ON asset_looks(asset_id);
+
+-- 参考图：每个造型/场景按「图类」占位，完成度就是这六类齐不齐
+CREATE TABLE IF NOT EXISTS asset_refs (
+  ref_id      TEXT PRIMARY KEY,
+  asset_id    TEXT NOT NULL REFERENCES project_assets(asset_id),
+  look_id     TEXT REFERENCES asset_looks(look_id),
+  kind        TEXT NOT NULL CHECK (kind IN
+              ('base','still','front','side','back','turnaround','headless','grid','panorama')),
+  file_path   TEXT,
+  locked      INTEGER NOT NULL DEFAULT 0,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_refs_look ON asset_refs(look_id);
+CREATE INDEX IF NOT EXISTS idx_refs_asset ON asset_refs(asset_id);
+
+-- B2 表情项：一个角色有哪些表情可用，强度提示给生成端当锚点
+CREATE TABLE IF NOT EXISTS asset_expressions (
+  expr_id     TEXT PRIMARY KEY,
+  asset_id    TEXT NOT NULL REFERENCES project_assets(asset_id),
+  name        VARCHAR(64) NOT NULL,          -- 「压抑」「骤变」「讥讽」
+  intensity   VARCHAR(32),                  -- 强/中/弱，生成时的影响权重
+  ref_path    TEXT,                         -- 表情参考图，可与造型参考图共用路径
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_expr_asset ON asset_expressions(asset_id);
+
+-- B3 姿态项：骨骼预设名指向 shadiao FK 引擎，或一张参考图二选一。
+-- 表名用 role_poses：旧链路已有 asset_poses（挂 asset_stages），IF NOT EXISTS 会静默跳过
+CREATE TABLE IF NOT EXISTS role_poses (
+  pose_id     TEXT PRIMARY KEY,
+  asset_id    TEXT NOT NULL REFERENCES project_assets(asset_id),
+  name        VARCHAR(64) NOT NULL,
+  rig_preset  VARCHAR(64),                  -- FK 预设名（idle/wave/walk/…）
+  ref_path    TEXT,                         -- 或参考图，与 rig_preset 至少有一个
+  -- 适用景别用真实布尔列，不塞 JSON blob（项目红线：玩家/业务数据不得进通用 JSON）
+  fit_wide    INTEGER NOT NULL DEFAULT 1,
+  fit_medium  INTEGER NOT NULL DEFAULT 1,
+  fit_close   INTEGER NOT NULL DEFAULT 1,
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_role_pose_asset ON role_poses(asset_id);
+
+-- B4 签名特征：角色身上「每次都必须对」的特征，required=1 的会在分镜预检里逐镜检查
+CREATE TABLE IF NOT EXISTS asset_signatures (
+  sig_id      TEXT PRIMARY KEY,
+  asset_id    TEXT NOT NULL REFERENCES project_assets(asset_id),
+  name        VARCHAR(64) NOT NULL,          -- 「左眉断口」「玉佩」
+  location    VARCHAR(64),                  -- 「左眉尾」「腰间」
+  closeup_path TEXT,                        -- 特写图
+  required    INTEGER NOT NULL DEFAULT 1,   -- 必检标记
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_sig_asset ON asset_signatures(asset_id);
+
+-- ===== C1/C3 场景空间与机位（SPEC-DEV-002）=====
+-- 一张布局归属一个场景资产（project_assets.type='scene'）。
+-- 坐标用 REAL 真实列而不是 JSON blob；0..1 归一化，画布尺寸变化不丢位置。
+CREATE TABLE IF NOT EXISTS scene_layouts (
+  layout_id   TEXT PRIMARY KEY,
+  asset_id    TEXT NOT NULL REFERENCES project_assets(asset_id),
+  name        VARCHAR(64) NOT NULL DEFAULT '主布局',
+  width_m     REAL,                         -- 实际空间宽/高（米），用于计算机位距离
+  height_m    REAL,
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_layout_asset ON scene_layouts(asset_id);
+
+-- 固定元素与站位：门窗/家具/道具位/角色常规站位
+CREATE TABLE IF NOT EXISTS layout_marks (
+  mark_id     TEXT PRIMARY KEY,
+  layout_id   TEXT NOT NULL REFERENCES scene_layouts(layout_id),
+  kind        TEXT NOT NULL CHECK (kind IN ('door','window','furniture','prop','stand','wall')),
+  name        VARCHAR(64) NOT NULL,
+  x           REAL NOT NULL,                -- 0..1 归一化坐标
+  y           REAL NOT NULL,
+  w           REAL NOT NULL DEFAULT 0.08,   -- 归一化尺寸
+  h           REAL NOT NULL DEFAULT 0.08,
+  immutable   INTEGER NOT NULL DEFAULT 0,   -- 不可变约束：门窗墙等，生成时不能挪
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_mark_layout ON layout_marks(layout_id);
+
+-- 机位：C3 正反打参考，供 03 分镜直接选用（替代导演台按索引硬编码的假位置）
+CREATE TABLE IF NOT EXISTS camera_spots (
+  spot_id     TEXT PRIMARY KEY,
+  layout_id   TEXT NOT NULL REFERENCES scene_layouts(layout_id),
+  name        VARCHAR(64) NOT NULL,          -- 「正门反打」「窗侧近景」
+  x           REAL NOT NULL,
+  y           REAL NOT NULL,
+  angle       REAL NOT NULL DEFAULT 0,       -- 朝向角度（度，0=向右）
+  shot_size   TEXT CHECK (shot_size IN
+              ('extreme_wide','wide','medium','medium_close','close','extreme_close','ots','pov')),
+  ref_path    TEXT,                         -- 该机位视角参考图
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_spot_layout ON camera_spots(layout_id);
+
+-- ===== 04 生成中心（SPEC-DEV-004 T1）=====
+-- 与旧 generation_tasks 的区别：旧表挂废弃的 segments（决策 1），本表挂 script_shots。
+-- 硬规则（04 §7）：未人工确认不得进入运行；失败与重试同样计入成本。
+CREATE TABLE IF NOT EXISTS shot_generation_tasks (
+  task_id       TEXT PRIMARY KEY,
+  shot_id       TEXT NOT NULL REFERENCES script_shots(shot_id),
+  project_id    TEXT NOT NULL REFERENCES projects(project_id),
+  -- 配方快照：确认那一刻锁死，之后改造型/机位不影响已提交任务
+  recipe_snapshot TEXT,                    -- 可读文案摘要（非业务真源，真源在下列真实列）
+  model_name    VARCHAR(64) NOT NULL,
+  shot_size     VARCHAR(32),
+  camera_move   VARCHAR(32),
+  camera_pos    VARCHAR(64),
+  focal_length  VARCHAR(16),
+  seed          TEXT,
+  -- 成本（真实列，不用 JSON）
+  cost_est      REAL NOT NULL DEFAULT 0,
+  cost_spent    REAL NOT NULL DEFAULT 0,   -- 含失败与重试
+  -- 状态机：draft(未确认) → confirmed(已确认待排队) → queued → running → qc → done/failed/needs_human
+  status        TEXT NOT NULL DEFAULT 'draft'
+                CHECK (status IN ('draft','confirmed','queued','running','qc','done','failed','needs_human','cancelled')),
+  priority      INTEGER NOT NULL DEFAULT 0,
+  retry_count   INTEGER NOT NULL DEFAULT 0,
+  fail_reason   TEXT,
+  confirmed_at  TIMESTAMP,
+  confirmed_by  VARCHAR(64),
+  submitted_at  TIMESTAMP,
+  created_at    TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at    TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_gentask_project ON shot_generation_tasks(project_id, status);
+CREATE INDEX IF NOT EXISTS idx_gentask_shot ON shot_generation_tasks(shot_id);
+
+-- 成本记录：每次尝试（含失败与重试）都记一条，可复现可审计
+CREATE TABLE IF NOT EXISTS gen_cost_records (
+  cost_id       TEXT PRIMARY KEY,
+  task_id       TEXT NOT NULL REFERENCES shot_generation_tasks(task_id),
+  shot_id       TEXT NOT NULL REFERENCES script_shots(shot_id),
+  model_name    VARCHAR(64) NOT NULL,
+  amount        REAL NOT NULL,
+  unit          VARCHAR(16) NOT NULL DEFAULT 'credits',
+  is_failed     INTEGER NOT NULL DEFAULT 0,
+  note          TEXT,
+  created_at    TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_cost_task ON gen_cost_records(task_id);
+
+-- ===== 05 音频与译制（SPEC-DEV-005 T1）=====
+-- 硬规则（05 §7）：台词修改不触发任何自动重配；一句台词同一语种只有一条采用音轨；
+-- 外部音色必须有来源与授权记录。旧 assets.voice_url 属旧链路，不复用。
+CREATE TABLE IF NOT EXISTS audio_voices (
+  voice_id    TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  name        VARCHAR(64) NOT NULL,
+  kind        TEXT NOT NULL CHECK (kind IN ('preset','clone','upload')),
+  language    VARCHAR(16) NOT NULL DEFAULT 'zh',
+  gender      VARCHAR(16),
+  age_range   VARCHAR(16),
+  tags        TEXT,                         -- 声线标签的可读文本（非结构化查询字段）
+  sample_path TEXT,
+  source      VARCHAR(64),                  -- 来源：内置/用户上传/第三方
+  license     VARCHAR(64),                  -- 授权记录，外部音色必填
+  status      TEXT NOT NULL DEFAULT 'active'
+              CHECK (status IN ('active','pending_license','disabled')),
+  bound_asset_id TEXT,                      -- 绑定的剧本角色资产
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_voice_proj ON audio_voices(project_id);
+
+-- 配音条目：一条台词一行；状态 unvoiced → voiced → confirmed / needs_revoice
+CREATE TABLE IF NOT EXISTS dub_lines (
+  dub_id      TEXT PRIMARY KEY,
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  line_id     TEXT NOT NULL REFERENCES script_lines(line_id),
+  scene_id    TEXT NOT NULL REFERENCES script_scenes(scene_id),
+  character_id TEXT REFERENCES script_characters(character_id),
+  voice_id    TEXT REFERENCES audio_voices(voice_id),
+  emotion     VARCHAR(32),
+  speed       REAL NOT NULL DEFAULT 1.0,
+  pause_ms    INTEGER NOT NULL DEFAULT 0,
+  est_secs    REAL,                         -- 从台词同步过来的估算时长（快照）
+  status      TEXT NOT NULL DEFAULT 'unvoiced'
+              CHECK (status IN ('unvoiced','voiced','confirmed','needs_revoice')),
+  note        TEXT,
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_dub_proj ON dub_lines(project_id, status);
+CREATE INDEX IF NOT EXISTS idx_dub_line ON dub_lines(line_id);
+
+-- 音轨：一个 dub_id 可有多条候选，但只有一条 adopted=1（唯一采用版本）
+CREATE TABLE IF NOT EXISTS audio_tracks (
+  track_id    TEXT PRIMARY KEY,
+  dub_id      TEXT NOT NULL REFERENCES dub_lines(dub_id),
+  project_id  TEXT NOT NULL REFERENCES projects(project_id),
+  kind        TEXT NOT NULL DEFAULT 'dialogue'
+              CHECK (kind IN ('dialogue','narration','music','sfx','ambient')),
+  version     INTEGER NOT NULL DEFAULT 1,
+  file_path   TEXT,
+  duration_ms INTEGER,
+  adopted     INTEGER NOT NULL DEFAULT 0,   -- 采用版本唯一
+  status      TEXT NOT NULL DEFAULT 'candidate'
+              CHECK (status IN ('candidate','adopted','discarded')),
+  source      VARCHAR(64),                  -- 生成/上传/导入
+  license     VARCHAR(64),
+  created_at  TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_track_dub ON audio_tracks(dub_id);
+
+-- ===== 06 导出中心（SPEC-DEV-006 T2）=====
+-- 导出必须由用户点按钮触发，绝不自动排队（与「禁止自动调用」同源纪律）。
+CREATE TABLE IF NOT EXISTS export_jobs (
+  job_id        TEXT PRIMARY KEY,
+  project_id    TEXT NOT NULL REFERENCES projects(project_id),
+  purpose       TEXT NOT NULL DEFAULT 'submission'
+                CHECK (purpose IN ('submission','jianying','review','archive')),
+  status        TEXT NOT NULL DEFAULT 'queued'
+                CHECK (status IN ('queued','running','done','failed','cancelled')),
+  progress      INTEGER NOT NULL DEFAULT 0,
+  output_path   TEXT,
+  output_bytes  INTEGER,
+  duration_ms   INTEGER,
+  shot_count    INTEGER NOT NULL DEFAULT 0,
+  placeholder_count INTEGER NOT NULL DEFAULT 0,  -- 用占位片顶替的镜数（诚实标记，不假装有素材）
+  ai_label      INTEGER NOT NULL DEFAULT 1,      -- G16 AI 生成标识
+  fail_reason   TEXT,
+  created_at    TIMESTAMP DEFAULT (strftime('%s','now')),
+  updated_at    TIMESTAMP DEFAULT (strftime('%s','now'))
+);
+CREATE INDEX IF NOT EXISTS idx_export_proj ON export_jobs(project_id, status);
+
+-- 丢失项：剪映/专业格式无法映射的能力，导出前如实列出（G11）
+CREATE TABLE IF NOT EXISTS export_loss_items (
+  loss_id     TEXT PRIMARY KEY,
+  job_id      TEXT NOT NULL REFERENCES export_jobs(job_id),
+  capability  VARCHAR(64) NOT NULL,
+  reason      TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_loss_job ON export_loss_items(job_id);
+"""
+
 
 def get_conn():
     conn = sqlite3.connect(DB_PATH, timeout=60)
@@ -447,6 +952,14 @@ def _backfill_image_tasks_type(conn):
 def _migrate(conn):
     """补齐 AGENT_SPEC_15 所需的 memoir 字段（兼容已存在的库文件）。"""
     alters = [
+        # C1/C3：场关联到场景资产（真实列，不塞 JSON）。03 导演台据此取真实机位。
+        ("script_scenes", "asset_id TEXT"),
+        # 06 导出：镜头产出的视频文件路径。导出按「文件是否真实存在」决定用素材还是占位，
+        # 而不是只看字段非空——避免路径失效时把占位当成品。
+        ("script_shots", "video_path TEXT"),
+        # 06 导出：镜头产出的视频文件路径。导出按「文件是否真实存在」决定用素材还是占位，
+        # 而不是只看字段非空——避免路径失效时把占位当成品。
+        ("script_shots", "video_path TEXT"),
         ("memoirs", "person_perspective TEXT NOT NULL DEFAULT '第一人称'"),
         ("memoir_chapters", "duration INTEGER NOT NULL DEFAULT 15"),
         ("memoir_chapters", "video_url TEXT"),
@@ -544,9 +1057,13 @@ def _migrate(conn):
         ("image_tasks", "batch_name TEXT"),
         #   幂等键：必须独立列。放 params 内会导致判重用 json_extract 全表扫（与 D2 裁决一致）
         ("image_tasks", "client_token TEXT"),
-        # P1 角色音色持久化（2026-09-18）：assets.voice_url 存 /file?name= 音频 URL，供角色卡弹窗回显与 P4 配音
-        ("assets", "voice_url TEXT NOT NULL DEFAULT ''"),
-    ]
+    # P1 角色音色持久化（2026-09-18）：assets.voice_url 存 /file?name= 音频 URL，供角色卡弹窗回显与 P4 配音
+    ("assets", "voice_url TEXT NOT NULL DEFAULT ''"),
+    # SPEC-DEV-001（2026-12-03）：v2/legacy 判定列——推翻重做决策 1 的唯一真源。
+    # 默认 'v2'：新建项目与空项目直接走新结构；存量含旧分场(segments)数据的项目
+    # 由 _migrate 末尾的幂等 UPDATE 显式置 'legacy'（只读归档）。
+    ("projects", "content_structure TEXT NOT NULL DEFAULT 'v2'"),
+]
     for tbl, col_def in alters:
         col = col_def.split(" ", 1)[0]
         try:
@@ -554,6 +1071,17 @@ def _migrate(conn):
         except Exception:
             # 列已存在（SQLite 不支持 IF NOT EXISTS），忽略
             pass
+    # SPEC-DEV-001（2026-12-03）：存量项目 v2/legacy 判定（幂等）。
+    # 含旧分场(segments)数据的项目置 'legacy'（只读归档，不做自动结构转换）；
+    # 空旧项目与新建项目保持默认 'v2'。v2 项目冻结旧链路，不会再写 segments，
+    # 故该 UPDATE 重跑结果不变。失败不阻断迁移（守卫端还有兜底判定）。
+    try:
+        conn.execute(
+            "UPDATE projects SET content_structure='legacy' WHERE content_structure='v2'"
+            " AND EXISTS (SELECT 1 FROM segments WHERE segments.project_id=projects.project_id)"
+        )
+    except Exception:
+        pass
     # 回忆录章节生成任务（与 segment 任务解耦，避免 generation_tasks.segment_id 外键约束）
     conn.execute(
         """CREATE TABLE IF NOT EXISTS memoir_tasks (
@@ -1456,6 +1984,7 @@ def init_db():
     conn = get_conn()
     try:
         conn.executescript(_SCHEMA)
+        conn.executescript(_SCRIPT_SCHEMA)  # SPEC-DEV-001 script v2 三级结构（幂等）
         _migrate(conn)
         # 项目中心列表高频查询（GET /projects）加速：
         # 复合覆盖索引 (user_id, deleted_at, updated_at) 同时服务

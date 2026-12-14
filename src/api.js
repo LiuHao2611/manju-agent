@@ -28,9 +28,27 @@ function _withTimeout(opts, ms = 30000) {
   return opts
 }
 
+/** 网络层异常 → 用户能看懂的话。原始 WinError/ECONNREFUSED 不该出现在界面上。 */
+function _netHint(e) {
+  const raw = String(e?.message || e)
+  if (/ECONNREFUSED|10061|Failed to fetch|NetworkError|FiddlerService/i.test(raw)) {
+    return '连不上后端服务（127.0.0.1:7788）。它可能没启动，启动后刷新这一页即可。'
+  }
+  if (/aborted|timeout|TimeoutError/i.test(raw)) {
+    return '后端 30 秒没有响应。它可能正在忙或已停止，稍后再试。'
+  }
+  return '请求没发出去：' + raw.slice(0, 120)
+}
+
 async function _fetchJson(path, opts) {
   _withTimeout(opts, 30000)
-  const r = await fetch(BASE + path, opts)
+  let r
+  try {
+    r = await fetch(BASE + path, opts)
+  } catch (e) {
+    // 网络断了（后端未启动/端口被占）与「接口返回业务错误」是两件事，必须分开说
+    throw new ApiError('BACKEND_UNREACHABLE', _netHint(e))
+  }
   const ct = r.headers.get('content-type') || ''
   let body = null
   if (ct.indexOf('application/json') >= 0) {
@@ -55,7 +73,12 @@ async function _fetchJson(path, opts) {
 // 取纯文本响应（Markdown 产物等）：不走 {code,data} JSON 信封解包
 async function _fetchText(path, opts) {
   _withTimeout(opts, 30000)
-  const r = await fetch(BASE + path, opts)
+  let r
+  try {
+    r = await fetch(BASE + path, opts)
+  } catch (e) {
+    throw new ApiError('BACKEND_UNREACHABLE', _netHint(e))
+  }
   if (!r.ok) {
     const t = await r.text().catch(() => '')
     throw new ApiError('HTTP_' + r.status, t || r.statusText)

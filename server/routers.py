@@ -29,5 +29,13 @@ import routers_qq        # noqa: E402,F401
 import routers_t2i       # noqa: E402,F401
 import routers_projects  # noqa: E402,F401
 import routers_misc      # noqa: E402,F401
+import routers_script    # noqa: E402,F401  # SPEC-DEV-001 剧本 v2 三级结构（2026-12-03）
+import routers_storyboard  # noqa: E402,F401  # SPEC-DEV-003 分镜 v2（2026-12-03）
+import routers_timeline    # noqa: E402,F401  # SPEC-DEV-006 后期时间线 v2（2026-12-03）
+import routers_assets      # noqa: E402,F401  # SPEC-DEV-002 资产 v2（2026-12-03）
+import routers_scene_layout  # noqa: E402,F401  # SPEC-DEV-002 C1/C3 场景空间（2026-12-04）
+import routers_generation   # noqa: E402,F401  # SPEC-DEV-004 生成中心 v2（2026-12-05）
+import routers_audio        # noqa: E402,F401  # SPEC-DEV-005 音频 v2（2026-12-05）
+import routers_export       # noqa: E402,F401  # SPEC-DEV-006 导出 v2（2026-12-05）
 
 __all__ = ["api"]
